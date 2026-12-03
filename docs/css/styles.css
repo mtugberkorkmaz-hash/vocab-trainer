@@ -533,3 +533,20 @@ body.tr-off .tr-only { display: none !important; }
 .kcard .kh { flex-wrap: wrap; }
 .card-pos { text-align: center; margin-top: 4px; }
 .card-pos .kpos { font-size: 12.5px; padding: 1px 10px; }
+
+/* ---------- EPC ---------- */
+.epc-spk { border: none; background: var(--accent-soft); border-radius: 999px; width: 30px; height: 26px; cursor: pointer; font-size: 13px; vertical-align: middle; margin-left: 4px; }
+.epc-list { list-style: none; padding: 0; margin: 8px 0; counter-reset: e; }
+.epc-list li { counter-increment: e; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 12px 10px 40px; margin: 6px 0; position: relative; }
+.epc-list li:before { content: counter(e); position: absolute; left: 10px; top: 11px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.epc-list li.known:before { content: '✓'; background: var(--success); color: #fff; }
+.epc-list .en { font-weight: 600; font-size: 15px; } .epc-list .trl { color: var(--text-dim); font-size: 13.5px; font-style: italic; margin-top: 3px; }
+.formula { font-family: ui-monospace, Consolas, monospace; background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 6px 10px; font-weight: 700; font-size: 14px; }
+.epc-wr { margin-top: 8px; font-size: 14px; } .no { color: var(--danger); } .ok { color: var(--success); font-weight: 600; }
+.epc-card { text-align: left; }
+.epc-tag { font-size: 12px; font-weight: 700; color: var(--text-dim); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 8px; }
+.epc-tr { font-size: 18px; font-weight: 700; line-height: 1.4; }
+.epc-ans { margin-top: 14px; padding: 12px; border-radius: var(--radius-md); background: var(--success-soft); }
+.epc-ans .en { font-size: 17px; font-weight: 700; display: inline; }
+.epc-built { min-height: 46px; padding: 8px; border: 1.5px dashed var(--border); border-radius: var(--radius-md); margin-top: 14px; }
+.epc-cl { cursor: pointer; } .epc-cl:not(.open) .k-hide { filter: blur(5px); }

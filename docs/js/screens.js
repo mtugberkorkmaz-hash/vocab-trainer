@@ -21,6 +21,7 @@ function catLabel(cat) {
     return c ? c.short : 'Mühendislik';
   }
   if (cat === 'engall') return 'Mühendislik Kelimeleri (hepsi)';
+  if (cat && cat.startsWith('epc:')) return EPC_CATS[cat] || 'EPC';
   if (cat && cat.startsWith('lesson:')) {
     const l = Data.findLesson(cat.slice(7));
     return l ? `Ders ${l.code}: ${l.title}` : 'Ders';
@@ -96,6 +97,12 @@ function renderMenu() {
       <span class="fc-sub">${nUnits} ünite · ${nTests} test · 40'ar soru · cevap anahtarlı</span></span>
       <span class="chev">${icon('chevronRight', 20)}</span>
     </button>
+    <button class="feature-card" data-key="epc" type="button">
+      <span class="fc-icon">${icon('gear', 26)}</span>
+      <span class="fc-text"><span class="fc-title">EPC Piping İngilizcesi</span>
+      <span class="fc-sub">8 edilgen kalıp · ${Data.epc.groups.reduce((a, g) => a + g.items.length, 0)} iş cümlesi · ${Data.byCategory('epcall').length} kelime · ezber · test · 🔊</span></span>
+      <span class="chev">${icon('chevronRight', 20)}</span>
+    </button>
     <div class="section-title">B2 Kursu</div>
     <div class="list-group">
       ${listRow('lessons', 'flame', 'Dersler', `${Data.lessons.length} ders · ${nLessonWords} kelime · ünite ünite`)}
@@ -131,6 +138,7 @@ function renderMenu() {
       else if (key === 'structs') Router.push('structsPage');
       else if (key === 'eng') Router.push('engHub');
       else if (key === 'kel') Router.push('kelHub');
+      else if (key === 'epc') Router.push('epcHub');
       else if (key === 'bank') Router.push('categorySelect', { title: 'Kelime Bankası' });
       else if (key === 'weak') startFlashcards('weak', 'words');
       else if (key === 'meeting') Router.push('meetingList');
@@ -853,7 +861,7 @@ function renderHizliTurSummary() {
 const Screens = {
   render(state, canGoBack) {
     setBackVisible(canGoBack);
-    document.body.classList.toggle('wide', state.screen === 'kelHub' || state.screen === 'kelPage');
+    document.body.classList.toggle('wide', state.screen === 'kelHub' || state.screen === 'kelPage' || state.screen === 'epcWords');
     switch (state.screen) {
       case 'menu': renderMenu(); break;
       case 'categorySelect': renderCategorySelect(state.params); break;
@@ -881,6 +889,14 @@ const Screens = {
       case 'engHub': renderEngHub(); break;
       case 'engCat': renderEngCat(state.params); break;
       case 'kelHub': renderKelHub(); break;
+      case 'epcHub': renderEpcHub(); break;
+      case 'epcPattern': renderEpcPattern(state.params); break;
+      case 'epcGroup': renderEpcGroup(state.params); break;
+      case 'epcWords': renderEpcWords(state.params); break;
+      case 'epcClinic': renderEpcClinic(); break;
+      case 'epcDrill': renderEpcDrill(); break;
+      case 'epcQuiz': renderEpcQuiz(); break;
+      case 'epcDone': renderEpcDone(); break;
       case 'kelPage': renderKelPage(state.params); break;
       case 'stats': renderStats(state.params); break;
       case 'correctionSession': renderCorrection(); break;

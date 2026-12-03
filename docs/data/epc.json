@@ -1,0 +1,2185 @@
+{
+  "patterns": [
+    {
+      "k": "INF",
+      "name": "Passive Infinitive",
+      "formula": "is / are to be + V3",
+      "level": "B1",
+      "meaning": "...edilecek / ...edilmesi gereken / ...edilmek üzere",
+      "use": "Excel takip listeleri, CRS aksiyon sütunları, toplantı notları, MTO kontrol listeleri.",
+      "wrong": "This valve datasheet is to be verify before PO.",
+      "right": "This valve datasheet is to be verified before PO.",
+      "ex": [
+        {
+          "id": "inf1",
+          "en": "Line class 300# is to be checked against the latest P&ID.",
+          "tr": "300# hat sınıfı en güncel P&ID'ye göre kontrol edilecektir."
+        },
+        {
+          "id": "inf2",
+          "en": "Items marked as HOLD are to be clarified via Technical Query (TQ).",
+          "tr": "HOLD olarak işaretlenen kalemler Teknik Sorgu (TQ) ile netleştirilecektir."
+        },
+        {
+          "id": "inf3",
+          "en": "All vendor deviations are to be submitted in the compliance matrix.",
+          "tr": "Tüm tedarikçi sapmaları uyumluluk matrisinde sunulacaktır."
+        },
+        {
+          "id": "inf4",
+          "en": "The specialty item list (SP List) is to be updated prior to MRQ issue.",
+          "tr": "Özel borulama ekipmanları listesi MRQ çıkışı öncesinde güncellenecektir."
+        },
+        {
+          "id": "inf5",
+          "en": "Flange face finishes are to be verified per ASME B16.5.",
+          "tr": "Flanş yüzey işlemeleri ASME B16.5'e göre doğrulanacaktır."
+        },
+        {
+          "id": "inf6",
+          "en": "Surplus piping materials are to be allocated to the next project phase.",
+          "tr": "Fazla borulama malzemeleri bir sonraki proje fazına tahsis edilecektir."
+        },
+        {
+          "id": "inf7",
+          "en": "The hydrostatic test pressure is to be confirmed by the stress team.",
+          "tr": "Hidrostatik test basıncı stres ekibi tarafından teyit edilecektir."
+        },
+        {
+          "id": "inf8",
+          "en": "All missing MTR heat numbers are to be traced back to the mill.",
+          "tr": "Eksik olan tüm MTR döküm (heat) numaraları fabrikaya kadar takip edilecektir."
+        }
+      ]
+    },
+    {
+      "k": "FUT",
+      "name": "Future Passive",
+      "formula": "will be + V3",
+      "level": "B1",
+      "meaning": "...edilecektir / ...yapılacaktır (Kimin yapacağı belirtilmeden gelecek aksiyon bildirimi)",
+      "use": "E-postalar, toplantı sözleri, teslimat ve revizyon taahhütleri.",
+      "wrong": "The updated MTO will be issue tomorrow.",
+      "right": "The updated MTO will be issued tomorrow.",
+      "ex": [
+        {
+          "id": "fut1",
+          "en": "Surplus and shortage quantities will be checked after isometric extraction.",
+          "tr": "Fazla ve eksik miktarlar izometrik çıkarımından sonra kontrol edilecektir."
+        },
+        {
+          "id": "fut2",
+          "en": "The revised MRQ will be sent to procurement this afternoon.",
+          "tr": "Revize edilmiş MRQ bu öğleden sonra satın almaya gönderilecektir."
+        },
+        {
+          "id": "fut3",
+          "en": "A formal TQ will be raised to the client regarding the sour service boundary.",
+          "tr": "Ekşi servis sınırı hakkında müşteriye resmi bir TQ açılacaktır."
+        },
+        {
+          "id": "fut4",
+          "en": "All valve datasheets will be reviewed during tomorrow's discipline interface meeting.",
+          "tr": "Tüm vana bilgi föyleri yarınki disiplinler arası arayüz toplantısında incelenecektir."
+        },
+        {
+          "id": "fut5",
+          "en": "The Technical Bid Evaluation (TBE) will be finalized once commercial clarifications are received.",
+          "tr": "Ticari netleştirmeler alındıktan sonra TBE sonuçlandırılacaktır."
+        },
+        {
+          "id": "fut6",
+          "en": "Wall thickness calculations will be re-run due to the increased design temperature.",
+          "tr": "Artan tasarım sıcaklığı nedeniyle et kalınlığı hesapları yeniden yapılacaktır."
+        },
+        {
+          "id": "fut7",
+          "en": "The vendor's General Arrangement (GA) drawing will be returned with Code B.",
+          "tr": "Tedarikçinin Genel Yerleşim (GA) çizimi Code B ile iade edilecektir."
+        },
+        {
+          "id": "fut8",
+          "en": "Final material certificates will be compiled into the manufacturing data book.",
+          "tr": "Nihai malzeme sertifikaları imalat veri kitabında derlenecektir."
+        }
+      ]
+    },
+    {
+      "k": "MOD",
+      "name": "Modal Obligation Passive",
+      "formula": "must / should / need to + be + V3",
+      "level": "B1",
+      "meaning": "...edilmelidir / ...edilmesi gerekir",
+      "use": "Teknik gereklilikler, güvenlik/standart kontrolleri (must), ekip içi öneriler (should), operasyonel ihtiyaçlar (needs to).",
+      "wrong": "Corrosion allowance must be check for sour service.",
+      "right": "Corrosion allowance must be checked for sour service.",
+      "ex": [
+        {
+          "id": "mod1",
+          "en": "NACE MR0175 compliance must be verified for all sour service valves.",
+          "tr": "Tüm ekşi servis vanaları için NACE MR0175 uyumu doğrulanmalıdır."
+        },
+        {
+          "id": "mod2",
+          "en": "The branch table should be updated to reflect the new header size.",
+          "tr": "Yeni ana hat çapını yansıtmak için branşman tablosu güncellenmelidir."
+        },
+        {
+          "id": "mod3",
+          "en": "Bolting lengths need to be recalculated for thicker spectacle blinds.",
+          "tr": "Daha kalın gözlük körler için cıvata boylarının yeniden hesaplanması gerekiyor."
+        },
+        {
+          "id": "mod4",
+          "en": "Exotic alloy pipes (Inconel/Duplex) must be segregated from carbon steel in the laydown area.",
+          "tr": "Egzotik alaşımlı borular (Inconel/Duplex) stok sahasında karbon çelikten ayrılmalıdır."
+        },
+        {
+          "id": "mod5",
+          "en": "The piping class index should be cross-checked with the process line list.",
+          "tr": "Borulama sınıfı indeksi, proses hat listesi ile çapraz kontrol edilmelidir."
+        },
+        {
+          "id": "mod6",
+          "en": "Positive Material Identification (PMI) must be performed on all stainless steel welds.",
+          "tr": "Tüm paslanmaz çelik kaynaklarında Pozitif Malzeme Tanımlama (PMI) yapılmalıdır."
+        },
+        {
+          "id": "mod7",
+          "en": "Long-lead items need to be identified early to avoid procurement bottlenecks.",
+          "tr": "Satın alma darboğazlarını önlemek için uzun teslim süreli kalemler erkenden belirlenmelidir."
+        },
+        {
+          "id": "mod8",
+          "en": "Any change in valve end-connection type must be communicated to the layout team immediately.",
+          "tr": "Vana uç bağlantı tipindeki her değişiklik derhal yerleşim (layout) ekibine bildirilmelidir."
+        }
+      ]
+    },
+    {
+      "k": "SHALL",
+      "name": "Contractual / Spec Passive",
+      "formula": "shall be + V3",
+      "level": "B2",
+      "meaning": "...edilecektir / ...yapılması sözleşmesel olarak zorunludur",
+      "use": "PMS, MR, ITP, ASME/API şartnameleri ve resmi sözleşme metinleri.",
+      "wrong": "All butt-weld fittings shall be supply as seamless.",
+      "right": "All butt-weld fittings shall be supplied as seamless.",
+      "ex": [
+        {
+          "id": "shall1",
+          "en": "Resolution shall be obtained from the Company in writing before fabrication.",
+          "tr": "İmalattan önce Şirketten (Müşteriden) yazılı çözüm/onay alınacaktır."
+        },
+        {
+          "id": "shall2",
+          "en": "All pipes 2 inches and above shall be beveled per ASME B16.25.",
+          "tr": "2 inç ve üzeri tüm borular ASME B16.25'e göre kaynak ağzı açılmış olarak tedarik edilecektir."
+        },
+        {
+          "id": "shall3",
+          "en": "Material Test Reports (EN 10204 3.1) shall be submitted with every shipment.",
+          "tr": "Malzeme Test Sertifikaları (EN 10204 3.1) her sevkiyatla birlikte sunulacaktır."
+        },
+        {
+          "id": "shall4",
+          "en": "Hydrostatic testing shall be witnessed by the client's QA/QC representative.",
+          "tr": "Hidrostatik test müşteri QA/QC temsilcisi tarafından tanıklık edilerek (witness) yapılacaktır."
+        },
+        {
+          "id": "shall5",
+          "en": "No substitution of specified materials shall be permitted without prior written approval.",
+          "tr": "Önceden yazılı onay alınmaksızın belirtilen malzemelerin yerine ikame yapılmasına izin verilmeyecektir."
+        },
+        {
+          "id": "shall6",
+          "en": "All threaded connections shall be seal-welded where specified in the PMS.",
+          "tr": "PMS'de belirtilen yerlerde tüm dişli bağlantılar sızdırmazlık kaynağı (seal-weld) ile kapatılacaktır."
+        },
+        {
+          "id": "shall7",
+          "en": "Reinforcement pads shall be provided where branch-to-header calculations require them.",
+          "tr": "Branşman-ana hat hesaplarının gerektirdiği yerlerde takviye plakaları (repad) sağlanacaktır."
+        },
+        {
+          "id": "shall8",
+          "en": "All valve bodies shall be marked with heat number, size, and pressure rating.",
+          "tr": "Tüm vana gövdeleri döküm numarası, çap ve basınç sınıfı ile markalanacaktır."
+        }
+      ]
+    },
+    {
+      "k": "CONT",
+      "name": "Present Continuous Passive",
+      "formula": "is / are (currently) being + V3",
+      "level": "B2",
+      "meaning": "Şu anda ...edilmektedir / ...yapılıyor",
+      "use": "Haftalık ilerleme toplantıları, anlık durum raporları.",
+      "wrong": "The TBE is currently reviewing by our lead engineer.",
+      "right": "The TBE is currently being reviewed by our lead engineer.",
+      "ex": [
+        {
+          "id": "cont1",
+          "en": "The Piping Material Specification is currently being updated to Rev. C.",
+          "tr": "Boru Malzeme Şartnamesi şu anda Rev. C'ye güncellenmektedir."
+        },
+        {
+          "id": "cont2",
+          "en": "Vendor bids are being evaluated against the technical requirements.",
+          "tr": "Tedarikçi teklifleri teknik gereksinimlere göre değerlendirilmektedir."
+        },
+        {
+          "id": "cont3",
+          "en": "Isometric MTOs are being extracted from the 3D model this week.",
+          "tr": "İzometrik MTO'lar bu hafta 3D modelden çıkarılmaktadır."
+        },
+        {
+          "id": "cont4",
+          "en": "Client comments on the CRS are currently being addressed by the material team.",
+          "tr": "CRS üzerindeki müşteri yorumları şu anda malzeme ekibi tarafından yanıtlanmaktadır."
+        },
+        {
+          "id": "cont5",
+          "en": "The sour service valve package is being re-quoted by three approved vendors.",
+          "tr": "Ekşi servis vana paketi üç onaylı tedarikçi tarafından yeniden fiyatlandırılmaktadır."
+        },
+        {
+          "id": "cont6",
+          "en": "Wall thickness calculations are being checked by the stress engineering group.",
+          "tr": "Et kalınlığı hesapları stres mühendisliği grubu tarafından kontrol edilmektedir."
+        },
+        {
+          "id": "cont7",
+          "en": "Vendor inspection schedules are being coordinated with the QA/QC department.",
+          "tr": "Tedarikçi muayene takvimleri QA/QC departmanı ile koordine edilmektedir."
+        },
+        {
+          "id": "cont8",
+          "en": "Non-conformance root causes are currently being investigated at the fabrication shop.",
+          "tr": "Uygunsuzluk kök nedenleri şu anda imalat atölyesinde araştırılmaktadır."
+        }
+      ]
+    },
+    {
+      "k": "PERF",
+      "name": "Present Perfect Passive",
+      "formula": "has / have (already) been + V3",
+      "level": "B2",
+      "meaning": "...edildi / ...yapılmış durumda (sonucu şu an geçerli)",
+      "use": "Tamamlanan işleri onaylama, bir sonraki faza geçiş bildirimi.",
+      "wrong": "The specialty item list has already submit.",
+      "right": "The specialty item list has already been submitted.",
+      "ex": [
+        {
+          "id": "perf1",
+          "en": "All client comments on the CRS have been closed.",
+          "tr": "CRS üzerindeki tüm müşteri yorumları kapatıldı."
+        },
+        {
+          "id": "perf2",
+          "en": "The Purchase Order (PO) has been awarded to the qualified vendor.",
+          "tr": "Satın Alma Siparişi (PO) kalifiye tedarikçiye verildi."
+        },
+        {
+          "id": "perf3",
+          "en": "The MRQ package has already been issued for vendor bidding.",
+          "tr": "MRQ paketi tedarikçi teklifleri için halihazırda yayınlandı."
+        },
+        {
+          "id": "perf4",
+          "en": "All dimensional discrepancies have been resolved in the latest revision.",
+          "tr": "Tüm boyutsal tutarsızlıklar en son revizyonda çözüldü."
+        },
+        {
+          "id": "perf5",
+          "en": "The valve datasheet has been approved with no comments (Code A).",
+          "tr": "Vana bilgi föyü yorumsuz olarak (Code A) onaylandı."
+        },
+        {
+          "id": "perf6",
+          "en": "Three technical queries have been answered by the licensor.",
+          "tr": "Üç teknik sorgu lisansör tarafından yanıtlandı."
+        },
+        {
+          "id": "perf7",
+          "en": "The pipe support MTO has been reconciled with the civil foundation drawings.",
+          "tr": "Boru desteği MTO'su inşaat temel çizimleriyle uyumlu hale getirildi."
+        },
+        {
+          "id": "perf8",
+          "en": "An NCR has been raised for the damaged flange faces received at site.",
+          "tr": "Sahaya hasarlı ulaşan flanş yüzeyleri için bir NCR açıldı."
+        }
+      ]
+    },
+    {
+      "k": "MODPERF",
+      "name": "Modal Perfect Passive",
+      "formula": "should / must / could have been + V3",
+      "level": "C1",
+      "meaning": "...edilmiş olmalıydı / ...edilebilirdi (Geçmişe dönük teknik değerlendirme ve NCR kök neden analizi)",
+      "use": "",
+      "wrong": "This clash should be checked at the 60% model review.",
+      "right": "This clash should have been checked at the 60% model review.",
+      "ex": [
+        {
+          "id": "modperf1",
+          "en": "The flange rating mismatch should have been caught during the TBE stage.",
+          "tr": "Flanş basınç sınıfı uyumsuzluğu TBE aşamasında yakalanmış olmalıydı."
+        },
+        {
+          "id": "modperf2",
+          "en": "Rework could have been avoided if the VDR had been completed on time.",
+          "tr": "Tedarikçi doküman incelemesi zamanında tamamlansaydı yeniden işleme önlenebilirdi."
+        },
+        {
+          "id": "modperf3",
+          "en": "Post-weld heat treatment (PWHT) requirements should have been specified in the MRQ.",
+          "tr": "Kaynak sonrası ısıl işlem (PWHT) gereksinimleri MRQ'da belirtilmiş olmalıydı."
+        },
+        {
+          "id": "modperf4",
+          "en": "This long-lead specialty item ought to have been ordered prior to bulk piping.",
+          "tr": "Bu uzun teslim süreli özel kalem, toplu borulama malzemelerinden önce sipariş edilmiş olmalıydı."
+        },
+        {
+          "id": "modperf5",
+          "en": "The corrosion allowance discrepancy might have been overlooked due to a P&ID hold.",
+          "tr": "Korozyon payı tutarsızlığı bir P&ID HOLD'u nedeniyle gözden kaçırılmış olabilir."
+        },
+        {
+          "id": "modperf6",
+          "en": "Impact testing requirements should have been verified for low-temperature service.",
+          "tr": "Düşük sıcaklık servisi için darbe testi gereksinimleri doğrulanmış olmalıydı."
+        },
+        {
+          "id": "modperf7",
+          "en": "The vendor deviation request could have been rejected earlier in the bidding cycle.",
+          "tr": "Tedarikçi sapma talebi ihale sürecinin başlarında reddedilebilirdi."
+        },
+        {
+          "id": "modperf8",
+          "en": "Surplus material quantities would have been minimized if isometric MTOs had been frozen.",
+          "tr": "İzometrik MTO'lar dondurulmuş olsaydı fazla malzeme miktarları en aza indirilebilirdi."
+        }
+      ]
+    },
+    {
+      "k": "INV",
+      "name": "Formal Conditional Inversion Passive",
+      "formula": "Should + özne + be + V3 … · Were + özne + to be + V3 … · Had + özne + been + V3 …",
+      "level": "C2",
+      "meaning": "Eğer ...edilirse / ...edilecek olursa (If kullanmadan en üst düzey şartname/sözleşme resmiyeti)",
+      "use": "",
+      "wrong": "Should any deviation is found, vendor must notify EPC.",
+      "right": "Should any deviation be found, the vendor must notify the EPC contractor.",
+      "ex": [
+        {
+          "id": "inv1",
+          "en": "Should any discrepancy be identified between the P&ID and PMS, the stricter requirement shall govern.",
+          "tr": "P&ID ile PMS arasında herhangi bir tutarsızlık tespit edilirse, daha katı olan gereksinim geçerli olacaktır."
+        },
+        {
+          "id": "inv2",
+          "en": "Were the delivery schedule to be compromised, an expedited air-freight plan would be required.",
+          "tr": "Teslimat takvimi riske girecek olursa, hızlandırılmış hava kargo planı gerekecektir."
+        },
+        {
+          "id": "inv3",
+          "en": "Should additional wall thickness be mandated by stress analysis, the MTO shall be revised accordingly.",
+          "tr": "Stres analizi tarafından ek et kalınlığı zorunlu kılınırsa, MTO buna göre revize edilecektir."
+        },
+        {
+          "id": "inv4",
+          "en": "Were an unapproved material grade to be supplied, it would be rejected at the vendor's expense.",
+          "tr": "Onaylanmamış bir malzeme kalitesi tedarik edilecek olursa, masrafları tedarikçiye ait olmak üzere reddedilecektir."
+        },
+        {
+          "id": "inv5",
+          "en": "Should any comment remain unresolved on the CRS, IFC issuance shall be withheld.",
+          "tr": "CRS üzerinde çözülmemiş herhangi bir yorum kalırsa, IFC yayını bekletilecektir."
+        },
+        {
+          "id": "inv6",
+          "en": "Had the vendor been notified earlier, the machining of the valve body could have been halted.",
+          "tr": "Tedarikçiye daha erken bildirilmiş olsaydı, vana gövdesinin talaşlı imalatı durdurulabilirdi."
+        },
+        {
+          "id": "inv7",
+          "en": "Should sour service conditions be extended to utility lines, NACE compliance must be enforced.",
+          "tr": "Ekşi servis koşulları yardımcı tesislere (utility) genişletilirse, NACE uyumu zorunlu tutulmalıdır."
+        },
+        {
+          "id": "inv8",
+          "en": "Were the client to waive the witness inspection, a formal release note would still be issued.",
+          "tr": "Müşteri tanıklık muayenesinden feragat edecek olsa bile, yine de resmi bir serbest bırakma notu düzenlenecektir."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "epcd01",
+      "term": "PMS",
+      "pronunciation": "",
+      "translation": "Piping Material Specification — boru malzeme şartnamesi",
+      "level": "B1",
+      "pos": "n",
+      "def": "the document that defines pipe classes, materials and ratings",
+      "sentences": [
+        "The PMS defines pipe classes and ratings.",
+        "The PMS is currently being updated to Rev. C."
+      ],
+      "translations": [
+        "PMS boru sınıflarını ve basınç sınıflarını tanımlar.",
+        "PMS şu anda Rev. C'ye güncelleniyor."
+      ],
+      "explanation": "the document that defines pipe classes, materials and ratings",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd02",
+      "term": "MTO",
+      "pronunciation": "",
+      "translation": "Material Take-Off — malzeme metraj listesi",
+      "level": "B1",
+      "pos": "n",
+      "def": "a list of material quantities counted from drawings or the 3D model",
+      "sentences": [
+        "The bulk MTO is extracted from the P&IDs.",
+        "The updated MTO will be issued tomorrow."
+      ],
+      "translations": [
+        "Toplu MTO P&ID'lerden çıkarılır.",
+        "Güncellenmiş MTO yarın yayınlanacak."
+      ],
+      "explanation": "a list of material quantities counted from drawings or the 3D model",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd03",
+      "term": "MRQ",
+      "pronunciation": "",
+      "translation": "Material Requisition — malzeme talep şartnamesi",
+      "level": "B1",
+      "pos": "n",
+      "def": "a technical document sent to vendors to request quotations or to order material",
+      "sentences": [
+        "The MRQ is issued to obtain vendor bids.",
+        "The revised MRQ will be sent to procurement this afternoon."
+      ],
+      "translations": [
+        "MRQ tedarikçi teklifleri almak için yayınlanır.",
+        "Revize MRQ bu öğleden sonra satın almaya gönderilecek."
+      ],
+      "explanation": "a technical document sent to vendors to request quotations or to order material",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd04",
+      "term": "TBE",
+      "pronunciation": "",
+      "translation": "Technical Bid Evaluation — teknik teklif değerlendirmesi",
+      "level": "B1",
+      "pos": "n",
+      "def": "a comparison of vendor offers against the technical requirements",
+      "sentences": [
+        "The TBE compares offers against the MR.",
+        "The TBE is currently being reviewed by our lead engineer."
+      ],
+      "translations": [
+        "TBE teklifleri MR'a göre karşılaştırır.",
+        "TBE şu anda baş mühendisimiz tarafından inceleniyor."
+      ],
+      "explanation": "a comparison of vendor offers against the technical requirements",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd05",
+      "term": "VDS",
+      "pronunciation": "",
+      "translation": "Valve Data Sheet — vana bilgi föyü",
+      "level": "B1",
+      "pos": "n",
+      "def": "a sheet that lists the body, trim, end connection and test details of a valve",
+      "sentences": [
+        "The VDS details trim, body and test codes.",
+        "This VDS is to be verified before PO."
+      ],
+      "translations": [
+        "VDS trim, gövde ve test kodlarını detaylandırır.",
+        "Bu VDS PO'dan önce doğrulanmalı."
+      ],
+      "explanation": "a sheet that lists the body, trim, end connection and test details of a valve",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd06",
+      "term": "P&ID",
+      "pronunciation": "",
+      "translation": "Piping & Instrumentation Diagram — borulama ve enstrümantasyon diyagramı",
+      "level": "B1",
+      "pos": "n",
+      "def": "the main process drawing that shows lines, valves and instruments",
+      "sentences": [
+        "Line sizes are checked on the P&ID.",
+        "Line class 300# is to be checked against the latest P&ID."
+      ],
+      "translations": [
+        "Hat çapları P&ID üzerinde kontrol edilir.",
+        "300# hat sınıfı en güncel P&ID'ye göre kontrol edilecek."
+      ],
+      "explanation": "the main process drawing that shows lines, valves and instruments",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd07",
+      "term": "PO",
+      "pronunciation": "",
+      "translation": "Purchase Order — satın alma siparişi",
+      "level": "B1",
+      "pos": "n",
+      "def": "the official order sent to a vendor to buy material",
+      "sentences": [
+        "The PO is awarded after TBE approval.",
+        "The PO has been awarded to the qualified vendor."
+      ],
+      "translations": [
+        "PO, TBE onayından sonra verilir.",
+        "PO kalifiye tedarikçiye verildi."
+      ],
+      "explanation": "the official order sent to a vendor to buy material",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd08",
+      "term": "TQ",
+      "pronunciation": "",
+      "translation": "Technical Query — teknik sorgu",
+      "level": "B1",
+      "pos": "n",
+      "def": "a formal technical question sent to the client, licensor or vendor",
+      "sentences": [
+        "A TQ was raised to clarify PWHT.",
+        "Items marked as HOLD are to be clarified via TQ."
+      ],
+      "translations": [
+        "PWHT'yi netleştirmek için bir TQ açıldı.",
+        "HOLD işaretli kalemler TQ ile netleştirilecek."
+      ],
+      "explanation": "a formal technical question sent to the client, licensor or vendor",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd09",
+      "term": "RFI",
+      "pronunciation": "",
+      "translation": "Request for Information — bilgi talebi",
+      "level": "B1",
+      "pos": "n",
+      "def": "a formal request for missing information",
+      "sentences": [
+        "We sent an RFI to the client about the design temperature.",
+        "The RFI has been answered by the process team."
+      ],
+      "translations": [
+        "Tasarım sıcaklığı için müşteriye RFI gönderdik.",
+        "RFI proses ekibi tarafından cevaplandı."
+      ],
+      "explanation": "a formal request for missing information",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd10",
+      "term": "CRS",
+      "pronunciation": "",
+      "translation": "Comment Resolution Sheet — yorum çözüm tablosu",
+      "level": "B2",
+      "pos": "n",
+      "def": "a table where each client comment and its reply are tracked until closed",
+      "sentences": [
+        "All CRS comments must be closed.",
+        "Client comments on the CRS are being addressed by the material team."
+      ],
+      "translations": [
+        "Tüm CRS yorumları kapatılmalı.",
+        "CRS'teki müşteri yorumları malzeme ekibince yanıtlanıyor."
+      ],
+      "explanation": "a table where each client comment and its reply are tracked until closed",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd11",
+      "term": "VDR",
+      "pronunciation": "",
+      "translation": "Vendor Document Review — tedarikçi doküman incelemesi",
+      "level": "B2",
+      "pos": "n",
+      "def": "the review of vendor drawings and documents after the PO",
+      "sentences": [
+        "The VDR tracks vendor drawings after the PO.",
+        "Rework could have been avoided if the VDR had been completed on time."
+      ],
+      "translations": [
+        "VDR, PO'dan sonra tedarikçi çizimlerini takip eder.",
+        "VDR zamanında tamamlansaydı yeniden işleme önlenebilirdi."
+      ],
+      "explanation": "the review of vendor drawings and documents after the PO",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd12",
+      "term": "ITP",
+      "pronunciation": "",
+      "translation": "Inspection and Test Plan — muayene ve test planı",
+      "level": "B2",
+      "pos": "n",
+      "def": "a plan that lists inspections, tests, hold and witness points",
+      "sentences": [
+        "Hold points are defined in the ITP.",
+        "The vendor's ITP has been approved with comments."
+      ],
+      "translations": [
+        "Durdurma noktaları ITP'de tanımlanır.",
+        "Tedarikçinin ITP'si yorumlu onaylandı."
+      ],
+      "explanation": "a plan that lists inspections, tests, hold and witness points",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd13",
+      "term": "MTR",
+      "pronunciation": "",
+      "translation": "Mill Test Report — fabrika malzeme test sertifikası",
+      "level": "B2",
+      "pos": "n",
+      "def": "a certificate that proves the chemical and mechanical properties of a material",
+      "sentences": [
+        "The MTR proves chemical and mechanical properties.",
+        "Please ensure that all MTRs are attached to the shipping dossier."
+      ],
+      "translations": [
+        "MTR kimyasal ve mekanik özellikleri kanıtlar.",
+        "Lütfen tüm MTR'lerin sevkiyat dosyasına eklendiğinden emin olun."
+      ],
+      "explanation": "a certificate that proves the chemical and mechanical properties of a material",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd14",
+      "term": "NCR",
+      "pronunciation": "",
+      "translation": "Non-Conformance Report — uygunsuzluk raporu",
+      "level": "B2",
+      "pos": "n",
+      "def": "a report raised when material or work does not meet requirements",
+      "sentences": [
+        "An NCR was issued for wrong marking.",
+        "An NCR has been raised for the damaged flange faces."
+      ],
+      "translations": [
+        "Yanlış markalama için bir NCR düzenlendi.",
+        "Hasarlı flanş yüzeyleri için NCR açıldı."
+      ],
+      "explanation": "a report raised when material or work does not meet requirements",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd15",
+      "term": "SP List",
+      "pronunciation": "",
+      "translation": "Specialty Item List — özel borulama ekipmanları listesi",
+      "level": "B2",
+      "pos": "n",
+      "def": "a list of special piping items such as steam traps, strainers and hoses",
+      "sentences": [
+        "Steam traps and strainers are on the SP List.",
+        "The SP List is to be updated prior to MRQ issue."
+      ],
+      "translations": [
+        "Buhar kapanları ve süzgeçler SP List'tedir.",
+        "SP List, MRQ yayınından önce güncellenecek."
+      ],
+      "explanation": "a list of special piping items such as steam traps, strainers and hoses",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd16",
+      "term": "BOM",
+      "pronunciation": "",
+      "translation": "Bill of Materials — malzeme listesi (izometrik)",
+      "level": "B1",
+      "pos": "n",
+      "def": "the list of exact items needed to fabricate a spool or isometric",
+      "sentences": [
+        "The isometric BOM lists exact spool items.",
+        "The BOM must be checked against the MTO."
+      ],
+      "translations": [
+        "İzometrik BOM tam spool kalemlerini listeler.",
+        "BOM, MTO'ya göre kontrol edilmeli."
+      ],
+      "explanation": "the list of exact items needed to fabricate a spool or isometric",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcd17",
+      "term": "IFC",
+      "pronunciation": "",
+      "translation": "Issued for Construction — inşaat için yayınlandı",
+      "level": "B2",
+      "pos": "phr",
+      "def": "the document status that allows fabrication and construction to start",
+      "sentences": [
+        "Fabrication starts after IFC release.",
+        "This clash should be resolved prior to IFC issue."
+      ],
+      "translations": [
+        "İmalat IFC yayınından sonra başlar.",
+        "Bu çakışma IFC çıkışından önce çözülmeli."
+      ],
+      "explanation": "the document status that allows fabrication and construction to start",
+      "category": "epc:docs"
+    },
+    {
+      "id": "epcv01",
+      "term": "check",
+      "pronunciation": "",
+      "translation": "kontrol etmek",
+      "level": "B1",
+      "pos": "v",
+      "def": "to look at something to make sure it is correct",
+      "sentences": [
+        "Line class 300# is to be checked against the latest P&ID.",
+        "Please check the bolt lengths before you issue the MTO."
+      ],
+      "translations": [
+        "300# hat sınıfı en güncel P&ID'ye göre kontrol edilecek.",
+        "MTO'yu yayınlamadan önce cıvata boylarını kontrol et."
+      ],
+      "explanation": "V3: checked · to look at something to make sure it is correct",
+      "category": "epc:verbs",
+      "v3": "checked"
+    },
+    {
+      "id": "epcv02",
+      "term": "verify",
+      "pronunciation": "",
+      "translation": "doğrulamak, teyit etmek",
+      "level": "B1",
+      "pos": "v",
+      "def": "to prove or confirm that something is correct",
+      "sentences": [
+        "Flange face finishes are to be verified per ASME B16.5.",
+        "We will verify the flange rating and get back to you."
+      ],
+      "translations": [
+        "Flanş yüzey işlemeleri ASME B16.5'e göre doğrulanacak.",
+        "Flanş sınıfını doğrulayıp size döneceğiz."
+      ],
+      "explanation": "V3: verified · to prove or confirm that something is correct",
+      "category": "epc:verbs",
+      "v3": "verified"
+    },
+    {
+      "id": "epcv03",
+      "term": "approve",
+      "pronunciation": "",
+      "translation": "onaylamak",
+      "level": "B1",
+      "pos": "v",
+      "def": "to officially accept something",
+      "sentences": [
+        "The valve datasheet has been approved with no comments.",
+        "The client approved the revised PMS."
+      ],
+      "translations": [
+        "Vana bilgi föyü yorumsuz onaylandı.",
+        "Müşteri revize PMS'i onayladı."
+      ],
+      "explanation": "V3: approved · to officially accept something",
+      "category": "epc:verbs",
+      "v3": "approved"
+    },
+    {
+      "id": "epcv04",
+      "term": "submit",
+      "pronunciation": "",
+      "translation": "sunmak, teslim etmek",
+      "level": "B1",
+      "pos": "v",
+      "def": "to formally give a document for review or approval",
+      "sentences": [
+        "All vendor deviations are to be submitted in the compliance matrix.",
+        "The updated PMS will be submitted to the client tomorrow."
+      ],
+      "translations": [
+        "Tüm tedarikçi sapmaları uyumluluk matrisinde sunulacak.",
+        "Güncel PMS yarın müşteriye sunulacak."
+      ],
+      "explanation": "V3: submitted · to formally give a document for review or approval",
+      "category": "epc:verbs",
+      "v3": "submitted"
+    },
+    {
+      "id": "epcv05",
+      "term": "issue",
+      "pronunciation": "",
+      "translation": "yayınlamak, çıkarmak",
+      "level": "B1",
+      "pos": "v",
+      "def": "to officially release a document",
+      "sentences": [
+        "The MRQ package has already been issued for vendor bidding.",
+        "We will issue the MTO after the model review."
+      ],
+      "translations": [
+        "MRQ paketi teklif için zaten yayınlandı.",
+        "MTO'yu model incelemesinden sonra yayınlayacağız."
+      ],
+      "explanation": "V3: issued · to officially release a document",
+      "category": "epc:verbs",
+      "v3": "issued"
+    },
+    {
+      "id": "epcv06",
+      "term": "revise",
+      "pronunciation": "",
+      "translation": "revize etmek",
+      "level": "B1",
+      "pos": "v",
+      "def": "to change a document to correct or update it",
+      "sentences": [
+        "The MTO shall be revised accordingly.",
+        "The vendor revised the GA drawing twice."
+      ],
+      "translations": [
+        "MTO buna göre revize edilecek.",
+        "Tedarikçi GA çizimini iki kez revize etti."
+      ],
+      "explanation": "V3: revised · to change a document to correct or update it",
+      "category": "epc:verbs",
+      "v3": "revised"
+    },
+    {
+      "id": "epcv07",
+      "term": "update",
+      "pronunciation": "",
+      "translation": "güncellemek",
+      "level": "B1",
+      "pos": "v",
+      "def": "to add the latest information to something",
+      "sentences": [
+        "The branch table should be updated to reflect the new header size.",
+        "I updated the line list this morning."
+      ],
+      "translations": [
+        "Branşman tablosu yeni ana hat çapına göre güncellenmeli.",
+        "Hat listesini bu sabah güncelledim."
+      ],
+      "explanation": "V3: updated · to add the latest information to something",
+      "category": "epc:verbs",
+      "v3": "updated"
+    },
+    {
+      "id": "epcv08",
+      "term": "clarify",
+      "pronunciation": "",
+      "translation": "netleştirmek",
+      "level": "B1",
+      "pos": "v",
+      "def": "to make something clear by giving more information",
+      "sentences": [
+        "Items marked as HOLD are to be clarified via TQ.",
+        "Could you clarify the design temperature?"
+      ],
+      "translations": [
+        "HOLD işaretli kalemler TQ ile netleştirilecek.",
+        "Tasarım sıcaklığını netleştirebilir misiniz?"
+      ],
+      "explanation": "V3: clarified · to make something clear by giving more information",
+      "category": "epc:verbs",
+      "v3": "clarified"
+    },
+    {
+      "id": "epcv09",
+      "term": "incorporate",
+      "pronunciation": "",
+      "translation": "(yorumu/revizyonu) işlemek, dahil etmek",
+      "level": "B2",
+      "pos": "v",
+      "def": "to include comments or changes in a document",
+      "sentences": [
+        "Comment noted and incorporated.",
+        "All client comments were incorporated in Rev. B."
+      ],
+      "translations": [
+        "Yorum not edildi ve işlendi.",
+        "Tüm müşteri yorumları Rev. B'ye işlendi."
+      ],
+      "explanation": "V3: incorporated · to include comments or changes in a document",
+      "category": "epc:verbs",
+      "v3": "incorporated"
+    },
+    {
+      "id": "epcv10",
+      "term": "evaluate",
+      "pronunciation": "",
+      "translation": "değerlendirmek",
+      "level": "B2",
+      "pos": "v",
+      "def": "to judge the quality or value of something",
+      "sentences": [
+        "Vendor bids are being evaluated against the technical requirements.",
+        "We need to evaluate three offers by Friday."
+      ],
+      "translations": [
+        "Tedarikçi teklifleri teknik gereksinimlere göre değerlendiriliyor.",
+        "Cumaya kadar üç teklifi değerlendirmemiz lazım."
+      ],
+      "explanation": "V3: evaluated · to judge the quality or value of something",
+      "category": "epc:verbs",
+      "v3": "evaluated"
+    },
+    {
+      "id": "epcv11",
+      "term": "comply",
+      "pronunciation": "",
+      "translation": "uymak, uyumlu olmak",
+      "level": "B2",
+      "pos": "v",
+      "def": "to meet a rule, standard or requirement (comply with)",
+      "sentences": [
+        "The vendor's proposal does not comply with our MR requirements.",
+        "All valves shall comply with API 598."
+      ],
+      "translations": [
+        "Tedarikçinin teklifi MR gereksinimlerimize uymuyor.",
+        "Tüm vanalar API 598'e uymalıdır."
+      ],
+      "explanation": "V3: complied · to meet a rule, standard or requirement (comply with)",
+      "category": "epc:verbs",
+      "v3": "complied"
+    },
+    {
+      "id": "epcv12",
+      "term": "allocate",
+      "pronunciation": "",
+      "translation": "tahsis etmek, ayırmak",
+      "level": "B2",
+      "pos": "v",
+      "def": "to give something to a particular purpose or project",
+      "sentences": [
+        "Surplus piping materials are to be allocated to the next phase.",
+        "We allocated the spare gaskets to Unit 200."
+      ],
+      "translations": [
+        "Fazla boru malzemeleri sonraki faza tahsis edilecek.",
+        "Yedek contaları Ünite 200'e ayırdık."
+      ],
+      "explanation": "V3: allocated · to give something to a particular purpose or project",
+      "category": "epc:verbs",
+      "v3": "allocated"
+    },
+    {
+      "id": "epcv13",
+      "term": "expedite",
+      "pronunciation": "",
+      "translation": "hızlandırmak (tedarik)",
+      "level": "B2",
+      "pos": "v",
+      "def": "to make a delivery or process happen faster",
+      "sentences": [
+        "Delivery must be expedited to meet the milestone.",
+        "Please explore options to expedite the forgings."
+      ],
+      "translations": [
+        "Kilometre taşına yetişmek için teslimat hızlandırılmalı.",
+        "Lütfen dövme parçaları hızlandırma seçeneklerini araştırın."
+      ],
+      "explanation": "V3: expedited · to make a delivery or process happen faster",
+      "category": "epc:verbs",
+      "v3": "expedited"
+    },
+    {
+      "id": "epcv14",
+      "term": "witness",
+      "pronunciation": "",
+      "translation": "tanıklık etmek (teste)",
+      "level": "B2",
+      "pos": "v",
+      "def": "to be present at a test to confirm it is done correctly",
+      "sentences": [
+        "Hydrostatic testing shall be witnessed by the client's QA/QC representative.",
+        "Our inspector will witness the FAT next week."
+      ],
+      "translations": [
+        "Hidrostatik test müşterinin QA/QC temsilcisi tarafından izlenecek.",
+        "Müfettişimiz gelecek hafta FAT'a tanıklık edecek."
+      ],
+      "explanation": "V3: witnessed · to be present at a test to confirm it is done correctly",
+      "category": "epc:verbs",
+      "v3": "witnessed"
+    },
+    {
+      "id": "epcv15",
+      "term": "segregate",
+      "pronunciation": "",
+      "translation": "ayırmak (malzeme/stok)",
+      "level": "C1",
+      "pos": "v",
+      "def": "to keep things separate from each other",
+      "sentences": [
+        "Exotic alloy pipes must be segregated from carbon steel in the laydown area.",
+        "Please segregate the rejected fittings."
+      ],
+      "translations": [
+        "Egzotik alaşımlı borular stok sahasında karbon çelikten ayrılmalı.",
+        "Lütfen reddedilen fitingleri ayırın."
+      ],
+      "explanation": "V3: segregated · to keep things separate from each other",
+      "category": "epc:verbs",
+      "v3": "segregated"
+    },
+    {
+      "id": "epcv16",
+      "term": "waive",
+      "pronunciation": "",
+      "translation": "feragat etmek (test/şart)",
+      "level": "C1",
+      "pos": "v",
+      "def": "to decide not to demand a requirement or right",
+      "sentences": [
+        "The client waived the witness inspection.",
+        "The impact test requirement was waived for this class."
+      ],
+      "translations": [
+        "Müşteri tanıklık muayenesinden feragat etti.",
+        "Bu sınıf için darbe testi şartı kaldırıldı."
+      ],
+      "explanation": "V3: waived · to decide not to demand a requirement or right",
+      "category": "epc:verbs",
+      "v3": "waived"
+    },
+    {
+      "id": "epcv17",
+      "term": "mandate",
+      "pronunciation": "",
+      "translation": "zorunlu kılmak",
+      "level": "C1",
+      "pos": "v",
+      "def": "to officially require something",
+      "sentences": [
+        "ASME B31.3 does not mandate PWHT for this thickness.",
+        "Hardness testing is mandated for sour service."
+      ],
+      "translations": [
+        "ASME B31.3 bu et kalınlığı için PWHT'yi zorunlu kılmıyor.",
+        "Ekşi serviste sertlik testi zorunludur."
+      ],
+      "explanation": "V3: mandated · to officially require something",
+      "category": "epc:verbs",
+      "v3": "mandated"
+    },
+    {
+      "id": "epcv18",
+      "term": "withhold",
+      "pronunciation": "",
+      "translation": "bekletmek, alıkoymak (onay/ödeme)",
+      "level": "C2",
+      "pos": "v",
+      "def": "to refuse to give something until a condition is met",
+      "sentences": [
+        "IFC issuance shall be withheld until all comments are closed.",
+        "Payment will be withheld if certificates are missing."
+      ],
+      "translations": [
+        "Tüm yorumlar kapanana kadar IFC yayını bekletilecek.",
+        "Sertifikalar eksikse ödeme bekletilecek."
+      ],
+      "explanation": "V3: withheld · to refuse to give something until a condition is met",
+      "category": "epc:verbs",
+      "v3": "withheld"
+    },
+    {
+      "id": "epcv19",
+      "term": "raise",
+      "pronunciation": "",
+      "translation": "(TQ, NCR) açmak",
+      "level": "B1",
+      "pos": "v",
+      "def": "to officially start a query, report or issue",
+      "sentences": [
+        "A formal TQ will be raised to the client.",
+        "Please raise an NCR for the wrong heat number."
+      ],
+      "translations": [
+        "Müşteriye resmi bir TQ açılacak.",
+        "Yanlış döküm numarası için lütfen NCR açın."
+      ],
+      "explanation": "V3: raised · to officially start a query, report or issue",
+      "category": "epc:verbs",
+      "v3": "raised"
+    },
+    {
+      "id": "epcv20",
+      "term": "attach",
+      "pronunciation": "",
+      "translation": "eklemek (ek olarak)",
+      "level": "B1",
+      "pos": "v",
+      "def": "to add a file or document to an email or package",
+      "sentences": [
+        "Please find attached the revised MTO.",
+        "All MTRs are to be attached to the shipping dossier."
+      ],
+      "translations": [
+        "Revize MTO'yu ekte bulabilirsiniz.",
+        "Tüm MTR'ler sevkiyat dosyasına eklenecek."
+      ],
+      "explanation": "V3: attached · to add a file or document to an email or package",
+      "category": "epc:verbs",
+      "v3": "attached"
+    },
+    {
+      "id": "epcv21",
+      "term": "reconcile",
+      "pronunciation": "",
+      "translation": "mutabakat yapmak, eşleştirmek",
+      "level": "B2",
+      "pos": "v",
+      "def": "to make two lists or sets of figures agree",
+      "sentences": [
+        "The support MTO has been reconciled with the civil drawings.",
+        "We need to reconcile the site stock with the MTO."
+      ],
+      "translations": [
+        "Destek MTO'su inşaat çizimleriyle eşleştirildi.",
+        "Saha stokunu MTO ile eşleştirmemiz lazım."
+      ],
+      "explanation": "V3: reconciled · to make two lists or sets of figures agree",
+      "category": "epc:verbs",
+      "v3": "reconciled"
+    },
+    {
+      "id": "epcv22",
+      "term": "extract",
+      "pronunciation": "",
+      "translation": "çıkarmak (modelden)",
+      "level": "B1",
+      "pos": "v",
+      "def": "to take information out of a model or document",
+      "sentences": [
+        "Isometric MTOs are being extracted from the 3D model.",
+        "I extracted the valve list from the line list."
+      ],
+      "translations": [
+        "İzometrik MTO'lar 3D modelden çıkarılıyor.",
+        "Vana listesini hat listesinden çıkardım."
+      ],
+      "explanation": "V3: extracted · to take information out of a model or document",
+      "category": "epc:verbs",
+      "v3": "extracted"
+    },
+    {
+      "id": "epcv23",
+      "term": "procure",
+      "pronunciation": "",
+      "translation": "tedarik etmek, satın almak",
+      "level": "B2",
+      "pos": "v",
+      "def": "to obtain or buy material for a project",
+      "sentences": [
+        "Long-lead items must be procured first.",
+        "The flanges were procured from an approved vendor."
+      ],
+      "translations": [
+        "Uzun teslim süreli kalemler önce tedarik edilmeli.",
+        "Flanşlar onaylı bir tedarikçiden alındı."
+      ],
+      "explanation": "V3: procured · to obtain or buy material for a project",
+      "category": "epc:verbs",
+      "v3": "procured"
+    },
+    {
+      "id": "epcv24",
+      "term": "quote",
+      "pronunciation": "",
+      "translation": "fiyat vermek",
+      "level": "B1",
+      "pos": "v",
+      "def": "to give a price for goods or work",
+      "sentences": [
+        "The quoted lead time exceeds our milestone.",
+        "Three vendors quoted for the valve package."
+      ],
+      "translations": [
+        "Teklif edilen teslim süresi kilometre taşımızı aşıyor.",
+        "Vana paketi için üç tedarikçi fiyat verdi."
+      ],
+      "explanation": "V3: quoted · to give a price for goods or work",
+      "category": "epc:verbs",
+      "v3": "quoted"
+    },
+    {
+      "id": "epcv25",
+      "term": "release",
+      "pronunciation": "",
+      "translation": "serbest bırakmak, yayına vermek",
+      "level": "B2",
+      "pos": "v",
+      "def": "to allow a document or material to be used or shipped",
+      "sentences": [
+        "The material was released for shipment after inspection.",
+        "We will release the isometrics for fabrication on Monday."
+      ],
+      "translations": [
+        "Malzeme muayeneden sonra sevkiyata serbest bırakıldı.",
+        "İzometrikleri pazartesi imalata vereceğiz."
+      ],
+      "explanation": "V3: released · to allow a document or material to be used or shipped",
+      "category": "epc:verbs",
+      "v3": "released"
+    },
+    {
+      "id": "epcv26",
+      "term": "freeze",
+      "pronunciation": "",
+      "translation": "dondurmak (tasarım/miktar)",
+      "level": "B2",
+      "pos": "v",
+      "def": "to stop changes to a design or quantity",
+      "sentences": [
+        "Surplus would have been minimized if the MTOs had been frozen.",
+        "Let's freeze the layout after the 90% review."
+      ],
+      "translations": [
+        "MTO'lar dondurulsaydı fazlalık en aza inerdi.",
+        "%90 incelemesinden sonra yerleşimi donduralım."
+      ],
+      "explanation": "V3: frozen · to stop changes to a design or quantity",
+      "category": "epc:verbs",
+      "v3": "frozen"
+    },
+    {
+      "id": "epcv27",
+      "term": "reject",
+      "pronunciation": "",
+      "translation": "reddetmek",
+      "level": "B1",
+      "pos": "v",
+      "def": "to refuse to accept something",
+      "sentences": [
+        "Comment rejected with justification.",
+        "The inspector rejected the damaged pipes."
+      ],
+      "translations": [
+        "Yorum gerekçeli olarak reddedildi.",
+        "Müfettiş hasarlı boruları reddetti."
+      ],
+      "explanation": "V3: rejected · to refuse to accept something",
+      "category": "epc:verbs",
+      "v3": "rejected"
+    },
+    {
+      "id": "epcv28",
+      "term": "supersede",
+      "pronunciation": "",
+      "translation": "yerini almak (yeni revizyon)",
+      "level": "C1",
+      "pos": "v",
+      "def": "to replace an older document or version",
+      "sentences": [
+        "Rev. C supersedes all previous revisions.",
+        "The old datasheet has been superseded by the new one."
+      ],
+      "translations": [
+        "Rev. C önceki tüm revizyonların yerini alır.",
+        "Eski bilgi föyü yenisiyle geçersiz kılındı."
+      ],
+      "explanation": "V3: superseded · to replace an older document or version",
+      "category": "epc:verbs",
+      "v3": "superseded"
+    },
+    {
+      "id": "epcv29",
+      "term": "transmit",
+      "pronunciation": "",
+      "translation": "iletmek (resmi)",
+      "level": "B2",
+      "pos": "v",
+      "def": "to formally send documents to another party",
+      "sentences": [
+        "Formal comments will be transmitted by Friday.",
+        "The documents were transmitted with a transmittal form."
+      ],
+      "translations": [
+        "Resmi yorumlar cumaya kadar iletilecek.",
+        "Dokümanlar bir gönderi formuyla iletildi."
+      ],
+      "explanation": "V3: transmitted · to formally send documents to another party",
+      "category": "epc:verbs",
+      "v3": "transmitted"
+    },
+    {
+      "id": "epcv30",
+      "term": "deviate",
+      "pronunciation": "",
+      "translation": "sapmak",
+      "level": "C1",
+      "pos": "v",
+      "def": "to be different from what is specified (deviate from)",
+      "sentences": [
+        "The vendor deviated from the specified gasket material.",
+        "Do not deviate from the PMS without approval."
+      ],
+      "translations": [
+        "Tedarikçi belirtilen conta malzemesinden saptı.",
+        "Onay olmadan PMS'ten sapma."
+      ],
+      "explanation": "V3: deviated · to be different from what is specified (deviate from)",
+      "category": "epc:verbs",
+      "v3": "deviated"
+    },
+    {
+      "id": "epct01",
+      "term": "seamless",
+      "pronunciation": "",
+      "translation": "dikişsiz",
+      "level": "B1",
+      "pos": "adj",
+      "def": "made without a welded seam",
+      "sentences": [
+        "All pipes up to 16 inches shall be seamless.",
+        "Seamless fittings are required for this class."
+      ],
+      "translations": [
+        "16 inçe kadar tüm borular dikişsiz olacak.",
+        "Bu sınıf için dikişsiz fitingler gerekir."
+      ],
+      "explanation": "made without a welded seam",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct02",
+      "term": "welded",
+      "pronunciation": "",
+      "translation": "kaynaklı",
+      "level": "B1",
+      "pos": "adj",
+      "def": "made by welding plate or strip",
+      "sentences": [
+        "Welded pipe is acceptable above 18 inches.",
+        "The welded joints were checked by radiography."
+      ],
+      "translations": [
+        "18 inç üstünde kaynaklı boru kabul edilir.",
+        "Kaynaklı birleşimler radyografiyle kontrol edildi."
+      ],
+      "explanation": "made by welding plate or strip",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct03",
+      "term": "header",
+      "pronunciation": "",
+      "translation": "ana hat (kolektör)",
+      "level": "B1",
+      "pos": "n",
+      "def": "the main pipe that branches connect to",
+      "sentences": [
+        "The branch table should be updated for the new header size.",
+        "The header runs along the pipe rack."
+      ],
+      "translations": [
+        "Branşman tablosu yeni ana hat çapına göre güncellenmeli.",
+        "Ana hat boru köprüsü boyunca ilerliyor."
+      ],
+      "explanation": "the main pipe that branches connect to",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct04",
+      "term": "branch",
+      "pronunciation": "",
+      "translation": "branşman, kol",
+      "level": "B1",
+      "pos": "n",
+      "def": "a smaller pipe that leaves the header",
+      "sentences": [
+        "Reinforcement pads are required on this branch.",
+        "The 2-inch branch connects to the cooling water header."
+      ],
+      "translations": [
+        "Bu branşmanda takviye plakası gerekiyor.",
+        "2 inçlik branşman soğutma suyu ana hattına bağlanıyor."
+      ],
+      "explanation": "a smaller pipe that leaves the header",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct05",
+      "term": "surplus",
+      "pronunciation": "",
+      "translation": "fazla (malzeme)",
+      "level": "B1",
+      "pos": "n",
+      "def": "an amount that is more than needed",
+      "sentences": [
+        "Surplus materials are to be allocated to the next phase.",
+        "We have a surplus of 40 elbows."
+      ],
+      "translations": [
+        "Fazla malzemeler sonraki faza tahsis edilecek.",
+        "40 dirsek fazlamız var."
+      ],
+      "explanation": "an amount that is more than needed",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct06",
+      "term": "shortage",
+      "pronunciation": "",
+      "translation": "eksik, açık (malzeme)",
+      "level": "B1",
+      "pos": "n",
+      "def": "a situation where there is not enough of something",
+      "sentences": [
+        "Surplus and shortage quantities will be checked after extraction.",
+        "There is a shortage of 6-inch gaskets at site."
+      ],
+      "translations": [
+        "Fazla ve eksik miktarlar çıkarımdan sonra kontrol edilecek.",
+        "Sahada 6 inç conta eksiği var."
+      ],
+      "explanation": "a situation where there is not enough of something",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct07",
+      "term": "quotation",
+      "pronunciation": "",
+      "translation": "fiyat teklifi",
+      "level": "B1",
+      "pos": "n",
+      "def": "a document that gives the price of goods or work",
+      "sentences": [
+        "The vendor sent a quotation for the valves.",
+        "Please send your best quotation by Friday."
+      ],
+      "translations": [
+        "Tedarikçi vanalar için fiyat teklifi gönderdi.",
+        "Lütfen en iyi teklifinizi cumaya kadar gönderin."
+      ],
+      "explanation": "a document that gives the price of goods or work",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct08",
+      "term": "lead time",
+      "pronunciation": "",
+      "translation": "teslim süresi",
+      "level": "B1",
+      "pos": "n",
+      "def": "the time between placing an order and receiving it",
+      "sentences": [
+        "Is this material in stock, or does it have a long lead time?",
+        "The lead time for duplex valves is 24 weeks."
+      ],
+      "translations": [
+        "Bu malzeme stokta mı, yoksa teslim süresi uzun mu?",
+        "Dupleks vanaların teslim süresi 24 hafta."
+      ],
+      "explanation": "the time between placing an order and receiving it",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct09",
+      "term": "deviation",
+      "pronunciation": "",
+      "translation": "sapma",
+      "level": "B2",
+      "pos": "n",
+      "def": "a difference from what is specified",
+      "sentences": [
+        "A technical deviation list must be submitted.",
+        "Should any deviation be found, the vendor must notify us."
+      ],
+      "translations": [
+        "Teknik sapma listesi sunulmalı.",
+        "Herhangi bir sapma bulunursa tedarikçi bize bildirmeli."
+      ],
+      "explanation": "a difference from what is specified",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct10",
+      "term": "exception",
+      "pronunciation": "",
+      "translation": "istisna",
+      "level": "B2",
+      "pos": "n",
+      "def": "something that does not follow the general rule",
+      "sentences": [
+        "The vendor listed two exceptions to the MR.",
+        "No exceptions will be accepted for sour service."
+      ],
+      "translations": [
+        "Tedarikçi MR'a iki istisna listeledi.",
+        "Ekşi serviste istisna kabul edilmeyecek."
+      ],
+      "explanation": "something that does not follow the general rule",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct11",
+      "term": "discrepancy",
+      "pronunciation": "",
+      "translation": "tutarsızlık",
+      "level": "B2",
+      "pos": "n",
+      "def": "a difference between two things that should be the same",
+      "sentences": [
+        "There is a discrepancy between the Line List and the PMS.",
+        "The dimensional discrepancy has been resolved."
+      ],
+      "translations": [
+        "Hat Listesi ile PMS arasında tutarsızlık var.",
+        "Boyutsal tutarsızlık çözüldü."
+      ],
+      "explanation": "a difference between two things that should be the same",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct12",
+      "term": "mismatch",
+      "pronunciation": "",
+      "translation": "uyumsuzluk",
+      "level": "B2",
+      "pos": "n",
+      "def": "a situation where two things do not match",
+      "sentences": [
+        "The flange rating mismatch should have been caught earlier.",
+        "There is a mismatch between the valve and the pipe schedule."
+      ],
+      "translations": [
+        "Flanş sınıfı uyumsuzluğu daha önce yakalanmalıydı.",
+        "Vana ile boru şedülü arasında uyumsuzluk var."
+      ],
+      "explanation": "a situation where two things do not match",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct13",
+      "term": "traceability",
+      "pronunciation": "",
+      "translation": "izlenebilirlik",
+      "level": "B2",
+      "pos": "n",
+      "def": "the ability to follow a material back to its origin",
+      "sentences": [
+        "Traceability must be maintained from mill to site.",
+        "Heat numbers give full traceability."
+      ],
+      "translations": [
+        "İzlenebilirlik fabrikadan sahaya kadar korunmalı.",
+        "Döküm numaraları tam izlenebilirlik sağlar."
+      ],
+      "explanation": "the ability to follow a material back to its origin",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct14",
+      "term": "heat number",
+      "pronunciation": "",
+      "translation": "döküm numarası",
+      "level": "B2",
+      "pos": "n",
+      "def": "the number that identifies a batch of steel",
+      "sentences": [
+        "All valve bodies shall be marked with the heat number.",
+        "Missing heat numbers are to be traced back to the mill."
+      ],
+      "translations": [
+        "Tüm vana gövdeleri döküm numarasıyla markalanacak.",
+        "Eksik döküm numaraları fabrikaya kadar takip edilecek."
+      ],
+      "explanation": "the number that identifies a batch of steel",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct15",
+      "term": "beveled end",
+      "pronunciation": "",
+      "translation": "kaynak ağızlı uç",
+      "level": "B2",
+      "pos": "n",
+      "def": "a pipe end cut at an angle ready for butt welding",
+      "sentences": [
+        "Pipes shall be supplied with beveled ends.",
+        "The beveled end was damaged during transport."
+      ],
+      "translations": [
+        "Borular kaynak ağızlı uçlarla tedarik edilecek.",
+        "Kaynak ağzı nakliyede hasar gördü."
+      ],
+      "explanation": "a pipe end cut at an angle ready for butt welding",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct16",
+      "term": "hold point",
+      "pronunciation": "",
+      "translation": "durdurma noktası",
+      "level": "B2",
+      "pos": "n",
+      "def": "a stage where work must stop until the inspector releases it",
+      "sentences": [
+        "Hold points are defined in the ITP.",
+        "Hydrotest is a hold point for the client."
+      ],
+      "translations": [
+        "Durdurma noktaları ITP'de tanımlanır.",
+        "Hidrotest müşteri için bir durdurma noktasıdır."
+      ],
+      "explanation": "a stage where work must stop until the inspector releases it",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct17",
+      "term": "witness point",
+      "pronunciation": "",
+      "translation": "tanıklık noktası",
+      "level": "B2",
+      "pos": "n",
+      "def": "a stage the inspector may attend, but work can continue if they do not",
+      "sentences": [
+        "Visual inspection is a witness point.",
+        "The client will attend all witness points."
+      ],
+      "translations": [
+        "Gözle muayene bir tanıklık noktasıdır.",
+        "Müşteri tüm tanıklık noktalarına katılacak."
+      ],
+      "explanation": "a stage the inspector may attend, but work can continue if they do not",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct18",
+      "term": "rework",
+      "pronunciation": "",
+      "translation": "yeniden işleme, tamir",
+      "level": "B2",
+      "pos": "n",
+      "def": "work that must be done again because it was wrong",
+      "sentences": [
+        "To avoid rework on site, this clash should be resolved now.",
+        "Rework could have been avoided."
+      ],
+      "translations": [
+        "Sahada yeniden işlemeyi önlemek için bu çakışma şimdi çözülmeli.",
+        "Yeniden işleme önlenebilirdi."
+      ],
+      "explanation": "work that must be done again because it was wrong",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct19",
+      "term": "compliance matrix",
+      "pronunciation": "",
+      "translation": "uyumluluk matrisi",
+      "level": "B2",
+      "pos": "n",
+      "def": "a table that shows how each requirement is met",
+      "sentences": [
+        "All deviations are to be submitted in the compliance matrix.",
+        "The vendor did not fill in the compliance matrix."
+      ],
+      "translations": [
+        "Tüm sapmalar uyumluluk matrisinde sunulacak.",
+        "Tedarikçi uyumluluk matrisini doldurmadı."
+      ],
+      "explanation": "a table that shows how each requirement is met",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct20",
+      "term": "sour service",
+      "pronunciation": "",
+      "translation": "ekşi servis (H₂S'li)",
+      "level": "C1",
+      "pos": "n",
+      "def": "service with H2S that can cause cracking (NACE MR0175)",
+      "sentences": [
+        "NACE compliance must be verified for all sour service valves.",
+        "A TQ will be raised regarding the sour service boundary."
+      ],
+      "translations": [
+        "Tüm ekşi servis vanalarında NACE uyumu doğrulanmalı.",
+        "Ekşi servis sınırı için TQ açılacak."
+      ],
+      "explanation": "service with H2S that can cause cracking (NACE MR0175)",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct21",
+      "term": "PWHT",
+      "pronunciation": "",
+      "translation": "kaynak sonrası ısıl işlem",
+      "level": "C1",
+      "pos": "n",
+      "def": "post-weld heat treatment that reduces stresses after welding",
+      "sentences": [
+        "PWHT requirements should have been specified in the MRQ.",
+        "ASME B31.3 does not mandate PWHT for this thickness."
+      ],
+      "translations": [
+        "PWHT gereksinimleri MRQ'da belirtilmeliydi.",
+        "ASME B31.3 bu kalınlık için PWHT'yi zorunlu kılmıyor."
+      ],
+      "explanation": "post-weld heat treatment that reduces stresses after welding",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct22",
+      "term": "PMI",
+      "pronunciation": "",
+      "translation": "pozitif malzeme tanımlama",
+      "level": "C1",
+      "pos": "n",
+      "def": "positive material identification: a test that confirms the alloy",
+      "sentences": [
+        "PMI must be performed on all stainless steel welds.",
+        "The PMI results confirmed 316L material."
+      ],
+      "translations": [
+        "Tüm paslanmaz kaynaklarda PMI yapılmalı.",
+        "PMI sonuçları 316L malzemeyi doğruladı."
+      ],
+      "explanation": "positive material identification: a test that confirms the alloy",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct23",
+      "term": "order of precedence",
+      "pronunciation": "",
+      "translation": "doküman öncelik sırası",
+      "level": "C1",
+      "pos": "phr",
+      "def": "the rule that says which document wins when documents conflict",
+      "sentences": [
+        "Follow the order of precedence in the contract.",
+        "Per the order of precedence, the PMS governs over the datasheet."
+      ],
+      "translations": [
+        "Sözleşmedeki öncelik sırasını izleyin.",
+        "Öncelik sırasına göre PMS bilgi föyüne üstün gelir."
+      ],
+      "explanation": "the rule that says which document wins when documents conflict",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct24",
+      "term": "null and void",
+      "pronunciation": "",
+      "translation": "hükümsüz ve geçersiz",
+      "level": "C2",
+      "pos": "phr",
+      "def": "having no legal force",
+      "sentences": [
+        "Any deviation not approved in writing shall be considered null and void.",
+        "The old agreement is now null and void."
+      ],
+      "translations": [
+        "Yazılı onaylanmayan her sapma geçersiz sayılacak.",
+        "Eski anlaşma artık hükümsüz."
+      ],
+      "explanation": "having no legal force",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct25",
+      "term": "deemed acceptable",
+      "pronunciation": "",
+      "translation": "kabul edilebilir sayılan",
+      "level": "C1",
+      "pos": "phr",
+      "def": "considered to be acceptable",
+      "sentences": [
+        "The proposed alternative is deemed acceptable.",
+        "Minor marks on the coating are deemed acceptable."
+      ],
+      "translations": [
+        "Önerilen alternatif kabul edilebilir sayılıyor.",
+        "Kaplamadaki küçük izler kabul edilebilir sayılır."
+      ],
+      "explanation": "considered to be acceptable",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct26",
+      "term": "prior to",
+      "pronunciation": "",
+      "translation": "öncesinde",
+      "level": "C1",
+      "pos": "phr",
+      "def": "before (formal)",
+      "sentences": [
+        "The SP List is to be updated prior to MRQ issue.",
+        "Certificates must be submitted prior to dispatch."
+      ],
+      "translations": [
+        "SP List, MRQ yayınından önce güncellenecek.",
+        "Sertifikalar sevkiyattan önce sunulmalı."
+      ],
+      "explanation": "before (formal)",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct27",
+      "term": "subsequent to",
+      "pronunciation": "",
+      "translation": "sonrasında",
+      "level": "C1",
+      "pos": "phr",
+      "def": "after (formal)",
+      "sentences": [
+        "Subsequent to PO award, the VDR process starts.",
+        "Subsequent to the hydrotest, the line was drained."
+      ],
+      "translations": [
+        "PO verildikten sonra VDR süreci başlar.",
+        "Hidrotestten sonra hat boşaltıldı."
+      ],
+      "explanation": "after (formal)",
+      "category": "epc:terms"
+    },
+    {
+      "id": "epct28",
+      "term": "notwithstanding",
+      "pronunciation": "",
+      "translation": "…e bakılmaksızın, …e rağmen",
+      "level": "C2",
+      "pos": "conj",
+      "def": "despite; without being affected by (very formal)",
+      "sentences": [
+        "Notwithstanding the vendor's offer, unapproved deviations are void.",
+        "Notwithstanding the delay, the milestone was met."
+      ],
+      "translations": [
+        "Tedarikçinin teklifine bakılmaksızın onaylanmamış sapmalar geçersizdir.",
+        "Gecikmeye rağmen kilometre taşı tutturuldu."
+      ],
+      "explanation": "despite; without being affected by (very formal)",
+      "category": "epc:terms"
+    }
+  ],
+  "groups": [
+    {
+      "k": "G1",
+      "title": "Toplantı & 3D model incelemesi",
+      "items": [
+        {
+          "id": "g1_1",
+          "level": "B1",
+          "en": "This item needs to be checked against the latest P&ID revision before we issue the MTO.",
+          "tr": "MTO'yu yayınlamadan önce bu kalemin en son P&ID revizyonuna göre kontrol edilmesi gerekiyor."
+        },
+        {
+          "id": "g1_2",
+          "level": "B1",
+          "en": "We will verify the flange rating and get back to you by the end of the day.",
+          "tr": "Flanş basınç sınıfını doğrulayıp gün sonuna kadar size dönüş yapacağız."
+        },
+        {
+          "id": "g1_3",
+          "level": "B1",
+          "en": "Could you please confirm if this line is insulated or bare?",
+          "tr": "Bu hattın izoleli mi yoksa çıplak mı olduğunu teyit edebilir misiniz?"
+        },
+        {
+          "id": "g1_4",
+          "level": "B1",
+          "en": "The valve tag numbers are missing on this isometric drawing.",
+          "tr": "Bu izometrik çizimde vana etiket (tag) numaraları eksik."
+        },
+        {
+          "id": "g1_5",
+          "level": "B2",
+          "en": "Is this material available in stock, or does it have a long lead time?",
+          "tr": "Bu malzeme stokta mevcut mu, yoksa uzun teslim süresine mi sahip?"
+        },
+        {
+          "id": "g1_6",
+          "level": "B2",
+          "en": "Let's put this line on HOLD until the stress team confirms the expansion loop.",
+          "tr": "Stres ekibi genleşme dirseğini (expansion loop) teyit edene kadar bu hattı HOLD'a alalım."
+        },
+        {
+          "id": "g1_7",
+          "level": "B2",
+          "en": "There is a discrepancy between the Line List and the PMS regarding the corrosion allowance.",
+          "tr": "Korozyon payı konusunda Hat Listesi ile PMS arasında bir tutarsızlık var."
+        },
+        {
+          "id": "g1_8",
+          "level": "C1",
+          "en": "To avoid any potential rework on site, this clash should be resolved prior to IFC issue.",
+          "tr": "Sahada olası bir yeniden işlemeyi önlemek için bu çakışma IFC çıkışı öncesinde çözülmelidir."
+        }
+      ]
+    },
+    {
+      "k": "G2",
+      "title": "CRS & teknik sorgu (TQ)",
+      "items": [
+        {
+          "id": "g2_1",
+          "level": "B1",
+          "en": "Comment noted and incorporated. The PMS will be updated in the next revision.",
+          "tr": "Yorum not edildi ve işlendi. PMS bir sonraki revizyonda güncellenecektir."
+        },
+        {
+          "id": "g2_2",
+          "level": "B1",
+          "en": "Please refer to Section 4.2 of the Piping Design Basis for details.",
+          "tr": "Detaylar için lütfen Borulama Tasarım Esasları Bölüm 4.2'ye bakınız."
+        },
+        {
+          "id": "g2_3",
+          "level": "B2",
+          "en": "Clarification is required from the Process team regarding the maximum design temperature.",
+          "tr": "Maksimum tasarım sıcaklığı konusunda Proses ekibinden netleştirme gerekmektedir."
+        },
+        {
+          "id": "g2_4",
+          "level": "B2",
+          "en": "Comment rejected with justification: ASME B31.3 does not mandate PWHT for this thickness.",
+          "tr": "Yorum gerekçeli olarak reddedildi: ASME B31.3 bu et kalınlığı için PWHT zorunluluğu getirmiyor."
+        },
+        {
+          "id": "g2_5",
+          "level": "B2",
+          "en": "This comment will be closed once the revised vendor GA drawing is uploaded.",
+          "tr": "Revize edilmiş tedarikçi GA çizimi yüklendiğinde bu yorum kapatılacaktır."
+        },
+        {
+          "id": "g2_6",
+          "level": "B2",
+          "en": "Code B (Proceed with Comments): Manufacturing may proceed provided all remarks are incorporated.",
+          "tr": "Code B: Tüm notların işlenmesi şartıyla imalata devam edilebilir."
+        },
+        {
+          "id": "g2_7",
+          "level": "C1",
+          "en": "The proposed alternative is deemed technically acceptable, provided that the corrosion allowance is maintained.",
+          "tr": "Önerilen alternatif, korozyon payının korunması şartıyla teknik olarak kabul edilebilir görülmektedir."
+        },
+        {
+          "id": "g2_8",
+          "level": "C2",
+          "en": "Should any comment remain open past the freeze date, the schedule impact shall be formally logged.",
+          "tr": "Herhangi bir yorum dondurma tarihinden sonra açık kalırsa, takvim etkisi resmi olarak kaydedilecektir."
+        }
+      ]
+    },
+    {
+      "k": "G3",
+      "title": "Tedarikçi, TBE & satın alma yazışmaları",
+      "items": [
+        {
+          "id": "g3_1",
+          "level": "B1",
+          "en": "Please ensure that all MTRs are attached to the final shipping dossier.",
+          "tr": "Lütfen tüm fabrika test sertifikalarının nihai sevkiyat dosyasına eklendiğinden emin olun."
+        },
+        {
+          "id": "g3_2",
+          "level": "B1",
+          "en": "When can we expect the revised technical offer?",
+          "tr": "Revize teknik teklifi ne zaman bekleyebiliriz?"
+        },
+        {
+          "id": "g3_3",
+          "level": "B2",
+          "en": "The vendor's proposal does not comply with our MR requirements; a technical deviation list must be submitted.",
+          "tr": "Tedarikçinin teklifi MR gereksinimlerimize uymuyor; teknik sapma listesi sunulmalıdır."
+        },
+        {
+          "id": "g3_4",
+          "level": "B2",
+          "en": "Kindly confirm that all valves will be hydro-tested per API 598.",
+          "tr": "Lütfen tüm vanaların API 598'e göre hidro-test edileceğini teyit ediniz."
+        },
+        {
+          "id": "g3_5",
+          "level": "B2",
+          "en": "The quoted delivery lead time exceeds our project milestone; please explore expediting options.",
+          "tr": "Teklif edilen teslim süresi proje kilometre taşımızı aşıyor; lütfen hızlandırma seçeneklerini araştırın."
+        },
+        {
+          "id": "g3_6",
+          "level": "B2",
+          "en": "Vendor documents are currently under review; formal comments will be transmitted by Friday.",
+          "tr": "Tedarikçi dokümanları şu anda incelenmektedir; resmi yorumlar Cuma gününe kadar iletilecektir."
+        },
+        {
+          "id": "g3_7",
+          "level": "C1",
+          "en": "Failure to submit EN 10204 3.1 certificates prior to dispatch will result in payment hold.",
+          "tr": "Sevkiyat öncesinde EN 10204 3.1 sertifikalarının sunulmaması ödemenin durdurulmasına yol açacaktır."
+        },
+        {
+          "id": "g3_8",
+          "level": "C2",
+          "en": "Notwithstanding the vendor's commercial offer, any technical deviation not explicitly approved in writing shall be considered null and void.",
+          "tr": "Tedarikçinin ticari teklifine bakılmaksızın, yazılı olarak açıkça onaylanmamış her türlü teknik sapma geçersiz sayılacaktır."
+        }
+      ]
+    },
+    {
+      "k": "G4",
+      "title": "E-posta, telefon ve günlük iş kalıpları (ek)",
+      "items": [
+        {
+          "id": "g4_1",
+          "level": "B1",
+          "en": "Please find attached the revised MTO for your review.",
+          "tr": "İncelemeniz için revize MTO'yu ekte bulabilirsiniz."
+        },
+        {
+          "id": "g4_2",
+          "level": "B1",
+          "en": "I'm writing to follow up on our TQ dated 12 March.",
+          "tr": "12 Mart tarihli TQ'muzla ilgili takip için yazıyorum."
+        },
+        {
+          "id": "g4_3",
+          "level": "B1",
+          "en": "Could you please send me the latest revision of the line list?",
+          "tr": "Hat listesinin en son revizyonunu bana gönderebilir misiniz?"
+        },
+        {
+          "id": "g4_4",
+          "level": "B1",
+          "en": "Thank you for your quick reply.",
+          "tr": "Hızlı dönüşünüz için teşekkürler."
+        },
+        {
+          "id": "g4_5",
+          "level": "B1",
+          "en": "Let me check and get back to you this afternoon.",
+          "tr": "Kontrol edip öğleden sonra size döneyim."
+        },
+        {
+          "id": "g4_6",
+          "level": "B1",
+          "en": "Sorry, could you repeat the line number, please?",
+          "tr": "Pardon, hat numarasını tekrar eder misiniz?"
+        },
+        {
+          "id": "g4_7",
+          "level": "B1",
+          "en": "Just to confirm: the gasket material is spiral wound with an inner ring, right?",
+          "tr": "Teyit etmek için soruyorum: conta malzemesi iç halkalı spiral sargı, değil mi?"
+        },
+        {
+          "id": "g4_8",
+          "level": "B2",
+          "en": "As discussed in today's meeting, the following actions are required.",
+          "tr": "Bugünkü toplantıda konuşulduğu üzere aşağıdaki aksiyonlar gerekiyor."
+        },
+        {
+          "id": "g4_9",
+          "level": "B2",
+          "en": "We would appreciate it if you could confirm the delivery date by Friday.",
+          "tr": "Teslim tarihini cumaya kadar teyit ederseniz memnun oluruz."
+        },
+        {
+          "id": "g4_10",
+          "level": "B2",
+          "en": "Please be advised that the PMS has been revised to Rev. 2.",
+          "tr": "PMS'in Rev. 2'ye revize edildiğini bilgilerinize sunarız."
+        },
+        {
+          "id": "g4_11",
+          "level": "B2",
+          "en": "I'm afraid we cannot accept this deviation without client approval.",
+          "tr": "Maalesef bu sapmayı müşteri onayı olmadan kabul edemeyiz."
+        },
+        {
+          "id": "g4_12",
+          "level": "B2",
+          "en": "The main issue is that the bolting does not match the flange class.",
+          "tr": "Asıl sorun cıvatalamanın flanş sınıfına uymaması."
+        },
+        {
+          "id": "g4_13",
+          "level": "B2",
+          "en": "Could we schedule a short call to align on the open comments?",
+          "tr": "Açık yorumlar konusunda uzlaşmak için kısa bir görüşme planlayabilir miyiz?"
+        },
+        {
+          "id": "g4_14",
+          "level": "B2",
+          "en": "This is outside our scope; please contact the instrument team.",
+          "tr": "Bu bizim kapsamımız dışında; lütfen enstrüman ekibiyle iletişime geçin."
+        },
+        {
+          "id": "g4_15",
+          "level": "C1",
+          "en": "Kindly note that any change after the freeze date will impact the schedule.",
+          "tr": "Lütfen dondurma tarihinden sonraki her değişikliğin programı etkileyeceğini not edin."
+        },
+        {
+          "id": "g4_16",
+          "level": "C1",
+          "en": "We reserve the right to reject any material not complying with the MR.",
+          "tr": "MR'a uymayan malzemeyi reddetme hakkımızı saklı tutarız."
+        }
+      ]
+    }
+  ],
+  "clinic": [
+    {
+      "id": "c1",
+      "wrong": "The MTO quantities must be check before issuing the MRQ.",
+      "fix": "must be checked"
+    },
+    {
+      "id": "c2",
+      "wrong": "The updated PMS will be submit to the client tomorrow.",
+      "fix": "will be submitted"
+    },
+    {
+      "id": "c3",
+      "wrong": "All client comments have already closed in the CRS.",
+      "fix": "have already been closed"
+    },
+    {
+      "id": "c4",
+      "wrong": "This valve datasheet is to be verify before PO.",
+      "fix": "to be verified"
+    },
+    {
+      "id": "c5",
+      "wrong": "The TBE is currently reviewing by the process team.",
+      "fix": "is currently being reviewed"
+    },
+    {
+      "id": "c6",
+      "wrong": "All butt-weld fittings shall be supply as seamless.",
+      "fix": "shall be supplied"
+    },
+    {
+      "id": "c7",
+      "wrong": "This clash should be checked at the 60% model review.",
+      "fix": "should have been checked"
+    },
+    {
+      "id": "c8",
+      "wrong": "Should any deviation is found, the vendor must notify EPC.",
+      "fix": "Should any deviation be found"
+    }
+  ]
+}

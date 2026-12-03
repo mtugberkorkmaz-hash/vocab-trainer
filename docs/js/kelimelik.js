@@ -15,7 +15,8 @@ function kelPosTag(id) {
   const K = Data.kel;
   if (!K) return '';
   const m = K.meta[id];
-  const p = m ? m[3] : (K.extra.find((x) => x.id === id) || {}).pos;
+  const ew = !m && Data.epc ? Data.epc.words.find((x) => x.id === id) : null;
+  const p = m ? m[3] : ew ? ew.pos : (K.extra.find((x) => x.id === id) || {}).pos;
   return p ? `<span class="kpos">${escapeHtml(kelPosLabel(p))}</span>` : '';
 }
 
@@ -36,6 +37,7 @@ function kelAll() {
     s: w.sentences.slice(0, 2).map((s, i) => [s, w.translations[i] || '']),
   });
   Data.words.forEach((w) => { const m = K.meta[w.id]; if (m) add(w, m); });
+  (Data.epc ? Data.epc.words : []).forEach((w) => add(w, [w.level === 'C2' ? 'C1' : w.level, 'epc', w.def, w.pos]));
   K.extra.forEach((x) => {
     const w = {
       id: x.id, term: x.term, pronunciation: '', translation: x.translation, explanation: '',
@@ -50,7 +52,7 @@ function kelAll() {
 
 function kelTopics() {
   const K = Data.kel || { topics: [] };
-  return K.topics.map((t) => ({ id: t.id, title: t.title }))
+  return [{ id: 'epc', title: 'EPC Piping İngilizcesi' }].concat(K.topics.map((t) => ({ id: t.id, title: t.title })))
     .concat(Data.engCats.map((c) => ({ id: c.id, title: c.short })));
 }
 function kelTopicTitle(id) {
@@ -64,6 +66,7 @@ function kelFilter(lv, topic) {
 }
 function kelSrc(w) {
   if (w.category === 'kel:extra') return 'Kelimelik ek';
+  if (w.category.startsWith('epc:')) return 'EPC';
   if (w.category.startsWith('lesson:')) { const l = Data.findLesson(w.category.slice(7)); return l ? 'Ders ' + l.code : 'Ders'; }
   return catLabel(w.category);
 }

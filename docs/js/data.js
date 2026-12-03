@@ -77,6 +77,15 @@ const Data = {
       }));
       c.words.forEach((w) => this.words.push(w));
     });
+    // EPC Piping İngilizcesi: kalıplar + kelimeler ('epc:docs' / 'epc:verbs' / 'epc:terms')
+    this.epc = { patterns: [], words: [], groups: [], clinic: [] };
+    try {
+      const ep = await fetch('data/epc.json').then((res) => (res.ok ? res.json() : null));
+      if (ep) this.epc = ep;
+    } catch (e) {
+      // keep the empty default
+    }
+    this.epc.words.forEach((w) => this.words.push(w));
     // Kelimelik: seviye + konu + İngilizce tanım (+ ek kelimeler)
     this.kel = { topics: [], meta: {}, extra: [] };
     try {
@@ -93,7 +102,8 @@ const Data = {
       const pool = Storage.getWeakPool();
       return this.words.filter((w) => pool.includes(w.id));
     }
-    if (cat === 'mixed') return this.words.filter((w) => !w.category.startsWith('lesson:') && !w.category.startsWith('eng:'));
+    if (cat === 'mixed') return this.words.filter((w) => !w.category.startsWith('lesson:') && !w.category.startsWith('eng:') && !w.category.startsWith('epc:'));
+    if (cat === 'epcall') return this.words.filter((w) => w.category.startsWith('epc:'));
     if (cat === 'engall') return this.words.filter((w) => w.category.startsWith('eng:'));
     if (cat === 'lessons') return this.words.filter((w) => w.category.startsWith('lesson:'));
     return this.words.filter((w) => w.category === cat);
@@ -143,6 +153,8 @@ function escapeHtml(str) {
  * infinitive/copula prefix, tolerates common irregular verb forms, and
  * lets "someone/something" match whatever word(s) were actually used. */
 const IRREGULAR_VERBS = {
+  withhold: ['withhold', 'withholds', 'withheld', 'withholding'],
+  freeze: ['freeze', 'freezes', 'froze', 'frozen', 'freezing'],
   know: ['know', 'knows', 'knew', 'known', 'knowing'],
   break: ['break', 'breaks', 'broke', 'broken', 'breaking'],
   blow: ['blow', 'blows', 'blew', 'blown', 'blowing'],
@@ -236,6 +248,11 @@ function buildTermRegex(term) {
 }
 
 function buildBlank(term, sentence) {
+  // '&' içeren kısaltmalar (P&ID): regex '&'i atar, bu yüzden önce birebir ara.
+  if (term.includes('&')) {
+    const i = sentence.toLowerCase().indexOf(term.toLowerCase());
+    if (i >= 0) return sentence.slice(0, i) + '_____' + sentence.slice(i + term.length);
+  }
   const re = buildTermRegex(term);
   const m = re && re.exec(sentence);
   if (m) return sentence.slice(0, m.index) + '_____' + sentence.slice(m.index + m[0].length);

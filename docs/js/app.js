@@ -49,6 +49,7 @@
 
   Router.init();
   Router.reset('menu');
+  if (typeof anInit === 'function') anInit();
 
   if ('serviceWorker' in navigator) {
     // Registered directly (not via window 'load') because by the time the

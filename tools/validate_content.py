@@ -58,7 +58,7 @@ def is_placeholder(tok):
 
 def blank(term, sentence, irreg):
     """(blanked sentence, 'full' | 'keyword' | 'none')"""
-    if '&' in term and term.lower() in sentence.lower():
+    if ('&' in term or '/' in term) and term.lower() in sentence.lower():
         i = sentence.lower().index(term.lower())
         return sentence[:i] + '_____' + sentence[i + len(term):], 'full'
     parts = []
@@ -117,7 +117,7 @@ def main():
     errors, warnings = [], []
 
     for name in ('lessons.json', 'review.json', 'words.json', 'patterns.json', 'meetings.json',
-                 'grammar.json', 'tenses.json', 'engvocab.json', 'kelimelik.json', 'epc.json', 'exams.json'):
+                 'grammar.json', 'tenses.json', 'engvocab.json', 'kelimelik.json', 'epc.json', 'exams.json', 'lexicon.json'):
         if (ROOT / 'data' / name).read_bytes() != (ROOT / 'docs/data' / name).read_bytes():
             errors.append(f'data/{name} and docs/data/{name} differ')
 

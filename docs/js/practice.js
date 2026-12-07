@@ -313,7 +313,7 @@ function grammarCardHtml(g, label) {
     <div class="g-title">${escapeHtml(g.title)}</div>
     ${g.formula ? `<div class="g-formula">${escapeHtml(g.formula)}</div>` : ''}
     ${g.note ? `<p class="g-note">${escapeHtml(g.note)}</p>` : ''}
-    ${(g.examples || []).length ? `<ul class="g-ex">${g.examples.map((e) => `<li>${escapeHtml(e)}</li>`).join('')}</ul>` : ''}
+    ${(g.examples || []).length ? `<ul class="g-ex">${g.examples.map((e) => `<li lang="en">${escapeHtml(e)}</li>`).join('')}</ul>` : ''}
   </div>`;
 }
 

@@ -11,10 +11,14 @@ const Data = {
   loaded: false,
 
   async load() {
+    // Optimize: tüm veri dosyaları aynı anda istenir (sırayla değil)
+    const pfMap = {};
+    const pf = (u) => (pfMap[u] = pfMap[u] || fetch(u));
+    pf('data/engvocab.json'); pf('data/epc.json'); pf('data/exams.json'); pf('data/grammar.json'); pf('data/kelimelik.json'); pf('data/lessons.json'); pf('data/meetings.json'); pf('data/patterns.json'); pf('data/review.json'); pf('data/tenses.json'); pf('data/words.json'); pf('data/lexicon.json');
     const [w, p, m] = await Promise.all([
-      fetch('data/words.json').then((r) => r.json()),
-      fetch('data/patterns.json').then((r) => r.json()),
-      fetch('data/meetings.json').then((r) => r.json()),
+      pf('data/words.json').then((r) => r.json()),
+      pf('data/patterns.json').then((r) => r.json()),
+      pf('data/meetings.json').then((r) => r.json()),
     ]);
     this.words = [];
     Object.keys(w).forEach((category) => {
@@ -27,7 +31,7 @@ const Data = {
     // B2 course lessons: optional file, so the app still works if it's missing.
     this.lessons = [];
     try {
-      const l = await fetch('data/lessons.json').then((r) => (r.ok ? r.json() : []));
+      const l = await pf('data/lessons.json').then((r) => (r.ok ? r.json() : []));
       this.lessons = Array.isArray(l) ? l : [];
     } catch (e) {
       this.lessons = [];
@@ -40,7 +44,7 @@ const Data = {
     // Course corrections + grammar quiz: optional file, same as lessons.
     this.review = { corrections: [], quiz: [] };
     try {
-      const r = await fetch('data/review.json').then((res) => (res.ok ? res.json() : null));
+      const r = await pf('data/review.json').then((res) => (res.ok ? res.json() : null));
       if (r) this.review = { corrections: r.corrections || [], quiz: r.quiz || [] };
     } catch (e) {
       // keep the empty default
@@ -48,7 +52,7 @@ const Data = {
     // Grammar topics + multiple-choice bank for "Genel Tekrar & Test": optional.
     this.grammar = { topics: [], quizTopics: {}, bank: [] };
     try {
-      const g = await fetch('data/grammar.json').then((res) => (res.ok ? res.json() : null));
+      const g = await pf('data/grammar.json').then((res) => (res.ok ? res.json() : null));
       if (g) this.grammar = { topics: g.topics || [], quizTopics: g.quizTopics || {}, bank: g.bank || [] };
     } catch (e) {
       // keep the empty default
@@ -56,7 +60,7 @@ const Data = {
     // Zaman çizelgesi + gramer yapıları: optional.
     this.tenses = { tenses: [], structs: [], work: [] };
     try {
-      const tn = await fetch('data/tenses.json').then((res) => (res.ok ? res.json() : null));
+      const tn = await pf('data/tenses.json').then((res) => (res.ok ? res.json() : null));
       if (tn) this.tenses = { tenses: tn.tenses || [], structs: tn.structs || [], work: tn.work || [] };
     } catch (e) {
       // keep the empty default
@@ -64,7 +68,7 @@ const Data = {
     // Mühendislik kelimeleri (gerçek proje dökümanları): her kategori 'eng:<id>' kategorisiyle kelime bankasına girer.
     this.engCats = [];
     try {
-      const ev = await fetch('data/engvocab.json').then((res) => (res.ok ? res.json() : null));
+      const ev = await pf('data/engvocab.json').then((res) => (res.ok ? res.json() : null));
       this.engCats = (ev && ev.categories) || [];
     } catch (e) {
       this.engCats = [];
@@ -80,16 +84,24 @@ const Data = {
     // Final sınavı: örnek sınav + varyantlar
     this.exams = []; this.examTopics = {};
     try {
-      const ex = await fetch('data/exams.json').then((res) => (res.ok ? res.json() : null));
+      const ex = await pf('data/exams.json').then((res) => (res.ok ? res.json() : null));
       if (ex) { this.exams = ex.exams || []; this.examTopics = ex.topics || {}; }
     } catch (e) {
       // keep the empty default
     }
+    // Analiz sözlüğü (kelime → tür + Türkçe)
+    this.lexicon = null;
+    try {
+      const lx = await pf('data/lexicon.json').then((res) => (res.ok ? res.json() : null));
+      if (lx) this.lexicon = lx;
+    } catch (e) {
+      // analiz kapalı kalır
+    }
     // EPC Piping İngilizcesi: kalıplar + kelimeler ('epc:docs' / 'epc:verbs' / 'epc:terms')
     this.epc = { patterns: [], words: [], groups: [], clinic: [] };
     try {
-      const ep = await fetch('data/epc.json').then((res) => (res.ok ? res.json() : null));
-      if (ep) this.epc = ep;
+      const ep = await pf('data/epc.json').then((res) => (res.ok ? res.json() : null));
+      if (ep) { this.epc = ep; if (ep.cats && typeof EPC_CATS !== 'undefined') Object.assign(EPC_CATS, ep.cats); }
     } catch (e) {
       // keep the empty default
     }
@@ -97,7 +109,7 @@ const Data = {
     // Kelimelik: seviye + konu + İngilizce tanım (+ ek kelimeler)
     this.kel = { topics: [], meta: {}, extra: [] };
     try {
-      const kl = await fetch('data/kelimelik.json').then((res) => (res.ok ? res.json() : null));
+      const kl = await pf('data/kelimelik.json').then((res) => (res.ok ? res.json() : null));
       if (kl) this.kel = { topics: kl.topics || [], meta: kl.meta || {}, extra: kl.extra || [] };
     } catch (e) {
       // keep the empty default
@@ -259,7 +271,7 @@ function buildTermRegex(term) {
 
 function buildBlank(term, sentence) {
   // '&' içeren kısaltmalar (P&ID): regex '&'i atar, bu yüzden önce birebir ara.
-  if (term.includes('&')) {
+  if (/[&/]/.test(term)) {
     const i = sentence.toLowerCase().indexOf(term.toLowerCase());
     if (i >= 0) return sentence.slice(0, i) + '_____' + sentence.slice(i + term.length);
   }

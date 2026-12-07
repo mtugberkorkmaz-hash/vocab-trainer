@@ -34,7 +34,7 @@ function epcSentences() {
   const E = Data.epc;
   const out = [];
   E.patterns.forEach((p) => p.ex.forEach((x) => out.push({ id: x.id, en: x.en, tr: x.tr, tag: p.name, level: p.level, src: 'pat:' + p.k })));
-  E.groups.forEach((g) => g.items.forEach((x) => out.push({ id: x.id, en: x.en, tr: x.tr, tag: g.title, level: x.level, src: 'grp:' + g.k })));
+  E.groups.forEach((g) => g.items.forEach((x) => out.push({ id: x.id, en: x.en, tr: x.tr, tag: g.title, level: x.level, src: 'grp:' + g.k, meet: !!g.meet })));
   return out;
 }
 function epcCountKnown(list) { return list.filter((x) => epcKnown(x.id)).length; }
@@ -43,12 +43,12 @@ function epcCountKnown(list) { return list.filter((x) => epcKnown(x.id)).length;
 function renderEpcHub() {
   setHeader('EPC İngilizcesi');
   const E = Data.epc;
-  const all = epcSentences();
+  const all = epcSentences().filter((x) => !x.meet);
   const known = epcCountKnown(all);
   const weak = all.filter((x) => (epcMastery()[x.id] || 0) === 0 && epcMastery()[x.id] !== undefined).length;
   const best = epcStore('best');
   const pats = E.patterns.map((p) => listRow('p:' + p.k, null, `${p.name} · ${p.level}`, p.formula, `${epcCountKnown(p.ex)}/${p.ex.length}`)).join('');
-  const grps = E.groups.map((g) => listRow('g:' + g.k, null, g.title, g.items.map((x) => x.level).filter((v, i, a) => a.indexOf(v) === i).join(' · '), `${epcCountKnown(g.items)}/${g.items.length}`)).join('');
+  const grps = E.groups.filter((g) => !g.meet).map((g) => listRow('g:' + g.k, null, g.title, g.items.map((x) => x.level).filter((v, i, a) => a.indexOf(v) === i).join(' · '), `${epcCountKnown(g.items)}/${g.items.length}`)).join('');
   const words = Object.keys(EPC_CATS).map((c) => listRow('w:' + c, null, EPC_CATS[c], 'Kart · test · boşluk doldurma', Data.byCategory(c).length)).join('');
   mount(`
     <div class="hero"><p>Piping Material Engineer · B1 → C2</p><h2>EPC Piping İngilizcesi</h2></div>
@@ -181,15 +181,16 @@ function epcStartDrill(source, mode) {
   const all = epcSentences();
   const M = epcMastery();
   let pool;
-  if (source === 'daily') {
-    pool = shuffle(all).sort((a, b) => (M[a.id] || 0) - (M[b.id] || 0)).slice(0, 10);
+  if (source === 'daily' || source === 'meetdaily') {
+    const meet = source === 'meetdaily';
+    pool = shuffle(all.filter((x) => x.meet === meet)).sort((a, b) => (M[a.id] || 0) - (M[b.id] || 0)).slice(0, 10);
   } else if (source === 'weak') {
     pool = shuffle(all.filter((x) => M[x.id] !== undefined && (M[x.id] || 0) === 0)).slice(0, 15);
   } else {
     pool = shuffle(all.filter((x) => x.src === source));
   }
   if (!pool.length) { const t = document.getElementById('toast'); if (t) { t.textContent = 'Tekrar edilecek kalıp yok'; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1600); } return; }
-  epcSess = { kind: 'drill', mode, queue: pool, index: 0, ok: 0, again: 0, total: pool.length, seen: {} };
+  epcSess = { kind: 'drill', src: source, mode, queue: pool, index: 0, ok: 0, again: 0, total: pool.length, seen: {} };
   Router.push('epcDrill');
 }
 
@@ -267,7 +268,8 @@ const EPC_BASE = ('addressed:address,allocated:allocate,answered:answer,approved
   'raised:raise,re-quoted:re-quote,recalculated:recalculate,reconciled:reconcile,rejected:reject,resolved:resolve,returned:return,' +
   'reviewed:review,seal-welded:seal-weld,segregated:segregate,sent:send,specified:specify,submitted:submit,supplied:supply,' +
   'traced:trace,updated:update,verified:verify,withheld:withhold,witnessed:witness').split(',').reduce((o, p) => { const [a, b] = p.split(':'); o[a] = b; return o; }, {});
-function epcBase(v3) {
+function epcBase(v3, hint) {
+  if (hint) return hint;
   const l = v3.toLowerCase();
   if (EPC_BASE[l]) return EPC_BASE[l];
   const vb = Data.byCategory('epc:verbs').find((w) => w.v3 === l);
@@ -289,8 +291,8 @@ function epcMakeQuiz() {
   const qs = [];
   const sents = shuffle(E.patterns.flatMap((p) => p.ex.map((x) => Object.assign({ p }, x))));
   // 1) V3 boşluk (5)
-  sents.filter((x) => { const b = epcV3Blank(x.en); return b && epcBase(b.ans); }).slice(0, 5).forEach((x) => {
-    const b = epcV3Blank(x.en); const base = epcBase(b.ans);
+  sents.filter((x) => { const b = epcV3Blank(x.en); return b && epcBase(b.ans, x.base) && epcBase(b.ans, x.base) !== b.ans; }).slice(0, 5).forEach((x) => {
+    const b = epcV3Blank(x.en); const base = epcBase(b.ans, x.base);
     const opts = [b.ans, base, epcIng(base), epcS(base)];
     qs.push({ t: 'V3', q: b.q, sub: x.tr, opts: shuffle(opts), ans: b.ans, ex: `be / been / being + V3 → ${b.ans}` });
   });
@@ -395,7 +397,38 @@ function renderEpcDone() {
       <p class="lead">Bilemediklerin "Zorlandıklarım" listesine girdi. Her gün "Günün 10 kalıbı" ile en az bildiklerin önce gelir.</p>
       <div class="btn-row"><button class="btn btn-outline" id="epc-home" type="button">EPC ana sayfa</button><button class="btn btn-primary" id="epc-re" type="button">10 kalıp daha</button></div>
     `);
-    $('#epc-re').addEventListener('click', () => epcStartDrill('daily', s.mode));
+    $('#epc-re').addEventListener('click', () => epcStartDrill(s.src === 'meetdaily' ? 'meetdaily' : 'daily', s.mode));
   }
   $('#epc-home').addEventListener('click', () => { while (Router.stack.length > 1 && Router.current().screen !== 'epcHub') Router.stack.pop(); Router.replace('epcHub'); });
+}
+
+/* ---------- Toplantı kalıpları ---------- */
+function renderMeetHub() {
+  setHeader('Toplantı Kalıpları');
+  const groups = Data.epc.groups.filter((g) => g.meet);
+  const all = epcSentences().filter((x) => x.meet);
+  const rows = groups.map((g) => listRow('g:' + g.k, null, g.title, g.items.slice(0, 2).map((x) => x.en).join(' · '), `${epcCountKnown(g.items)}/${g.items.length}`)).join('');
+  mount(`
+    <div class="hero"><p>Açılıştan kapanışa · online toplantı · kısa tepkiler</p><h2>Toplantı Kalıpları</h2></div>
+    <div class="stat-row">
+      <div class="stat-pill"><div class="num">${epcCountKnown(all)}/${all.length}</div><div class="label">Ezberlenen</div></div>
+      <div class="stat-pill"><div class="num">${groups.length}</div><div class="label">Bölüm</div></div>
+    </div>
+    <button class="feature-card" data-key="daily" type="button">
+      <span class="fc-icon">${icon('flame', 26)}</span>
+      <span class="fc-text"><span class="fc-title">Günün 10 toplantı kalıbı</span>
+      <span class="fc-sub">Türkçesini gör → İngilizcesini söyle → kontrol et · bilemediğin tekrar gelir</span></span>
+      <span class="chev">${icon('chevronRight', 20)}</span>
+    </button>
+    <div class="list-group">${listRow('build', 'pencil', 'Cümle kur (10 kalıp)', 'Kelimeleri doğru sıraya diz')}</div>
+    <div class="tip"><b>İpucu:</b> Toplantıdan önce o günün durumuna uygun 3 kalıp seç (ör. açılış · netleştirme · kapanış) ve sesli tekrar et. Analiz düğmesiyle her kelimenin türünü ve Türkçesini görebilirsin.</div>
+    <div class="section-title">Bölümler</div>
+    <div class="list-group">${rows}</div>
+  `);
+  $all('[data-key]').forEach((b) => b.addEventListener('click', () => {
+    const k = b.dataset.key;
+    if (k === 'daily') epcStartDrill('meetdaily', 'say');
+    else if (k === 'build') epcStartDrill('meetdaily', 'build');
+    else if (k.startsWith('g:')) Router.push('epcGroup', { k: k.slice(2) });
+  }));
 }

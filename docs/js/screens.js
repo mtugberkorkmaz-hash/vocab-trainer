@@ -76,63 +76,49 @@ function renderMenu() {
   setHeader('EN/TR MTK');
   const stats = Storage.getStats();
   const weakN = Storage.getWeakPool().length;
-  const nLessonWords = Data.byCategory('lessons').length;
   const nUnits = practiceUnits().length;
-  const nTests = practiceUnits().reduce((a, u) => a + unitTests(u), 0) + PRACTICE_MIX_TESTS + PRACTICE_TENSE_MIX + Data.engCats.length * 3 + PRACTICE_EVAL_TESTS;
-  const nEng = Data.byCategory('engall').length;
   const studied = Object.keys(Storage.getWordStats()).length;
+  const nMeet = Data.epc.groups.filter((g) => g.meet).reduce((a, g) => a + g.items.length, 0);
+  const tile = (key, ic, title, sub, tone) => `<button class="tile t-${tone}" data-key="${key}" type="button">
+      <span class="tile-ic">${icon(ic, 22)}</span><span class="tile-t">${escapeHtml(title)}</span><span class="tile-s">${escapeHtml(sub)}</span></button>`;
+  const hour = new Date().getHours();
+  const hello = hour < 12 ? 'Günaydın' : hour < 18 ? 'İyi çalışmalar' : 'İyi akşamlar';
   mount(`
-    <div class="hero">
-      <p>Bugün ne çalışalım?</p>
-      <h2>B2 İngilizce</h2>
+    <div class="dash-hero">
+      <div><p>${hello} 👋</p><h2>B2 İngilizce · İş İngilizcesi</h2></div>
+      <div class="dash-stats">
+        <span><b>${stats.totalCorrect}</b>doğru</span><span><b>${studied}</b>kelime</span><span><b>${stats.bestStreak}</b>seri</span>
+      </div>
     </div>
-    <div class="stat-row">
-      <div class="stat-pill"><div class="num">${stats.totalCorrect}</div><div class="label">Doğru</div></div>
-      <div class="stat-pill"><div class="num">${weakN}</div><div class="label">Zayıf havuz</div></div>
-      <div class="stat-pill"><div class="num">${stats.bestStreak}</div><div class="label">En iyi seri</div></div>
+    <div class="dash-sec"><span class="dot d-red"></span>Sınav & tekrar</div>
+    <div class="tiles">
+      ${Data.exams.length ? tile('exam', 'clock', 'Final Sınavı', `${Data.exams.length} sınav · süreli`, 'red') : ''}
+      ${tile('practice', 'target', 'Genel Tekrar', `${nUnits} ünite · 40'ar soru`, 'red')}
+      ${tile('hizli', 'bolt', 'Hızlı Tur', '10 round · skorlu', 'red')}
+      ${weakN ? tile('weak', 'close', 'Zayıf Havuz', `${weakN} kelime`, 'red') : tile('stats', 'chart', 'İstatistik', `${studied} kelime`, 'red')}
     </div>
-    <button class="feature-card" data-key="practice" type="button">
-      <span class="fc-icon">${icon('target', 26)}</span>
-      <span class="fc-text"><span class="fc-title">Genel Tekrar & Test</span>
-      <span class="fc-sub">${nUnits} ünite · ${nTests} test · 40'ar soru · cevap anahtarlı</span></span>
-      <span class="chev">${icon('chevronRight', 20)}</span>
-    </button>
-    ${Data.exams.length ? `<button class="feature-card fc-exam" data-key="exam" type="button">
-      <span class="fc-icon">${icon('clock', 26)}</span>
-      <span class="fc-text"><span class="fc-title">Final Sınavı</span>
-      <span class="fc-sub">Örnek sınav + ${Data.exams.length - 1} varyant · 45'er soru · geri sayan süre · cevap anahtarı</span></span>
-      <span class="chev">${icon('chevronRight', 20)}</span>
-    </button>` : ''}
-    <button class="feature-card" data-key="epc" type="button">
-      <span class="fc-icon">${icon('gear', 26)}</span>
-      <span class="fc-text"><span class="fc-title">EPC Piping İngilizcesi</span>
-      <span class="fc-sub">8 edilgen kalıp · ${Data.epc.groups.reduce((a, g) => a + g.items.length, 0)} iş cümlesi · ${Data.byCategory('epcall').length} kelime · ezber · test · 🔊</span></span>
-      <span class="chev">${icon('chevronRight', 20)}</span>
-    </button>
-    <div class="section-title">B2 Kursu</div>
-    <div class="list-group">
-      ${listRow('lessons', 'flame', 'Dersler', `${Data.lessons.length} ders · ${nLessonWords} kelime · ünite ünite`)}
-      ${listRow('tenses', 'clock', 'Zaman Çizelgesi', '12 zaman · çizgi üzerinde · 5’er örnek')}
-      ${listRow('structs', 'book', 'Gramer Yapıları', `${Data.tenses.structs.length} konu · tanım · formül · 5’er örnek`)}
-      ${listRow('grammar', 'sparkle', 'Gramer Merkezi', `${Data.grammar.topics.length} konu · hata düzeltme · quiz`)}
+    <div class="dash-sec"><span class="dot d-amber"></span>İş İngilizcesi</div>
+    <div class="tiles">
+      ${tile('epc', 'gear', 'EPC Piping', `${Data.epc.patterns.length} kalıp · ${Data.byCategory('epcall').length} kelime`, 'amber')}
+      ${tile('meet', 'users', 'Toplantı Kalıpları', `${nMeet} kalıp · 🔊`, 'purple')}
+      ${tile('eng', 'gear', 'Mühendislik', `${Data.byCategory('engall').length} terim`, 'amber')}
+      ${tile('meeting', 'users', 'Toplantı Senaryo', `${Data.meetings.length} senaryo`, 'purple')}
     </div>
-    <div class="section-title">Kelime pratiği</div>
-    <div class="list-group">
-      ${listRow('kel', 'book', 'Kelimelik', `${kelAll().length} kelime · A2 · B1 · B2 · C1 · Teknik · konu konu, sayfada 10`)}
-      ${listRow('bank', 'book', 'Kelime Bankası', 'Kart · test · boşluk doldurma — kategoriye göre')}
-      ${weakN ? listRow('weak', 'close', 'Zayıf Havuz', 'Bilmediğin kelimeleri kartla tekrar et', weakN) : ''}
-      ${listRow('hizli', 'bolt', 'Hızlı Tur', '10 round, skorlu')}
+    <div class="dash-sec"><span class="dot d-indigo"></span>B2 kursu</div>
+    <div class="tiles">
+      ${tile('lessons', 'flame', 'Dersler', `${Data.lessons.length} ders`, 'indigo')}
+      ${tile('grammar', 'sparkle', 'Gramer Merkezi', `${Data.grammar.topics.length} konu`, 'indigo')}
+      ${tile('structs', 'book', 'Gramer Yapıları', `${Data.tenses.structs.length} yapı`, 'indigo')}
+      ${tile('tenses', 'clock', 'Zamanlar', '12 zaman · çizgi', 'indigo')}
     </div>
-    <div class="section-title">İş İngilizcesi</div>
-    <div class="list-group">
-      ${listRow('eng', 'gear', 'Mühendislik Kelimeleri', `${nEng} piping & proje yönetimi terimi · gerçek proje dökümanlarından`)}
-      ${listRow('meeting', 'users', 'Toplantı Senaryoları', `${Data.meetings.length} senaryo`)}
-      ${listRow('patterns', 'translate', 'Günlük Kalıplar', `${Data.patterns.length} kalıp`)}
+    <div class="dash-sec"><span class="dot d-teal"></span>Kelime</div>
+    <div class="tiles">
+      ${tile('kel', 'book', 'Kelimelik', `${kelAll().length} kelime · A2–C1`, 'teal')}
+      ${tile('bank', 'book', 'Kelime Bankası', 'kart · test · boşluk', 'teal')}
+      ${tile('patterns', 'translate', 'Günlük Kalıplar', `${Data.patterns.length} kalıp`, 'teal')}
+      ${tile('stats', 'chart', 'İstatistik', 'doğru / yanlış', 'teal')}
     </div>
-    <div class="list-group" style="margin-top:14px">
-      ${listRow('stats', 'chart', 'İstatistikler', `${studied} kelime çalışıldı — en çok yanlışlar`)}
-    </div>
-    <p class="footnote">Tamamen offline çalışır · telefonda ve PC'de açılır · ilerlemen her cihazda ayrı saklanır.</p>
+    <p class="footnote">Üstteki <b>TR</b> Türkçe çevirileri, <b>Analiz</b> cümleleri kelime kelime (tür + Türkçe) gösterir · offline çalışır</p>
   `);
   $all('[data-key]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -145,6 +131,7 @@ function renderMenu() {
       else if (key === 'eng') Router.push('engHub');
       else if (key === 'kel') Router.push('kelHub');
       else if (key === 'epc') Router.push('epcHub');
+      else if (key === 'meet') Router.push('meetHub');
       else if (key === 'exam') Router.push('examHub');
       else if (key === 'bank') Router.push('categorySelect', { title: 'Kelime Bankası' });
       else if (key === 'weak') startFlashcards('weak', 'words');
@@ -897,6 +884,7 @@ const Screens = {
       case 'engCat': renderEngCat(state.params); break;
       case 'kelHub': renderKelHub(); break;
       case 'epcHub': renderEpcHub(); break;
+      case 'meetHub': renderMeetHub(); break;
       case 'examHub': renderExamHub(); break;
       case 'examRun': renderExamRun(state.params); break;
       case 'examResult': renderExamResult(state.params); break;

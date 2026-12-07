@@ -77,6 +77,14 @@ const Data = {
       }));
       c.words.forEach((w) => this.words.push(w));
     });
+    // Final sınavı: örnek sınav + varyantlar
+    this.exams = []; this.examTopics = {};
+    try {
+      const ex = await fetch('data/exams.json').then((res) => (res.ok ? res.json() : null));
+      if (ex) { this.exams = ex.exams || []; this.examTopics = ex.topics || {}; }
+    } catch (e) {
+      // keep the empty default
+    }
     // EPC Piping İngilizcesi: kalıplar + kelimeler ('epc:docs' / 'epc:verbs' / 'epc:terms')
     this.epc = { patterns: [], words: [], groups: [], clinic: [] };
     try {
@@ -153,6 +161,8 @@ function escapeHtml(str) {
  * infinitive/copula prefix, tolerates common irregular verb forms, and
  * lets "someone/something" match whatever word(s) were actually used. */
 const IRREGULAR_VERBS = {
+  deny: ['deny', 'denies', 'denied', 'denying'],
+  misunderstand: ['misunderstand', 'misunderstands', 'misunderstood', 'misunderstanding'],
   withhold: ['withhold', 'withholds', 'withheld', 'withholding'],
   freeze: ['freeze', 'freezes', 'froze', 'frozen', 'freezing'],
   know: ['know', 'knows', 'knew', 'known', 'knowing'],

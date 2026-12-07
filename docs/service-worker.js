@@ -5,7 +5,7 @@
  * fallback when the network request fails (i.e. actually offline), which is
  * what makes the app work with no connection after the first successful
  * load. Bump CACHE_NAME on any release so old cache entries get cleared out. */
-const CACHE_NAME = 'vocab-trainer-v17';
+const CACHE_NAME = 'vocab-trainer-v18';
 const ASSETS = [
   './',
   './index.html',
@@ -19,6 +19,7 @@ const ASSETS = [
   './js/study.js',
   './js/kelimelik.js',
   './js/epc.js',
+  './js/exam.js',
   './js/screens.js',
   './js/app.js',
   './data/words.json',
@@ -31,6 +32,7 @@ const ASSETS = [
   './data/engvocab.json',
   './data/kelimelik.json',
   './data/epc.json',
+  './data/exams.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',

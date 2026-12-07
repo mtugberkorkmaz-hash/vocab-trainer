@@ -291,6 +291,43 @@
       ],
       "lesson": "L6C",
       "tip": "Ayrılabilen: mix up the words / mix the words up / mix them up (zamir HEP ortada). Ayrılamayan: get up, come back, break in, pass away, look after sb, take off (uçak)."
+    },
+    {
+      "key": "IFWH",
+      "title": "If & whether (noun clauses)",
+      "units": [
+        7
+      ],
+      "lesson": "L7C",
+      "tip": "Evet/hayır sorusu → if / whether. Yalnız whether: + to V1 · edattan sonra · cümle başında özne · 'whether or not'. Koşul bildiren if'in yerine whether gelmez."
+    },
+    {
+      "key": "REPORT",
+      "title": "Reported speech · reporting verbs · say / tell",
+      "units": [
+        7,
+        8
+      ],
+      "lesson": "L7D",
+      "tip": "Zaman bir geri: is → was, will → would, past → had V3. Soru: asked if / where + özne + fiil. say something · tell somebody. admit / deny / suggest + V-ing · offer / refuse + to V1 · advise / warn / beg / encourage + sb + to V1."
+    },
+    {
+      "key": "RELND",
+      "title": "Defining & non-defining relative clauses",
+      "units": [
+        8
+      ],
+      "lesson": "L8C",
+      "tip": "Virgülsüz = defining (gerekli bilgi). Virgüllü = non-defining (ek bilgi) → THAT yok. ', which' bütün cümleyi niteleyebilir. where + özne + fiil; özne yoksa which / that."
+    },
+    {
+      "key": "EDING",
+      "title": "Adjectives -ed vs -ing",
+      "units": [
+        8
+      ],
+      "lesson": "L8C",
+      "tip": "-ed = hissettiğin (I'm bored, confused, embarrassed) · -ing = etkiyi yaratan (The film is boring, confusing, embarrassing)."
     }
   ],
   "quizTopics": {
@@ -326,7 +363,11 @@
     "Conjunctions of result": "RESULT",
     "Latin & Greek roots": "ROOTS",
     "Separable phrasal verbs": "PVSEP",
-    "Wish / if only": "WISH"
+    "Wish / if only": "WISH",
+    "If / whether": "IFWH",
+    "Reported speech": "REPORT",
+    "Defining / non-defining": "RELND",
+    "-ed / -ing adjectives": "EDING"
   },
   "bank": [
     {
@@ -8602,6 +8643,678 @@
         "remember"
       ],
       "e": ""
+    },
+    {
+      "id": "G680",
+      "topic": "IFWH",
+      "q": "My sister can't decide ___ to buy a bicycle.",
+      "o": [
+        "whether",
+        "if",
+        "that",
+        "unless"
+      ],
+      "e": "+ to V1 → whether."
+    },
+    {
+      "id": "G681",
+      "topic": "IFWH",
+      "q": "It depends on ___ I get home early or not.",
+      "o": [
+        "whether",
+        "if",
+        "that",
+        "what"
+      ],
+      "e": "Edattan sonra → whether."
+    },
+    {
+      "id": "G682",
+      "topic": "IFWH",
+      "q": "___ we go to the party or to the cinema makes no difference to me.",
+      "o": [
+        "Whether",
+        "If",
+        "That",
+        "Unless"
+      ],
+      "e": "Cümle başında özne → whether."
+    },
+    {
+      "id": "G683",
+      "topic": "IFWH",
+      "q": "This exercise can be tricky ___ you haven't read your lesson before.",
+      "o": [
+        "if",
+        "whether",
+        "whether or not",
+        "that"
+      ],
+      "e": "Koşul → if."
+    },
+    {
+      "id": "G684",
+      "topic": "IFWH",
+      "q": "___ you want it or not, you will have to do it.",
+      "o": [
+        "Whether",
+        "If",
+        "Unless",
+        "So"
+      ],
+      "e": "'… or not' ile başlayan zarf cümlesi → whether."
+    },
+    {
+      "id": "G685",
+      "topic": "IFWH",
+      "q": "He asked me ___ I had ever been to Europe.",
+      "o": [
+        "if",
+        "that",
+        "what",
+        "which"
+      ],
+      "e": "Dolaylı evet/hayır sorusu → if / whether."
+    },
+    {
+      "id": "G686",
+      "topic": "IFWH",
+      "q": "I called Angela to find out ___ or not she was going to the party.",
+      "o": [
+        "whether",
+        "if",
+        "that",
+        "what"
+      ],
+      "e": "'or not' hemen ardından → whether."
+    },
+    {
+      "id": "G687",
+      "topic": "IFWH",
+      "q": "There was a big argument about ___ she should resign.",
+      "o": [
+        "whether",
+        "if",
+        "that",
+        "who"
+      ],
+      "e": "Edattan sonra → whether."
+    },
+    {
+      "id": "G688",
+      "topic": "IFWH",
+      "q": "I would have told you ___ I had seen him.",
+      "o": [
+        "if",
+        "whether",
+        "whether or not",
+        "that"
+      ],
+      "e": "Koşul (3. tip) → if."
+    },
+    {
+      "id": "G689",
+      "topic": "IFWH",
+      "q": "Which sentence is NOT correct?",
+      "o": [
+        "I can't decide if to go on a diet.",
+        "I can't decide whether to go on a diet.",
+        "I don't know if he left.",
+        "I don't know whether he left."
+      ],
+      "e": "if + to V1 olmaz."
+    },
+    {
+      "id": "G690",
+      "topic": "IFWH",
+      "q": "Tom asked Julie ___ she'd like to go to the cinema on Saturday.",
+      "o": [
+        "if",
+        "that",
+        "what",
+        "unless"
+      ],
+      "e": "Dolaylı soru."
+    },
+    {
+      "id": "G691",
+      "topic": "IFWH",
+      "q": "\"Did he leave?\" → I don't know ___.",
+      "o": [
+        "whether he left",
+        "did he leave",
+        "whether did he leave",
+        "that he left"
+      ],
+      "e": "Soru düzeni bozulur: whether + özne + fiil."
+    },
+    {
+      "id": "G692",
+      "topic": "IFWH",
+      "q": "The price doesn't change ___ you travel by car or by train.",
+      "o": [
+        "whether",
+        "if",
+        "that",
+        "unless"
+      ],
+      "e": "whether … or … = …se de …se de."
+    },
+    {
+      "id": "G693",
+      "topic": "IFWH",
+      "q": "___ you don't see any puddles, take your ball and go out to play!",
+      "o": [
+        "If",
+        "Whether",
+        "Whether or not",
+        "That"
+      ],
+      "e": "Koşul → if."
+    },
+    {
+      "id": "G694",
+      "topic": "REPORT",
+      "q": "\"I was watching TV last night.\" → Mr Brown said that he ___ TV the night before.",
+      "o": [
+        "had been watching",
+        "was watching",
+        "has been watching",
+        "watches"
+      ],
+      "e": "past continuous → past perfect continuous."
+    },
+    {
+      "id": "G695",
+      "topic": "REPORT",
+      "q": "\"I have a headache.\" → Mother said that she ___ a headache.",
+      "o": [
+        "had",
+        "has",
+        "have had",
+        "is having"
+      ],
+      "e": "present → past."
+    },
+    {
+      "id": "G696",
+      "topic": "REPORT",
+      "q": "\"We'll go out after dinner.\" → He said they ___ out after dinner.",
+      "o": [
+        "would go",
+        "will go",
+        "went",
+        "are going"
+      ],
+      "e": "will → would."
+    },
+    {
+      "id": "G697",
+      "topic": "REPORT",
+      "q": "\"Where is the party going to be?\" → She asked where the party ___.",
+      "o": [
+        "was going to be",
+        "is going to be",
+        "was it going to be",
+        "will be"
+      ],
+      "e": "Dolaylı soruda soru düzeni yok + zaman geri."
+    },
+    {
+      "id": "G698",
+      "topic": "REPORT",
+      "q": "Recai ___ me that it was raining heavily outside.",
+      "o": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "e": "tell + kişi."
+    },
+    {
+      "id": "G699",
+      "topic": "REPORT",
+      "q": "Recai ___ that it was raining heavily outside.",
+      "o": [
+        "said",
+        "told",
+        "told that",
+        "talked"
+      ],
+      "e": "say + that (kişi yok)."
+    },
+    {
+      "id": "G700",
+      "topic": "REPORT",
+      "q": "This is confidential. Please don't ___ anyone about this.",
+      "o": [
+        "tell",
+        "say",
+        "speak",
+        "talk"
+      ],
+      "e": "tell + anyone (kişi)."
+    },
+    {
+      "id": "G701",
+      "topic": "REPORT",
+      "q": "They never ___ to me anything about the crisis.",
+      "o": [
+        "said",
+        "told",
+        "spoke",
+        "asked"
+      ],
+      "e": "say (to sb) something."
+    },
+    {
+      "id": "G702",
+      "topic": "REPORT",
+      "q": "\"No, it wasn't me. I didn't eat the last biscuit.\" → He ___ eating the last biscuit.",
+      "o": [
+        "denied",
+        "refused",
+        "admitted",
+        "offered"
+      ],
+      "e": "deny + V-ing."
+    },
+    {
+      "id": "G703",
+      "topic": "REPORT",
+      "q": "\"Shall we spend a quiet evening at home?\" → She ___ spending a quiet evening at home.",
+      "o": [
+        "suggested",
+        "offered",
+        "told",
+        "warned"
+      ],
+      "e": "suggest + V-ing."
+    },
+    {
+      "id": "G704",
+      "topic": "REPORT",
+      "q": "\"There is no way I'm going on holiday with mom and dad.\" → He ___ to go.",
+      "o": [
+        "refused",
+        "denied",
+        "suggested",
+        "admitted"
+      ],
+      "e": "refuse + to V1."
+    },
+    {
+      "id": "G705",
+      "topic": "REPORT",
+      "q": "\"Can I give you a hand?\" → She ___ to give him a hand with the bags.",
+      "o": [
+        "offered",
+        "suggested",
+        "admitted",
+        "denied"
+      ],
+      "e": "offer + to V1."
+    },
+    {
+      "id": "G706",
+      "topic": "REPORT",
+      "q": "\"Oh please! Let me go to the party, mum.\" → She ___ her mum to let her go.",
+      "o": [
+        "begged",
+        "demanded",
+        "suggested",
+        "denied"
+      ],
+      "e": "beg + sb + to V1."
+    },
+    {
+      "id": "G707",
+      "topic": "REPORT",
+      "q": "\"Well done! You've got great results.\" → She ___ him on getting great results.",
+      "o": [
+        "congratulated",
+        "complimented to",
+        "told",
+        "encouraged"
+      ],
+      "e": "congratulate sb on."
+    },
+    {
+      "id": "G708",
+      "topic": "REPORT",
+      "q": "\"That road is very dangerous, so be careful!\" → His mother ___ him to be careful.",
+      "o": [
+        "warned",
+        "said",
+        "admitted",
+        "denied"
+      ],
+      "e": "warn sb (not) to V1."
+    },
+    {
+      "id": "G709",
+      "topic": "REPORT",
+      "q": "\"I'd go and see a doctor if I were you.\" → Julie ___ me to go and see a doctor.",
+      "o": [
+        "advised",
+        "suggested",
+        "said",
+        "offered"
+      ],
+      "e": "advise sb to V1."
+    },
+    {
+      "id": "G710",
+      "topic": "REPORT",
+      "q": "He ___ us not to drink the tap water.",
+      "o": [
+        "warned",
+        "informed",
+        "insisted",
+        "said"
+      ],
+      "e": "warn sb not to V1."
+    },
+    {
+      "id": "G711",
+      "topic": "REPORT",
+      "q": "She ___ why it wasn't possible to get there by bus.",
+      "o": [
+        "explained",
+        "advised",
+        "informed",
+        "told"
+      ],
+      "e": "explain + wh- (kişi olmadan)."
+    },
+    {
+      "id": "G712",
+      "topic": "RELND",
+      "q": "Which relative pronoun CANNOT be used in a non-defining clause?",
+      "o": [
+        "that",
+        "which",
+        "who",
+        "whose"
+      ],
+      "e": "Virgüllü cümlede that yok."
+    },
+    {
+      "id": "G713",
+      "topic": "RELND",
+      "q": "\"I have three brothers. My brother who lives in Sydney came to see me.\" The clause is ___",
+      "o": [
+        "defining",
+        "non-defining",
+        "a noun clause",
+        "a conditional"
+      ],
+      "e": "Hangi kardeş? → gerekli bilgi → defining."
+    },
+    {
+      "id": "G714",
+      "topic": "RELND",
+      "q": "\"I have one sister.\" Which sentence is correct?",
+      "o": [
+        "My sister, who is 25 years old, spent her holiday in France.",
+        "My sister who is 25 years old spent her holiday in France.",
+        "My sister, that is 25 years old, spent her holiday in France.",
+        "My sister which is 25 spent her holiday in France."
+      ],
+      "e": "Tek kardeş → ek bilgi → virgüllü."
+    },
+    {
+      "id": "G715",
+      "topic": "RELND",
+      "q": "St Mary's Church, ___ we visited yesterday, is very old.",
+      "o": [
+        "which",
+        "that",
+        "where",
+        "who"
+      ],
+      "e": "Özel isim + ek bilgi → , which."
+    },
+    {
+      "id": "G716",
+      "topic": "RELND",
+      "q": "Joe stayed silent during the whole meeting, ___ was quite surprising.",
+      "o": [
+        "which",
+        "that",
+        "what",
+        "who"
+      ],
+      "e": "', which' bütün cümleyi niteler."
+    },
+    {
+      "id": "G717",
+      "topic": "RELND",
+      "q": "Mr Robinson, ___ I met at the trade fair, is a famous inventor.",
+      "o": [
+        "whom",
+        "that",
+        "which",
+        "whose"
+      ],
+      "e": "Kişi + nesne → who/whom (that olmaz)."
+    },
+    {
+      "id": "G718",
+      "topic": "RELND",
+      "q": "\"Kevin has four cats. Two of them are black.\" Which is correct?",
+      "o": [
+        "Kevin's two cats which are black can play outside.",
+        "Kevin's two cats, which are black, can play outside.",
+        "Kevin's two cats, that are black, can play outside.",
+        "Kevin's two cats whose are black can play outside."
+      ],
+      "e": "Dört kediden ikisi → hangileri? → defining."
+    },
+    {
+      "id": "G719",
+      "topic": "RELND",
+      "q": "\"He gave me the letter, which was in a blue envelope.\" means:",
+      "o": [
+        "There was only one letter.",
+        "There were many letters.",
+        "The envelope was a letter.",
+        "He gave me a blue letter only."
+      ],
+      "e": "Virgüllü → tek mektup, ek bilgi."
+    },
+    {
+      "id": "G720",
+      "topic": "RELND",
+      "q": "William's house, ___ backyard is splendid, is ideal for parties.",
+      "o": [
+        "whose",
+        "which",
+        "that",
+        "where"
+      ],
+      "e": "Sahiplik → whose."
+    },
+    {
+      "id": "G721",
+      "topic": "RELND",
+      "q": "I'd like to meet in a place ___ is near my home.",
+      "o": [
+        "which",
+        "where",
+        "who",
+        "whose"
+      ],
+      "e": "Arkada özne yok (is near…) → which/that."
+    },
+    {
+      "id": "G722",
+      "topic": "RELND",
+      "q": "I'm looking for a sincere friendship, ___ for me is the most important thing.",
+      "o": [
+        "which",
+        "that",
+        "who",
+        "where"
+      ],
+      "e": "Virgülden sonra that olmaz."
+    },
+    {
+      "id": "G723",
+      "topic": "RELND",
+      "q": "We flew into Vancouver on Monday 24th, ___ was also my birthday.",
+      "o": [
+        "which",
+        "when",
+        "where",
+        "that"
+      ],
+      "e": "Arkada özne yok (was…) → which. when + özne + fiil ister."
+    },
+    {
+      "id": "G724",
+      "topic": "RELND",
+      "q": "Are you a sporty type ___ likes being active?",
+      "o": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "e": "Kişi → who."
+    },
+    {
+      "id": "G725",
+      "topic": "RELND",
+      "q": "Bill is a lovely man ___ I like to spend time with.",
+      "o": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "e": "Kişi → who (with sonda)."
+    },
+    {
+      "id": "G726",
+      "topic": "EDING",
+      "q": "Can you tell me that story again? It's really ___.",
+      "o": [
+        "confusing",
+        "confused",
+        "confuse",
+        "confusion"
+      ],
+      "e": "-ing: etki."
+    },
+    {
+      "id": "G727",
+      "topic": "EDING",
+      "q": "Watching a young child grow up is ___.",
+      "o": [
+        "fascinating",
+        "fascinated",
+        "fascinate",
+        "fascination"
+      ],
+      "e": "-ing: etki."
+    },
+    {
+      "id": "G728",
+      "topic": "EDING",
+      "q": "We were ___ when we found out he had been in prison.",
+      "o": [
+        "shocked",
+        "shocking",
+        "shock",
+        "shocks"
+      ],
+      "e": "-ed: his."
+    },
+    {
+      "id": "G729",
+      "topic": "EDING",
+      "q": "I can't remember her name and she was in my class; it's very ___.",
+      "o": [
+        "embarrassing",
+        "embarrassed",
+        "embarrass",
+        "embarrassment"
+      ],
+      "e": "-ing: durum utandırıcı."
+    },
+    {
+      "id": "G730",
+      "topic": "EDING",
+      "q": "Have you seen the film about Martin Luther King? He was so ___.",
+      "o": [
+        "inspiring",
+        "inspired",
+        "inspire",
+        "inspiration"
+      ],
+      "e": "-ing: etki eden kişi."
+    },
+    {
+      "id": "G731",
+      "topic": "EDING",
+      "q": "He was ___ by the result of his test.",
+      "o": [
+        "surprised",
+        "surprising",
+        "surprise",
+        "surprises"
+      ],
+      "e": "-ed + by."
+    },
+    {
+      "id": "G732",
+      "topic": "EDING",
+      "q": "I'm so ___ that I just want to sleep.",
+      "o": [
+        "bored",
+        "boring",
+        "bore",
+        "bores"
+      ],
+      "e": "-ed: his."
+    },
+    {
+      "id": "G733",
+      "topic": "EDING",
+      "q": "The lecture was so ___ that half the students fell asleep.",
+      "o": [
+        "boring",
+        "bored",
+        "bore",
+        "boredom"
+      ],
+      "e": "-ing: etki."
+    },
+    {
+      "id": "G734",
+      "topic": "EDING",
+      "q": "She felt ___ about meeting her new colleagues.",
+      "o": [
+        "excited",
+        "exciting",
+        "excite",
+        "excites"
+      ],
+      "e": "-ed: his."
+    },
+    {
+      "id": "G735",
+      "topic": "EDING",
+      "q": "\"I am boring\" means:",
+      "o": [
+        "Other people find me dull.",
+        "I feel bored.",
+        "I am tired.",
+        "I am excited."
+      ],
+      "e": "-ing: başkalarına etkisi."
     }
   ]
 }

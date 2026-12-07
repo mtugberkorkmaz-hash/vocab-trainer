@@ -9078,5 +9078,1556 @@
         "explanation": "to destroy something with an explosion; to fill with air."
       }
     ]
+  },
+  {
+    "id": "L7C",
+    "code": "7C",
+    "title": "A Woman's Mind",
+    "date": "",
+    "pages": "SB 110–113",
+    "grammar": {
+      "title": "If & whether (noun clauses)",
+      "formula": "Evet/hayır sorusu → isim cümleciği: I don't know if / whether he left. · YALNIZ whether: + to V1 (whether to go) · edattan sonra (depends on whether) · cümle başında özne olarak (Whether we go… makes no difference) · hemen ardından or not (whether or not)",
+      "note": "Evet/hayır sorusunu dolaylı anlatırken if veya whether kullanılır: Did he leave? → I don't know if/whether he left. Dört durumda yalnız whether olur: mastar önünde (I can't decide whether to buy it), edattan sonra (It depends on whether…), cümlenin öznesi olarak başta (Whether she comes is not important) ve 'or not' hemen arkasından geliyorsa (whether or not). if ile 'or not' ancak cümle sonunda gelir. Dikkat: koşul bildiren if (If you study, you'll pass) isim cümleciği değildir; orada whether kullanılamaz.",
+      "examples": [
+        "I don't know whether he left.",
+        "Please tell me if you are married.",
+        "I can't decide whether to go on a diet or not.",
+        "It depends on whether I get home early.",
+        "Whether we go to the party or to the cinema makes no difference to me."
+      ]
+    },
+    "grammar2": {
+      "title": "Showing agreement / disagreement",
+      "formula": "Agree: I couldn't agree more · Absolutely! · Exactly! · I feel the same way · For sure! · Disagree: Do you really think so? · Well, actually I'm not sure I agree · You may have a point. Nevertheless, … · I agree up to a point, but… · I can't accept that · You've missed the point",
+      "note": "Konuşma sınavında fikir belirtirken bu kalıplar akıcılık puanı kazandırır. Kibar itiraz için önce kabul et, sonra 'but / nevertheless / on the other hand' ile karşı görüşünü söyle.",
+      "examples": [
+        "I couldn't agree more!",
+        "That sounds like a good idea. I feel the same way.",
+        "You may have a point. Nevertheless, I think we should wait.",
+        "I agree up to a point, but it's too expensive.",
+        "Well, actually I'm not sure I agree with you."
+      ]
+    },
+    "words": [
+      {
+        "id": "b2l7c01",
+        "term": "fancy",
+        "pronunciation": "",
+        "translation": "süslü, gösterişli",
+        "sentences": [
+          "We don't care whether a gift is expensive or fancy.",
+          "They had dinner at a fancy restaurant.",
+          "I don't need a fancy phone; a simple one is fine."
+        ],
+        "translations": [
+          "Bir hediyenin pahalı ya da gösterişli olup olmadığını önemsemeyiz.",
+          "Lüks bir restoranda akşam yemeği yediler.",
+          "Süslü bir telefona ihtiyacım yok; basit bir tane yeter."
+        ],
+        "explanation": "decorative, expensive or elaborate rather than simple."
+      },
+      {
+        "id": "b2l7c02",
+        "term": "major",
+        "pronunciation": "",
+        "translation": "büyük, önemli",
+        "sentences": [
+          "A thoughtful gift will earn you major brownie points.",
+          "We consider our feelings when making major decisions.",
+          "The delay caused major problems for the project."
+        ],
+        "translations": [
+          "Düşünceli bir hediye sana büyük artı puan kazandırır.",
+          "Önemli kararlar verirken duygularımızı da hesaba katarız.",
+          "Gecikme projede büyük sorunlara yol açtı."
+        ],
+        "explanation": "very large or important (synonym: large)."
+      },
+      {
+        "id": "b2l7c03",
+        "term": "bring up",
+        "pronunciation": "",
+        "translation": "(konuyu) açmak, gündeme getirmek",
+        "sentences": [
+          "Please don't continue to bring up your ex.",
+          "She brought up the budget problem in the meeting.",
+          "I didn't want to bring up the subject again."
+        ],
+        "translations": [
+          "Lütfen eski sevgilini sürekli gündeme getirme.",
+          "Toplantıda bütçe sorununu açtı.",
+          "Konuyu yeniden açmak istemedim."
+        ],
+        "explanation": "to mention a subject (synonym: mention)."
+      },
+      {
+        "id": "b2l7c04",
+        "term": "acceptable",
+        "pronunciation": "",
+        "translation": "kabul edilebilir",
+        "sentences": [
+          "Once or twice is acceptable, but after the third time, just stop.",
+          "Is it acceptable to wear jeans at work?",
+          "The vendor's offer was not acceptable."
+        ],
+        "translations": [
+          "Bir iki kez kabul edilebilir ama üçüncüden sonra artık dur.",
+          "İşte kot giymek kabul edilebilir mi?",
+          "Tedarikçinin teklifi kabul edilebilir değildi."
+        ],
+        "explanation": "good enough; allowed (synonym: tolerable)."
+      },
+      {
+        "id": "b2l7c05",
+        "term": "illogical",
+        "pronunciation": "",
+        "translation": "mantıksız",
+        "sentences": [
+          "It doesn't mean that we are illogical in our thought process.",
+          "His decision seemed completely illogical.",
+          "It's illogical to buy a car you can't afford."
+        ],
+        "translations": [
+          "Bu, düşünce sürecimizde mantıksız olduğumuz anlamına gelmez.",
+          "Kararı tamamen mantıksız görünüyordu.",
+          "Gücünün yetmediği bir araba almak mantıksız."
+        ],
+        "explanation": "not reasonable or sensible (synonym: irrational)."
+      },
+      {
+        "id": "b2l7c06",
+        "term": "complex",
+        "pronunciation": "",
+        "translation": "karmaşık",
+        "sentences": [
+          "We are nothing short of complex.",
+          "The new piping system is very complex.",
+          "It's a complex problem with no easy answer."
+        ],
+        "translations": [
+          "Biz düpedüz karmaşık varlıklarız.",
+          "Yeni boru sistemi çok karmaşık.",
+          "Kolay cevabı olmayan karmaşık bir sorun."
+        ],
+        "explanation": "having many parts and difficult to understand."
+      },
+      {
+        "id": "b2l7c07",
+        "term": "figure out",
+        "pronunciation": "",
+        "translation": "çözmek, anlamak",
+        "sentences": [
+          "My goal is to help men figure out women.",
+          "I can't figure out how this machine works.",
+          "We figured out the problem together."
+        ],
+        "translations": [
+          "Amacım erkeklerin kadınları anlamasına yardım etmek.",
+          "Bu makinenin nasıl çalıştığını çözemiyorum.",
+          "Sorunu birlikte çözdük."
+        ],
+        "explanation": "to understand someone or something after thinking."
+      },
+      {
+        "id": "b2l7c08",
+        "term": "brownie points",
+        "pronunciation": "",
+        "translation": "artı puan, gözüne girme",
+        "sentences": [
+          "A thoughtful gift will earn you major brownie points.",
+          "He made coffee for everyone to get brownie points with the boss.",
+          "Finishing early won me brownie points."
+        ],
+        "translations": [
+          "Düşünceli bir hediye sana büyük artı puan kazandırır.",
+          "Patronun gözüne girmek için herkese kahve yaptı.",
+          "Erken bitirmek bana artı puan kazandırdı."
+        ],
+        "explanation": "credit or praise you get for doing something good."
+      },
+      {
+        "id": "b2l7c09",
+        "term": "pay attention",
+        "pronunciation": "",
+        "translation": "dikkat etmek",
+        "sentences": [
+          "Just listen and pay attention!",
+          "Please pay attention to the safety rules.",
+          "He didn't pay attention in class."
+        ],
+        "translations": [
+          "Sadece dinle ve dikkat et!",
+          "Lütfen güvenlik kurallarına dikkat edin.",
+          "Derste dikkatini vermedi."
+        ],
+        "explanation": "to listen, watch or think carefully."
+      },
+      {
+        "id": "b2l7c10",
+        "term": "companionship",
+        "pronunciation": "",
+        "translation": "arkadaşlık, yoldaşlık",
+        "sentences": [
+          "We simply want companionship.",
+          "Many elderly people need companionship.",
+          "Dogs offer great companionship."
+        ],
+        "translations": [
+          "Sadece arkadaşlık istiyoruz.",
+          "Birçok yaşlının arkadaşlığa ihtiyacı var.",
+          "Köpekler harika bir dostluk sunar."
+        ],
+        "explanation": "the pleasant feeling of having a friend or partner with you."
+      },
+      {
+        "id": "b2l7c11",
+        "term": "dedication",
+        "pronunciation": "",
+        "translation": "bağlılık, özveri",
+        "sentences": [
+          "She respects you for your dedication.",
+          "His dedication to the project was impressive.",
+          "Success needs talent and dedication."
+        ],
+        "translations": [
+          "Sana özverin için saygı duyar.",
+          "Projeye bağlılığı etkileyiciydi.",
+          "Başarı yetenek ve özveri ister."
+        ],
+        "explanation": "hard work and commitment to something."
+      },
+      {
+        "id": "b2l7c12",
+        "term": "meticulously",
+        "pronunciation": "",
+        "translation": "titizlikle",
+        "sentences": [
+          "Women think meticulously before they make a decision.",
+          "He checked the drawings meticulously.",
+          "The report was meticulously prepared."
+        ],
+        "translations": [
+          "Kadınlar karar vermeden önce titizlikle düşünür.",
+          "Çizimleri titizlikle kontrol etti.",
+          "Rapor titizlikle hazırlanmıştı."
+        ],
+        "explanation": "with great attention to every detail."
+      }
+    ]
+  },
+  {
+    "id": "L7D",
+    "code": "7D",
+    "title": "Her Ideas, Our World",
+    "date": "",
+    "pages": "SB 114–117",
+    "grammar": {
+      "title": "Reported (indirect) speech",
+      "formula": "Zaman bir geri kayar: am/is → was · present simple → past simple · past simple → past perfect · will → would · can → could · Zamir ve zaman/yer ifadeleri değişir: I → he/she · tomorrow → the next day · last night → the previous night · here → there · Soru: asked if/whether + özne + fiil · Emir: told sb (not) to V1",
+      "note": "Birinin söylediğini kendi cümlemizle aktarırken genelde zaman bir adım geçmişe gider: \"I am having a terrific time\" → Jessica said she was having a terrific time. Dolaylı soruda soru düzeni bozulur: \"Where is the party?\" → She asked where the party was. Hâlâ doğru olan genel gerçeklerde zaman değişmeyebilir. Reporting verbs: admit, deny + V-ing · beg, encourage, advise, warn + sb + to V1 · offer, refuse, demand + to V1 · suggest + V-ing · compliment sb on · congratulate sb on.",
+      "examples": [
+        "Mr Brown said that he had been watching TV the night before.",
+        "Sandy explained that she had seen the accident at the corner of High Street.",
+        "She admitted that the accident was her fault.",
+        "He refused to go on holiday with his mom and dad.",
+        "He denied eating the last chocolate biscuit."
+      ]
+    },
+    "words": [
+      {
+        "id": "b2l7d01",
+        "term": "pioneer",
+        "pronunciation": "",
+        "translation": "öncü",
+        "sentences": [
+          "Hedy Lamarr was a pioneer of wireless technology.",
+          "She was a pioneer in laser eye surgery.",
+          "Our company was a pioneer in solar energy."
+        ],
+        "translations": [
+          "Hedy Lamarr kablosuz teknolojinin öncülerindendi.",
+          "Lazer göz cerrahisinde bir öncüydü.",
+          "Şirketimiz güneş enerjisinde öncüydü."
+        ],
+        "explanation": "one of the first people to do something new."
+      },
+      {
+        "id": "b2l7d02",
+        "term": "rudimentary",
+        "pronunciation": "",
+        "translation": "ilkel, temel düzeyde",
+        "sentences": [
+          "The first wipers were rudimentary but useful.",
+          "I have only a rudimentary knowledge of German.",
+          "The camp had rudimentary facilities."
+        ],
+        "translations": [
+          "İlk silecekler ilkeldi ama işe yarıyordu.",
+          "Sadece temel düzeyde Almanca bilgim var.",
+          "Kampın imkânları çok basitti."
+        ],
+        "explanation": "very basic and simple; not developed."
+      },
+      {
+        "id": "b2l7d03",
+        "term": "spectacles",
+        "pronunciation": "",
+        "translation": "gözlük",
+        "sentences": [
+          "Anti-reflective lenses are used on spectacles and camera lenses.",
+          "My grandfather can't read without his spectacles.",
+          "She put on her spectacles to read the contract."
+        ],
+        "translations": [
+          "Yansıma önleyici mercekler gözlüklerde ve kamera lenslerinde kullanılır.",
+          "Dedem gözlüğü olmadan okuyamaz.",
+          "Sözleşmeyi okumak için gözlüğünü taktı."
+        ],
+        "explanation": "glasses (formal)."
+      },
+      {
+        "id": "b2l7d04",
+        "term": "manufacture",
+        "pronunciation": "",
+        "translation": "üretmek, imal etmek",
+        "sentences": [
+          "She created her own company to manufacture and market it.",
+          "This factory manufactures valves.",
+          "The pipes were manufactured in Germany."
+        ],
+        "translations": [
+          "Onu üretip pazarlamak için kendi şirketini kurdu.",
+          "Bu fabrika vana üretiyor.",
+          "Borular Almanya'da üretildi."
+        ],
+        "explanation": "to make goods in large quantities, usually in a factory."
+      },
+      {
+        "id": "b2l7d05",
+        "term": "forerunner",
+        "pronunciation": "",
+        "translation": "öncül, habercisi",
+        "sentences": [
+          "Her invention was the forerunner of Wi-Fi and GPS.",
+          "The telegraph was the forerunner of the telephone.",
+          "This model was the forerunner of today's electric cars."
+        ],
+        "translations": [
+          "Onun buluşu Wi-Fi ve GPS'in öncülüydü.",
+          "Telgraf telefonun öncülüydü.",
+          "Bu model günümüz elektrikli arabalarının öncülüydü."
+        ],
+        "explanation": "something that came before and led to a later development."
+      },
+      {
+        "id": "b2l7d06",
+        "term": "lifesaving",
+        "pronunciation": "",
+        "translation": "hayat kurtaran",
+        "sentences": [
+          "This lifesaving signal was used in maritime emergencies.",
+          "Lifesaving equipment must be checked every year.",
+          "The new drug is a lifesaving treatment."
+        ],
+        "translations": [
+          "Bu hayat kurtaran işaret denizdeki acil durumlarda kullanıldı.",
+          "Hayat kurtarma ekipmanı her yıl kontrol edilmeli.",
+          "Yeni ilaç hayat kurtaran bir tedavi."
+        ],
+        "explanation": "able to save someone's life."
+      },
+      {
+        "id": "b2l7d07",
+        "term": "maritime",
+        "pronunciation": "",
+        "translation": "denizcilikle ilgili",
+        "sentences": [
+          "The flare was used in maritime emergencies.",
+          "He works for a maritime company.",
+          "Maritime law is very complex."
+        ],
+        "translations": [
+          "İşaret fişeği denizdeki acil durumlarda kullanıldı.",
+          "Bir denizcilik şirketinde çalışıyor.",
+          "Deniz hukuku çok karmaşık."
+        ],
+        "explanation": "connected with the sea or ships."
+      },
+      {
+        "id": "b2l7d08",
+        "term": "innovation",
+        "pronunciation": "",
+        "translation": "yenilik",
+        "sentences": [
+          "The syringe was a great innovation.",
+          "Innovation is key to success in engineering.",
+          "The company invests a lot in innovation."
+        ],
+        "translations": [
+          "Şırınga büyük bir yenilikti.",
+          "Mühendislikte başarının anahtarı yeniliktir.",
+          "Şirket yeniliğe çok yatırım yapıyor."
+        ],
+        "explanation": "a new idea, method or invention."
+      },
+      {
+        "id": "b2l7d09",
+        "term": "mechanism",
+        "pronunciation": "",
+        "translation": "mekanizma",
+        "sentences": [
+          "She thought up a mechanism that could be operated by the driver.",
+          "The locking mechanism is broken.",
+          "The valve has a simple mechanism."
+        ],
+        "translations": [
+          "Sürücü tarafından çalıştırılabilen bir mekanizma tasarladı.",
+          "Kilit mekanizması bozuk.",
+          "Vananın basit bir mekanizması var."
+        ],
+        "explanation": "a set of moving parts that does a job."
+      },
+      {
+        "id": "b2l7d10",
+        "term": "restriction",
+        "pronunciation": "",
+        "translation": "kısıtlama",
+        "sentences": [
+          "Find five restrictions which obstruct women from doing certain jobs.",
+          "There are travel restrictions in some countries.",
+          "The new restrictions will start next month."
+        ],
+        "translations": [
+          "Kadınların bazı işleri yapmasını engelleyen beş kısıtlama bul.",
+          "Bazı ülkelerde seyahat kısıtlamaları var.",
+          "Yeni kısıtlamalar gelecek ay başlayacak."
+        ],
+        "explanation": "a rule that limits what people can do."
+      },
+      {
+        "id": "b2l7d11",
+        "term": "obstruct",
+        "pronunciation": "",
+        "translation": "engellemek",
+        "sentences": [
+          "Some laws obstruct women from doing certain jobs.",
+          "A parked truck obstructed the road.",
+          "Don't obstruct the emergency exit."
+        ],
+        "translations": [
+          "Bazı yasalar kadınların belli işleri yapmasını engelliyor.",
+          "Park etmiş bir kamyon yolu kapattı.",
+          "Acil çıkışı engellemeyin."
+        ],
+        "explanation": "to block or prevent something from happening."
+      },
+      {
+        "id": "b2l7d12",
+        "term": "admit",
+        "pronunciation": "",
+        "translation": "itiraf etmek, kabul etmek",
+        "sentences": [
+          "She admitted that the accident was her fault.",
+          "He admitted making a mistake.",
+          "I must admit that I was wrong."
+        ],
+        "translations": [
+          "Kazanın kendi hatası olduğunu itiraf etti.",
+          "Hata yaptığını kabul etti.",
+          "Yanıldığımı kabul etmeliyim."
+        ],
+        "explanation": "to agree that something bad is true (admit + V-ing / that)."
+      },
+      {
+        "id": "b2l7d13",
+        "term": "beg",
+        "pronunciation": "",
+        "translation": "yalvarmak",
+        "sentences": [
+          "She begged her mum to let her go to the party.",
+          "He begged me to stay.",
+          "The children begged for more time to play."
+        ],
+        "translations": [
+          "Partiye gitmesine izin vermesi için annesine yalvardı.",
+          "Kalmam için bana yalvardı.",
+          "Çocuklar oynamak için daha fazla zaman istediler."
+        ],
+        "explanation": "to ask for something in a very serious and emotional way (beg sb to V1)."
+      },
+      {
+        "id": "b2l7d14",
+        "term": "compliment",
+        "pronunciation": "",
+        "translation": "iltifat etmek",
+        "sentences": [
+          "He complimented her on wearing such an elegant dress.",
+          "The client complimented us on our work.",
+          "She complimented me on my English."
+        ],
+        "translations": [
+          "Bu kadar şık bir elbise giydiği için ona iltifat etti.",
+          "Müşteri işimizi övdü.",
+          "İngilizcemi övdü."
+        ],
+        "explanation": "to say something nice about someone (compliment sb on sth)."
+      },
+      {
+        "id": "b2l7d15",
+        "term": "congratulate",
+        "pronunciation": "",
+        "translation": "tebrik etmek",
+        "sentences": [
+          "She congratulated him on getting great exam results.",
+          "We congratulated the team on finishing early.",
+          "Let me congratulate you on your promotion."
+        ],
+        "translations": [
+          "Harika sınav sonuçları için onu tebrik etti.",
+          "Ekibi erken bitirdiği için tebrik ettik.",
+          "Terfin için seni tebrik edeyim."
+        ],
+        "explanation": "to praise someone for a success (congratulate sb on sth)."
+      },
+      {
+        "id": "b2l7d16",
+        "term": "deny",
+        "pronunciation": "",
+        "translation": "inkâr etmek",
+        "sentences": [
+          "He denied eating the last chocolate biscuit.",
+          "The company denied the reports.",
+          "She denied stealing the money."
+        ],
+        "translations": [
+          "Son çikolatalı bisküviyi yediğini inkâr etti.",
+          "Şirket haberleri yalanladı.",
+          "Parayı çaldığını inkâr etti."
+        ],
+        "explanation": "to say that something is not true (deny + V-ing)."
+      }
+    ]
+  },
+  {
+    "id": "L8A",
+    "code": "8A",
+    "title": "Cyber Romance",
+    "date": "",
+    "pages": "SB 118–121",
+    "grammar": {
+      "title": "Relative clauses (revision)",
+      "formula": "who / that → insan · which / that → nesne · where → yer (+ tam cümle) · when → zaman · whose → sahiplik (+ isim)",
+      "note": "İlgi zamiri önündeki isme göre seçilir. where'den sonra özne + fiil gelir (the house where I was born); arkada özne yoksa which/that (a place which is near my home). whose + isim: the man whose car was parked… Nesne konumundaki zamir defining cümlede atılabilir: the ring (that) my wife gave me.",
+      "examples": [
+        "The police caught the man who stole the money.",
+        "I lost the ring that my wife gave me.",
+        "That's the house where I was born.",
+        "Bayram is a time when families get together.",
+        "He complained to the man whose car was parked in front of his garage."
+      ]
+    },
+    "grammar2": {
+      "title": "Negative prefixes",
+      "formula": "in- (incredible, inaccurate, insecure) · im- (impossible) · il- (illogical) · ir- (irresponsible) · un- (unexciting, untraditional) · dis- (dislike, dishonest, dissatisfied) · mis- (misunderstand) · co- (co-workers) · good- (good-looking)",
+      "note": "im- p/b/m önünde (impossible), il- l önünde (illogical), ir- r önünde (irresponsible). dis- fiil ve sıfatlarla (dislike, dishonest). mis- 'yanlış' anlamı katar (misunderstand).",
+      "examples": [
+        "Going to a chat room is an untraditional way to find love.",
+        "People who prefer old-fashioned ways may dislike the idea.",
+        "It is good for people who are insecure about meeting face to face.",
+        "There's no need to be dishonest.",
+        "Don't give inaccurate information about yourself."
+      ]
+    },
+    "words": [
+      {
+        "id": "b2l8a01",
+        "term": "tie the knot",
+        "pronunciation": "",
+        "translation": "dünya evine girmek, evlenmek",
+        "sentences": [
+          "After 18 months they tied the knot.",
+          "They are going to tie the knot in June.",
+          "My brother finally tied the knot last year."
+        ],
+        "translations": [
+          "18 ay sonra evlendiler.",
+          "Haziranda evlenecekler.",
+          "Ağabeyim sonunda geçen yıl evlendi."
+        ],
+        "explanation": "to get married (informal)."
+      },
+      {
+        "id": "b2l8a02",
+        "term": "unheard of",
+        "pronunciation": "",
+        "translation": "duyulmamış, alışılmadık",
+        "sentences": [
+          "Online dating was unheard of in 1995.",
+          "Working from home was almost unheard of then.",
+          "Such a fast delivery is unheard of."
+        ],
+        "translations": [
+          "1995'te internetten flört duyulmamış bir şeydi.",
+          "O zamanlar evden çalışmak neredeyse duyulmamıştı.",
+          "Bu kadar hızlı teslimat görülmüş şey değil."
+        ],
+        "explanation": "never known or done before."
+      },
+      {
+        "id": "b2l8a03",
+        "term": "impress",
+        "pronunciation": "",
+        "translation": "etkilemek",
+        "sentences": [
+          "Bill wanted to impress Freddi, so he chose a Chinese restaurant.",
+          "She impressed the interviewer with her English.",
+          "I was impressed by the new design."
+        ],
+        "translations": [
+          "Bill, Freddi'yi etkilemek istedi ve bir Çin restoranı seçti.",
+          "İngilizcesiyle görüşmeciyi etkiledi.",
+          "Yeni tasarımdan etkilendim."
+        ],
+        "explanation": "to make someone admire you."
+      },
+      {
+        "id": "b2l8a04",
+        "term": "awkward",
+        "pronunciation": "",
+        "translation": "garip, tuhaf, rahatsız edici",
+        "sentences": [
+          "Despite the awkward start, they soon started seeing each other.",
+          "There was an awkward silence after his joke.",
+          "It's awkward to ask my boss for a day off."
+        ],
+        "translations": [
+          "Garip başlangıca rağmen kısa sürede görüşmeye başladılar.",
+          "Şakasından sonra tuhaf bir sessizlik oldu.",
+          "Patronumdan izin istemek tuhaf."
+        ],
+        "explanation": "embarrassing or uncomfortable."
+      },
+      {
+        "id": "b2l8a05",
+        "term": "turn up",
+        "pronunciation": "",
+        "translation": "gelmek, ortaya çıkmak",
+        "sentences": [
+          "He only had my description when I turned up for our first date.",
+          "Only five people turned up for the meeting.",
+          "She turned up late again."
+        ],
+        "translations": [
+          "İlk buluşmamıza geldiğimde elinde sadece tarifim vardı.",
+          "Toplantıya sadece beş kişi geldi.",
+          "Yine geç geldi."
+        ],
+        "explanation": "to arrive or appear, often unexpectedly."
+      },
+      {
+        "id": "b2l8a06",
+        "term": "incredible",
+        "pronunciation": "",
+        "translation": "inanılmaz",
+        "sentences": [
+          "It's incredible how many people date online.",
+          "The view from the top was incredible.",
+          "She has an incredible memory."
+        ],
+        "translations": [
+          "Kaç kişinin internetten flört ettiği inanılmaz.",
+          "Tepeden manzara inanılmazdı.",
+          "İnanılmaz bir hafızası var."
+        ],
+        "explanation": "very surprising or very good."
+      },
+      {
+        "id": "b2l8a07",
+        "term": "good-looking",
+        "pronunciation": "",
+        "translation": "yakışıklı, güzel",
+        "sentences": [
+          "He's a good-looking man with a great smile.",
+          "You don't have to be good-looking to find love online.",
+          "They are a good-looking couple."
+        ],
+        "translations": [
+          "Harika gülüşlü yakışıklı bir adam.",
+          "İnternette aşkı bulmak için yakışıklı olmak zorunda değilsin.",
+          "Çok yakışan bir çiftler."
+        ],
+        "explanation": "attractive."
+      },
+      {
+        "id": "b2l8a08",
+        "term": "co-worker",
+        "pronunciation": "",
+        "translation": "iş arkadaşı",
+        "sentences": [
+          "I met my wife through a co-worker.",
+          "My co-workers are very helpful.",
+          "She had lunch with her co-workers."
+        ],
+        "translations": [
+          "Eşimle bir iş arkadaşı aracılığıyla tanıştım.",
+          "İş arkadaşlarım çok yardımsever.",
+          "İş arkadaşlarıyla öğle yemeği yedi."
+        ],
+        "explanation": "a person you work with."
+      },
+      {
+        "id": "b2l8a09",
+        "term": "misunderstand",
+        "pronunciation": "",
+        "translation": "yanlış anlamak",
+        "sentences": [
+          "Please don't misunderstand me.",
+          "It's easy to misunderstand a short message.",
+          "I misunderstood the instructions."
+        ],
+        "translations": [
+          "Lütfen beni yanlış anlama.",
+          "Kısa bir mesajı yanlış anlamak kolay.",
+          "Talimatları yanlış anladım."
+        ],
+        "explanation": "to understand something wrongly."
+      },
+      {
+        "id": "b2l8a10",
+        "term": "irresponsible",
+        "pronunciation": "",
+        "translation": "sorumsuz",
+        "sentences": [
+          "It's irresponsible to drive so fast.",
+          "He was irresponsible with the company's money.",
+          "Leaving the gas on was irresponsible."
+        ],
+        "translations": [
+          "Bu kadar hızlı araba sürmek sorumsuzluk.",
+          "Şirketin parası konusunda sorumsuzdu.",
+          "Gazı açık bırakmak sorumsuzluktu."
+        ],
+        "explanation": "not thinking about the results of your actions."
+      },
+      {
+        "id": "b2l8a11",
+        "term": "dishonest",
+        "pronunciation": "",
+        "translation": "dürüst olmayan, sahtekâr",
+        "sentences": [
+          "There's no need to be dishonest online.",
+          "The dishonest seller lied about the car.",
+          "It would be dishonest to hide the mistake."
+        ],
+        "translations": [
+          "İnternette dürüst olmamaya gerek yok.",
+          "Sahtekâr satıcı araba hakkında yalan söyledi.",
+          "Hatayı saklamak dürüstlük olmaz."
+        ],
+        "explanation": "not telling the truth."
+      },
+      {
+        "id": "b2l8a12",
+        "term": "insecure",
+        "pronunciation": "",
+        "translation": "kendinden emin olmayan, güvensiz",
+        "sentences": [
+          "It is good for people who are insecure about meeting face to face.",
+          "She felt insecure in her new job.",
+          "Many teenagers feel insecure about their looks."
+        ],
+        "translations": [
+          "Yüz yüze görüşmekten çekinen insanlar için iyidir.",
+          "Yeni işinde kendini güvensiz hissetti.",
+          "Birçok genç görünüşü konusunda güvensiz hisseder."
+        ],
+        "explanation": "not confident about yourself."
+      },
+      {
+        "id": "b2l8a13",
+        "term": "inaccurate",
+        "pronunciation": "",
+        "translation": "yanlış, hatalı",
+        "sentences": [
+          "Don't give inaccurate information about yourself.",
+          "The MTO quantities were inaccurate.",
+          "The map was old and inaccurate."
+        ],
+        "translations": [
+          "Kendin hakkında yanlış bilgi verme.",
+          "MTO miktarları hatalıydı.",
+          "Harita eski ve hatalıydı."
+        ],
+        "explanation": "not correct or exact."
+      },
+      {
+        "id": "b2l8a14",
+        "term": "untraditional",
+        "pronunciation": "",
+        "translation": "geleneksel olmayan",
+        "sentences": [
+          "Going to a chat room is an untraditional way to find love.",
+          "They had an untraditional wedding on the beach.",
+          "Her teaching methods are quite untraditional."
+        ],
+        "translations": [
+          "Sohbet odasına gitmek aşkı bulmanın geleneksel olmayan bir yolu.",
+          "Sahilde geleneksel olmayan bir düğün yaptılar.",
+          "Öğretme yöntemleri oldukça alışılmadık."
+        ],
+        "explanation": "not following old customs."
+      }
+    ]
+  },
+  {
+    "id": "L8B",
+    "code": "8B",
+    "title": "Success",
+    "date": "",
+    "pages": "SB 122–125",
+    "grammar": {
+      "title": "Note-taking: symbols & abbreviations",
+      "formula": "↑ increase · ↓ decrease · % percent · $ dollars · ~ approximately · + plus · e.g. for example · i.e. in other words · re: regarding · etc. · vs. · w/ with · w/o without · yr. · mo. · wk. · no. · ca. · p./pp.",
+      "note": "Not alırken her şeyi yazmak gerekmez: yalnız anahtar kelimeleri (isim, fiil, sıfat, zarf) yaz, sembol ve kısaltma kullan. Cornell yöntemi: sol sütun anahtar kelimeler, sağ sütun notlar, altta özet.",
+      "examples": [
+        "Sales ↑ 20% this yr.",
+        "Meeting re: new budget w/ client next wk.",
+        "Approx. 50 people → ~50 people.",
+        "Use key words, e.g. nouns and verbs.",
+        "Write a summary of the talk after class."
+      ]
+    },
+    "words": [
+      {
+        "id": "b2l8b01",
+        "term": "achievement",
+        "pronunciation": "",
+        "translation": "başarı",
+        "sentences": [
+          "Bill Gates is best known for his business achievements.",
+          "What has been your greatest achievement?",
+          "Finishing the project on time was a big achievement."
+        ],
+        "translations": [
+          "Bill Gates en çok iş başarılarıyla tanınır.",
+          "En büyük başarın ne oldu?",
+          "Projeyi zamanında bitirmek büyük bir başarıydı."
+        ],
+        "explanation": "something good you have done with effort."
+      },
+      {
+        "id": "b2l8b02",
+        "term": "attempt",
+        "pronunciation": "",
+        "translation": "girişim, deneme; denemek",
+        "sentences": [
+          "Have you ever attempted something several times before succeeding?",
+          "Despite making three attempts, they had to turn back.",
+          "He passed the exam at the first attempt."
+        ],
+        "translations": [
+          "Başarmadan önce bir şeyi birkaç kez denedin mi?",
+          "Üç girişime rağmen geri dönmek zorunda kaldılar.",
+          "Sınavı ilk denemede geçti."
+        ],
+        "explanation": "an effort to do something difficult."
+      },
+      {
+        "id": "b2l8b03",
+        "term": "focused",
+        "pronunciation": "",
+        "translation": "odaklanmış",
+        "sentences": [
+          "He focused on computers instead.",
+          "Stay focused during the exam.",
+          "The company attributes its success to focused marketing."
+        ],
+        "translations": [
+          "Bunun yerine bilgisayarlara odaklandı.",
+          "Sınav boyunca odaklı kal.",
+          "Şirket başarısını odaklı pazarlamaya bağlıyor."
+        ],
+        "explanation": "giving all your attention to one thing."
+      },
+      {
+        "id": "b2l8b04",
+        "term": "adhere",
+        "pronunciation": "",
+        "translation": "bağlı kalmak, uymak",
+        "sentences": [
+          "He must have adhered to his plan.",
+          "All contractors must adhere to the safety rules.",
+          "A dry surface helps the tiles adhere to the wall."
+        ],
+        "translations": [
+          "Planına sadık kalmış olmalı.",
+          "Tüm yükleniciler güvenlik kurallarına uymalı.",
+          "Kuru bir yüzey fayansların duvara yapışmasına yardım eder."
+        ],
+        "explanation": "to follow a rule, plan or belief (adhere to)."
+      },
+      {
+        "id": "b2l8b05",
+        "term": "persistent",
+        "pronunciation": "",
+        "translation": "azimli, ısrarcı; geçmeyen",
+        "sentences": [
+          "Successful people are persistent.",
+          "Symptoms include a high temperature and a persistent dry cough.",
+          "He was persistent and finally got the job."
+        ],
+        "translations": [
+          "Başarılı insanlar azimlidir.",
+          "Belirtiler arasında yüksek ateş ve geçmeyen kuru öksürük var.",
+          "Israrcıydı ve sonunda işi aldı."
+        ],
+        "explanation": "continuing to try; continuing for a long time."
+      },
+      {
+        "id": "b2l8b06",
+        "term": "proverb",
+        "pronunciation": "",
+        "translation": "atasözü",
+        "sentences": [
+          "The proverb \"Where there is a will, there is a way\" is true.",
+          "There is an old Arab proverb about speaking kindly.",
+          "My grandmother always uses proverbs."
+        ],
+        "translations": [
+          "\"İsteyen her şeyi başarır\" atasözü doğru.",
+          "Nazik konuşmakla ilgili eski bir Arap atasözü var.",
+          "Büyükannem hep atasözleri kullanır."
+        ],
+        "explanation": "a short well-known saying that gives advice."
+      },
+      {
+        "id": "b2l8b07",
+        "term": "determined",
+        "pronunciation": "",
+        "translation": "kararlı",
+        "sentences": [
+          "He seemed determined enough to make it happen.",
+          "What are you determined to do in the next five years?",
+          "After the fire we were determined to get the business back on its feet."
+        ],
+        "translations": [
+          "Bunu gerçekleştirecek kadar kararlı görünüyordu.",
+          "Önümüzdeki beş yılda neyi yapmaya kararlısın?",
+          "Yangından sonra işi yeniden ayağa kaldırmaya kararlıydık."
+        ],
+        "explanation": "having decided to do something and not letting anything stop you."
+      },
+      {
+        "id": "b2l8b08",
+        "term": "specifics",
+        "pronunciation": "",
+        "translation": "ayrıntılar",
+        "sentences": [
+          "I don't know all the specifics, only the general story.",
+          "The specifics of the plan still have to be worked out.",
+          "Let's discuss the specifics tomorrow."
+        ],
+        "translations": [
+          "Tüm ayrıntıları bilmiyorum, sadece genel hikâyeyi.",
+          "Planın ayrıntıları hâlâ netleştirilmeli.",
+          "Ayrıntıları yarın konuşalım."
+        ],
+        "explanation": "the exact details of something."
+      },
+      {
+        "id": "b2l8b09",
+        "term": "accomplishment",
+        "pronunciation": "",
+        "translation": "başarı, kazanım",
+        "sentences": [
+          "Which person's accomplishment is the most significant?",
+          "Learning English is a great accomplishment.",
+          "She is proud of her accomplishments."
+        ],
+        "translations": [
+          "Kimin başarısı en önemli?",
+          "İngilizce öğrenmek büyük bir başarı.",
+          "Başarılarıyla gurur duyuyor."
+        ],
+        "explanation": "something successful that you have done."
+      },
+      {
+        "id": "b2l8b10",
+        "term": "sincerity",
+        "pronunciation": "",
+        "translation": "içtenlik, samimiyet",
+        "sentences": [
+          "For some people, success means sincerity.",
+          "I never doubted his sincerity.",
+          "She spoke with great sincerity."
+        ],
+        "translations": [
+          "Bazı insanlar için başarı içtenlik demek.",
+          "Samimiyetinden hiç şüphe etmedim.",
+          "Büyük bir içtenlikle konuştu."
+        ],
+        "explanation": "the quality of being honest and meaning what you say."
+      },
+      {
+        "id": "b2l8b11",
+        "term": "key word",
+        "pronunciation": "",
+        "translation": "anahtar kelime",
+        "sentences": [
+          "Write only key words and key phrases.",
+          "Underline the key words in the question.",
+          "Key words are usually nouns and verbs."
+        ],
+        "translations": [
+          "Sadece anahtar kelimeleri ve ifadeleri yaz.",
+          "Sorudaki anahtar kelimelerin altını çiz.",
+          "Anahtar kelimeler genelde isim ve fiillerdir."
+        ],
+        "explanation": "an important word that gives the main idea."
+      },
+      {
+        "id": "b2l8b12",
+        "term": "abbreviate",
+        "pronunciation": "",
+        "translation": "kısaltmak",
+        "sentences": [
+          "It is a good idea to abbreviate words in your notes.",
+          "'Kilometre' is abbreviated to 'km'.",
+          "You can abbreviate 'with' as 'w/'."
+        ],
+        "translations": [
+          "Notlarında kelimeleri kısaltmak iyi bir fikir.",
+          "'Kilometre' 'km' olarak kısaltılır.",
+          "'with' kelimesini 'w/' olarak kısaltabilirsin."
+        ],
+        "explanation": "to make a word or phrase shorter."
+      }
+    ]
+  },
+  {
+    "id": "L8C",
+    "code": "8C",
+    "title": "Alternative Life Styles",
+    "date": "",
+    "pages": "SB 126–129",
+    "grammar": {
+      "title": "Defining & non-defining relative clauses",
+      "formula": "Defining (virgülsüz) = hangisi olduğunu belirtir, gerekli bilgi · Non-defining (virgüllü) = ek bilgi, çıkarılabilir · Non-defining'de THAT kullanılmaz · ', which' tüm cümleyi niteleyebilir",
+      "note": "Defining: I want to live in a place where I can grow my own food (hangi yer? → gerekli). Non-defining: Jack, who we had dinner with last weekend, is travelling around the world (Jack zaten belli → ek bilgi, virgüllerle). Non-defining cümlede 'that' olmaz ve nesne zamiri atılamaz. ', which' bütün cümleyi niteleyebilir: Joe stayed silent during the whole meeting, which was quite surprising. Anlam farkı: My brother who lives in Sydney (birden çok kardeşim var) / My brother, who lives in Sydney (tek kardeşim var).",
+      "examples": [
+        "Do you remember the girl who was wearing a funny hat at the party?",
+        "Jack, who we had dinner with last weekend, is travelling around the world now.",
+        "William's house, whose backyard is splendid, is ideal for garden parties.",
+        "Joe stayed silent during the whole meeting, which was quite surprising for all of us.",
+        "Kevin's two cats which are black can play outside."
+      ]
+    },
+    "grammar2": {
+      "title": "Adjectives ending in -ed vs -ing",
+      "formula": "-ed = kişinin hissi (I am bored / confused / shocked) · -ing = sebep olan şeyin etkisi (The film is boring / confusing / shocking)",
+      "note": "-ed sıfatlar bir kişinin ne hissettiğini, -ing sıfatlar bir şeyin ya da kişinin başkalarına nasıl bir etki yaptığını anlatır: He was surprised by the result. / The result was surprising.",
+      "examples": [
+        "He was surprised by the result of his test.",
+        "The test results were surprising to him.",
+        "Can you tell me that story again? It's really confusing.",
+        "Watching a young child grow up is fascinating.",
+        "I can't remember her name; it's very embarrassing."
+      ]
+    },
+    "words": [
+      {
+        "id": "b2l8c01",
+        "term": "processed food",
+        "pronunciation": "",
+        "translation": "işlenmiş gıda",
+        "sentences": [
+          "Processed food often contains a lot of salt.",
+          "Try to eat less processed food.",
+          "Not all processed food is unhealthy."
+        ],
+        "translations": [
+          "İşlenmiş gıda genelde çok tuz içerir.",
+          "Daha az işlenmiş gıda yemeye çalış.",
+          "Her işlenmiş gıda sağlıksız değildir."
+        ],
+        "explanation": "food that has been changed from its original state."
+      },
+      {
+        "id": "b2l8c02",
+        "term": "nutrient",
+        "pronunciation": "",
+        "translation": "besin öğesi",
+        "sentences": [
+          "People must plan meals carefully to get enough nutrients.",
+          "Vegetables are full of nutrients.",
+          "Protein and iron are important nutrients."
+        ],
+        "translations": [
+          "Yeterli besin öğesi almak için öğünleri dikkatle planlamak gerekir.",
+          "Sebzeler besin öğeleriyle doludur.",
+          "Protein ve demir önemli besin öğeleridir."
+        ],
+        "explanation": "a substance in food that helps the body stay healthy."
+      },
+      {
+        "id": "b2l8c03",
+        "term": "ethics",
+        "pronunciation": "",
+        "translation": "etik, ahlak ilkeleri",
+        "sentences": [
+          "Some people choose a vegan diet for ethics.",
+          "Engineering ethics are taught at university.",
+          "The ethics of animal testing are often discussed."
+        ],
+        "translations": [
+          "Bazı insanlar vegan beslenmeyi etik nedenlerle seçer.",
+          "Mühendislik etiği üniversitede öğretilir.",
+          "Hayvan deneylerinin etiği sık tartışılır."
+        ],
+        "explanation": "moral beliefs about right and wrong."
+      },
+      {
+        "id": "b2l8c04",
+        "term": "dairy alternative",
+        "pronunciation": "",
+        "translation": "süt ürünü alternatifi",
+        "sentences": [
+          "Supermarkets offer a wide range of dairy alternatives.",
+          "Oat milk is a popular dairy alternative.",
+          "Vegans consume dairy alternatives."
+        ],
+        "translations": [
+          "Süpermarketler çok çeşitli süt ürünü alternatifleri sunuyor.",
+          "Yulaf sütü popüler bir süt alternatifi.",
+          "Veganlar süt ürünü alternatifleri tüketir."
+        ],
+        "explanation": "a product like oat milk or soy cheese."
+      },
+      {
+        "id": "b2l8c05",
+        "term": "sustainability",
+        "pronunciation": "",
+        "translation": "sürdürülebilirlik",
+        "sentences": [
+          "Plant-based diets are good for sustainability.",
+          "The company has committed to sustainability.",
+          "Sustainability is a key goal of the new plant."
+        ],
+        "translations": [
+          "Bitkisel beslenme sürdürülebilirlik için iyidir.",
+          "Şirket sürdürülebilirliğe bağlı kalmayı taahhüt etti.",
+          "Sürdürülebilirlik yeni tesisin temel hedefi."
+        ],
+        "explanation": "long-term environmental health and balance."
+      },
+      {
+        "id": "b2l8c06",
+        "term": "plant-based",
+        "pronunciation": "",
+        "translation": "bitkisel, bitki bazlı",
+        "sentences": [
+          "Plant-based diets are considered more sustainable.",
+          "Have you ever eaten plant-based food?",
+          "Plant-based lifestyles are becoming more accepted."
+        ],
+        "translations": [
+          "Bitkisel beslenme daha sürdürülebilir kabul edilir.",
+          "Hiç bitki bazlı yemek yedin mi?",
+          "Bitkisel yaşam tarzları daha çok kabul görüyor."
+        ],
+        "explanation": "made entirely from vegetables, fruits and grains."
+      },
+      {
+        "id": "b2l8c07",
+        "term": "animal welfare",
+        "pronunciation": "",
+        "translation": "hayvan refahı",
+        "sentences": [
+          "Some people care about animal welfare.",
+          "Animal welfare laws are stricter now.",
+          "She works for an animal welfare charity."
+        ],
+        "translations": [
+          "Bazı insanlar hayvan refahını önemser.",
+          "Hayvan refahı yasaları artık daha sıkı.",
+          "Bir hayvan refahı derneğinde çalışıyor."
+        ],
+        "explanation": "how animals are treated and cared for."
+      },
+      {
+        "id": "b2l8c08",
+        "term": "meat substitute",
+        "pronunciation": "",
+        "translation": "et ikamesi",
+        "sentences": [
+          "Restaurants now offer meat substitutes.",
+          "Tofu is a common meat substitute.",
+          "This burger is made from a meat substitute."
+        ],
+        "translations": [
+          "Restoranlar artık et ikameleri sunuyor.",
+          "Tofu yaygın bir et ikamesi.",
+          "Bu burger bir et ikamesinden yapılmış."
+        ],
+        "explanation": "a food used instead of meat."
+      },
+      {
+        "id": "b2l8c09",
+        "term": "deforestation",
+        "pronunciation": "",
+        "translation": "ormansızlaşma",
+        "sentences": [
+          "Meat production has been linked to deforestation.",
+          "Deforestation is a serious problem in the Amazon.",
+          "We must stop deforestation."
+        ],
+        "translations": [
+          "Et üretimi ormansızlaşmayla ilişkilendirildi.",
+          "Ormansızlaşma Amazon'da ciddi bir sorun.",
+          "Ormansızlaşmayı durdurmalıyız."
+        ],
+        "explanation": "cutting down large areas of forest."
+      },
+      {
+        "id": "b2l8c10",
+        "term": "conscious",
+        "pronunciation": "",
+        "translation": "bilinçli, farkında",
+        "sentences": [
+          "People are becoming increasingly conscious of what they eat.",
+          "She is very conscious of her health.",
+          "I wasn't conscious of the problem."
+        ],
+        "translations": [
+          "İnsanlar ne yediklerinin giderek daha çok farkına varıyor.",
+          "Sağlığına çok dikkat ediyor.",
+          "Sorunun farkında değildim."
+        ],
+        "explanation": "aware of something."
+      },
+      {
+        "id": "b2l8c11",
+        "term": "accessible",
+        "pronunciation": "",
+        "translation": "erişilebilir",
+        "sentences": [
+          "Plant-based lifestyles are more accessible than ever before.",
+          "The building is accessible to wheelchair users.",
+          "Online courses make learning more accessible."
+        ],
+        "translations": [
+          "Bitkisel yaşam tarzları her zamankinden daha erişilebilir.",
+          "Bina tekerlekli sandalye kullananlar için erişilebilir.",
+          "Çevrim içi kurslar öğrenmeyi daha erişilebilir kılıyor."
+        ],
+        "explanation": "easy to get, reach or use."
+      },
+      {
+        "id": "b2l8c12",
+        "term": "fascinating",
+        "pronunciation": "",
+        "translation": "büyüleyici",
+        "sentences": [
+          "Watching a young child grow up is fascinating.",
+          "The documentary was fascinating.",
+          "She told us a fascinating story."
+        ],
+        "translations": [
+          "Küçük bir çocuğun büyümesini izlemek büyüleyici.",
+          "Belgesel büyüleyiciydi.",
+          "Bize büyüleyici bir hikâye anlattı."
+        ],
+        "explanation": "extremely interesting."
+      },
+      {
+        "id": "b2l8c13",
+        "term": "embarrassing",
+        "pronunciation": "",
+        "translation": "utandırıcı",
+        "sentences": [
+          "I can't remember her name; it's very embarrassing.",
+          "It was an embarrassing mistake.",
+          "Falling in front of everyone was embarrassing."
+        ],
+        "translations": [
+          "Adını hatırlayamıyorum; çok utandırıcı.",
+          "Utanç verici bir hataydı.",
+          "Herkesin önünde düşmek utandırıcıydı."
+        ],
+        "explanation": "making you feel shy or ashamed."
+      }
+    ]
+  },
+  {
+    "id": "L8D",
+    "code": "8D",
+    "title": "Triggers of the Mind",
+    "date": "",
+    "pages": "SB 130–133",
+    "grammar": {
+      "title": "Reporting verbs · say vs tell",
+      "formula": "say (+ to sb) + that … · tell + sb + that … / tell sb (not) to V1 · ask sb if/whether … / ask sb to V1 · advise / warn / order / invite / encourage + sb + to V1 · offer / refuse / promise + to V1 · suggest / deny / admit + V-ing · inform / assure + sb + that · announce / explain / claim + that",
+      "note": "Temel fark: we say something, we tell somebody. tell her zaman kişi (dolaylı nesne) ister: 'Recai told that…' yanlış → 'Recai told me that…' ya da 'Recai said (to me) that…'. tell + a story / the truth / a lie gibi kalıplarda kişi olmadan da gelir. Soru için ask kullanılır.",
+      "examples": [
+        "Recai said that it was raining heavily outside.",
+        "Recai told me that it was raining heavily outside.",
+        "Julie advised me to go and see a doctor.",
+        "The headmaster ordered Mr Jenkins to shut up.",
+        "Bill suggested going to see the new film at the cinema."
+      ]
+    },
+    "grammar2": {
+      "title": "Descriptive adjectives",
+      "formula": "beautiful → lovely, striking, stunning, gorgeous, enchanting · hot → scorching, blistering, stifling, sizzling, steaming · big → massive, huge, enormous, gigantic · happy → cheerful, delighted, thrilled, joyful, ecstatic · bad → horrible, awful, dreadful, terrible, unpleasant, rotten",
+      "note": "Anı ve geçmişi anlatırken 'güçlü' sıfatlar anlatımı canlı yapar: 'The weather was sunny' yerine 'scorching / stifling'. Uç sıfatlarla very değil absolutely kullanılır (absolutely stunning).",
+      "examples": [
+        "I was ecstatic when I got a promotion.",
+        "The lion's eyes in the film looked enormous.",
+        "The sunset was stunning.",
+        "I'll never forget the trip, but the weather was dreadful.",
+        "The view from the tiny house was enchanting."
+      ]
+    },
+    "words": [
+      {
+        "id": "b2l8d01",
+        "term": "trigger",
+        "pronunciation": "",
+        "translation": "tetiklemek",
+        "sentences": [
+          "The smell of cinnamon toast triggers the speaker's memory.",
+          "Which sense is the most powerful for triggering memories?",
+          "Stress can trigger headaches."
+        ],
+        "translations": [
+          "Tarçınlı tost kokusu konuşmacının anısını tetikliyor.",
+          "Anıları tetiklemede en güçlü duyu hangisi?",
+          "Stres baş ağrısını tetikleyebilir."
+        ],
+        "explanation": "to cause a memory, feeling or event to start."
+      },
+      {
+        "id": "b2l8d02",
+        "term": "vivid",
+        "pronunciation": "",
+        "translation": "canlı, net",
+        "sentences": [
+          "The memory is so vivid that I can feel the sunshine on my face.",
+          "I have vivid memories of my first day at school.",
+          "She painted the room in vivid colours."
+        ],
+        "translations": [
+          "Anı o kadar canlı ki güneşi yüzümde hissedebiliyorum.",
+          "Okuldaki ilk günüme dair canlı anılarım var.",
+          "Odayı canlı renklere boyadı."
+        ],
+        "explanation": "very clear and detailed (memories, colours)."
+      },
+      {
+        "id": "b2l8d03",
+        "term": "ecstatic",
+        "pronunciation": "",
+        "translation": "kendinden geçmiş, çok mutlu",
+        "sentences": [
+          "I was ecstatic when I got a promotion.",
+          "The fans were ecstatic after the win.",
+          "She was ecstatic about the news."
+        ],
+        "translations": [
+          "Terfi aldığımda çok mutluydum.",
+          "Taraftarlar galibiyetten sonra kendinden geçti.",
+          "Habere çok sevindi."
+        ],
+        "explanation": "extremely happy."
+      },
+      {
+        "id": "b2l8d04",
+        "term": "mind-blowing",
+        "pronunciation": "",
+        "translation": "akıl almaz, büyüleyici",
+        "sentences": [
+          "The view from the mountain was mind-blowing.",
+          "Some new technologies are mind-blowing.",
+          "It was a mind-blowing concert."
+        ],
+        "translations": [
+          "Dağdan manzara akıl almazdı.",
+          "Bazı yeni teknolojiler akıl almaz.",
+          "Büyüleyici bir konserdi."
+        ],
+        "explanation": "extremely impressive or surprising."
+      },
+      {
+        "id": "b2l8d05",
+        "term": "overwhelming",
+        "pronunciation": "",
+        "translation": "ezici, karşı konulmaz, çok yoğun",
+        "sentences": [
+          "The feeling was overwhelming.",
+          "We received an overwhelming number of applications.",
+          "The first week at a new job can be overwhelming."
+        ],
+        "translations": [
+          "Duygu çok yoğundu.",
+          "Ezici sayıda başvuru aldık.",
+          "Yeni bir işteki ilk hafta bunaltıcı olabilir."
+        ],
+        "explanation": "very strong; too much to deal with."
+      },
+      {
+        "id": "b2l8d06",
+        "term": "scorching",
+        "pronunciation": "",
+        "translation": "kavurucu (sıcak)",
+        "sentences": [
+          "It was a scorching day in August.",
+          "Avoid the scorching midday sun.",
+          "The sand was scorching under our feet."
+        ],
+        "translations": [
+          "Ağustosta kavurucu bir gündü.",
+          "Öğle vaktinin kavurucu güneşinden kaçının.",
+          "Kum ayaklarımızın altında kavuruyordu."
+        ],
+        "explanation": "extremely hot."
+      },
+      {
+        "id": "b2l8d07",
+        "term": "stifling",
+        "pronunciation": "",
+        "translation": "boğucu, bunaltıcı",
+        "sentences": [
+          "The heat in the room was stifling.",
+          "The bus was stifling in the afternoon.",
+          "It was a stifling summer night."
+        ],
+        "translations": [
+          "Odadaki sıcak boğucuydu.",
+          "Öğleden sonra otobüs bunaltıcıydı.",
+          "Boğucu bir yaz gecesiydi."
+        ],
+        "explanation": "so hot that you can hardly breathe."
+      },
+      {
+        "id": "b2l8d08",
+        "term": "enchanting",
+        "pronunciation": "",
+        "translation": "büyüleyici, çok güzel",
+        "sentences": [
+          "The view from the tiny house was enchanting.",
+          "They spent an enchanting evening in Venice.",
+          "She has an enchanting smile."
+        ],
+        "translations": [
+          "Küçük evden manzara büyüleyiciydi.",
+          "Venedik'te büyüleyici bir akşam geçirdiler.",
+          "Büyüleyici bir gülüşü var."
+        ],
+        "explanation": "very pleasant and attractive."
+      },
+      {
+        "id": "b2l8d09",
+        "term": "gigantic",
+        "pronunciation": "",
+        "translation": "devasa",
+        "sentences": [
+          "The lion's eyes in the film looked gigantic.",
+          "They built a gigantic storage tank.",
+          "There was a gigantic queue outside."
+        ],
+        "translations": [
+          "Filmdeki aslanın gözleri devasa görünüyordu.",
+          "Devasa bir depolama tankı inşa ettiler.",
+          "Dışarıda devasa bir kuyruk vardı."
+        ],
+        "explanation": "extremely large."
+      },
+      {
+        "id": "b2l8d10",
+        "term": "dreadful",
+        "pronunciation": "",
+        "translation": "berbat, korkunç",
+        "sentences": [
+          "I'll never forget the trip, but the weather was dreadful.",
+          "The food at the hotel was dreadful.",
+          "What a dreadful day!"
+        ],
+        "translations": [
+          "Geziyi asla unutmayacağım ama hava berbattı.",
+          "Oteldeki yemek berbattı.",
+          "Ne berbat bir gün!"
+        ],
+        "explanation": "very bad or unpleasant."
+      },
+      {
+        "id": "b2l8d11",
+        "term": "thrilled",
+        "pronunciation": "",
+        "translation": "çok heyecanlı, çok mutlu",
+        "sentences": [
+          "I was thrilled to get the job.",
+          "The children were thrilled with their presents.",
+          "We are thrilled to announce the winner."
+        ],
+        "translations": [
+          "İşi aldığım için çok heyecanlıydım.",
+          "Çocuklar hediyelerine bayıldı.",
+          "Kazananı açıklamaktan mutluluk duyuyoruz."
+        ],
+        "explanation": "very excited and pleased."
+      },
+      {
+        "id": "b2l8d12",
+        "term": "striking",
+        "pronunciation": "",
+        "translation": "çarpıcı",
+        "sentences": [
+          "She has striking blue eyes.",
+          "The new building has a striking design.",
+          "There is a striking difference between the two offers."
+        ],
+        "translations": [
+          "Çarpıcı mavi gözleri var.",
+          "Yeni binanın çarpıcı bir tasarımı var.",
+          "İki teklif arasında çarpıcı bir fark var."
+        ],
+        "explanation": "very attractive or unusual, easy to notice."
+      },
+      {
+        "id": "b2l8d13",
+        "term": "inform",
+        "pronunciation": "",
+        "translation": "bilgilendirmek",
+        "sentences": [
+          "She informed us that the lesson started at six.",
+          "Please inform the client of the delay.",
+          "We will inform you by email."
+        ],
+        "translations": [
+          "Dersin altıda başladığını bize bildirdi.",
+          "Lütfen müşteriyi gecikmeden haberdar edin.",
+          "Sizi e-postayla bilgilendireceğiz."
+        ],
+        "explanation": "to tell someone facts officially (inform sb that / of)."
+      },
+      {
+        "id": "b2l8d14",
+        "term": "assure",
+        "pronunciation": "",
+        "translation": "temin etmek, güvence vermek",
+        "sentences": [
+          "He assured me that the delivery would arrive on time.",
+          "I can assure you that the valve is tested.",
+          "She assured us that everything was fine."
+        ],
+        "translations": [
+          "Teslimatın zamanında geleceğine dair bana güvence verdi.",
+          "Sizi temin ederim ki vana test edildi.",
+          "Her şeyin yolunda olduğuna dair bizi temin etti."
+        ],
+        "explanation": "to tell someone that something is true so they don't worry."
+      }
+    ]
   }
 ]

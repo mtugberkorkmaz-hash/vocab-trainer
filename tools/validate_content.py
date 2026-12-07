@@ -117,7 +117,7 @@ def main():
     errors, warnings = [], []
 
     for name in ('lessons.json', 'review.json', 'words.json', 'patterns.json', 'meetings.json',
-                 'grammar.json', 'tenses.json', 'engvocab.json', 'kelimelik.json', 'epc.json'):
+                 'grammar.json', 'tenses.json', 'engvocab.json', 'kelimelik.json', 'epc.json', 'exams.json'):
         if (ROOT / 'data' / name).read_bytes() != (ROOT / 'docs/data' / name).read_bytes():
             errors.append(f'data/{name} and docs/data/{name} differ')
 

@@ -3292,6 +3292,492 @@
       "to destroy something with an explosion; to fill with air.",
       "pv"
     ],
+    "b2l7c01": [
+      "B1",
+      "desc",
+      "decorative, expensive or elaborate rather than simple.",
+      "adj"
+    ],
+    "b2l7c02": [
+      "B1",
+      "desc",
+      "very large or important (synonym: large).",
+      "adj"
+    ],
+    "b2l7c03": [
+      "B2",
+      "pv",
+      "to mention a subject (synonym: mention).",
+      "pv"
+    ],
+    "b2l7c04": [
+      "B1",
+      "desc",
+      "good enough; allowed (synonym: tolerable).",
+      "adj"
+    ],
+    "b2l7c05": [
+      "B2",
+      "desc",
+      "not reasonable or sensible (synonym: irrational).",
+      "adj"
+    ],
+    "b2l7c06": [
+      "B1",
+      "desc",
+      "having many parts and difficult to understand.",
+      "adj"
+    ],
+    "b2l7c07": [
+      "B1",
+      "pv",
+      "to understand someone or something after thinking.",
+      "pv"
+    ],
+    "b2l7c08": [
+      "C1",
+      "expr",
+      "credit or praise you get for doing something good.",
+      "n"
+    ],
+    "b2l7c09": [
+      "A2",
+      "expr",
+      "to listen, watch or think carefully.",
+      "phr"
+    ],
+    "b2l7c10": [
+      "C1",
+      "people",
+      "the pleasant feeling of having a friend or partner with you.",
+      "n"
+    ],
+    "b2l7c11": [
+      "B2",
+      "work",
+      "hard work and commitment to something.",
+      "n"
+    ],
+    "b2l7c12": [
+      "C1",
+      "desc",
+      "with great attention to every detail.",
+      "adv"
+    ],
+    "b2l7d01": [
+      "B2",
+      "work",
+      "one of the first people to do something new.",
+      "n"
+    ],
+    "b2l7d02": [
+      "C1",
+      "desc",
+      "very basic and simple; not developed.",
+      "adj"
+    ],
+    "b2l7d03": [
+      "B2",
+      "daily",
+      "glasses (formal).",
+      "n"
+    ],
+    "b2l7d04": [
+      "B2",
+      "work",
+      "to make goods in large quantities, usually in a factory.",
+      "v"
+    ],
+    "b2l7d05": [
+      "C1",
+      "tech",
+      "something that came before and led to a later development.",
+      "n"
+    ],
+    "b2l7d06": [
+      "B2",
+      "health",
+      "able to save someone's life.",
+      "adj"
+    ],
+    "b2l7d07": [
+      "C1",
+      "travel",
+      "connected with the sea or ships.",
+      "adj"
+    ],
+    "b2l7d08": [
+      "B2",
+      "tech",
+      "a new idea, method or invention.",
+      "n"
+    ],
+    "b2l7d09": [
+      "B2",
+      "tech",
+      "a set of moving parts that does a job.",
+      "n"
+    ],
+    "b2l7d10": [
+      "B2",
+      "soc",
+      "a rule that limits what people can do.",
+      "n"
+    ],
+    "b2l7d11": [
+      "C1",
+      "verb",
+      "to block or prevent something from happening.",
+      "v"
+    ],
+    "b2l7d12": [
+      "B1",
+      "verb",
+      "to agree that something bad is true (admit + V-ing / that).",
+      "v"
+    ],
+    "b2l7d13": [
+      "B2",
+      "verb",
+      "to ask for something in a very serious and emotional way (beg sb to V1).",
+      "v"
+    ],
+    "b2l7d14": [
+      "B2",
+      "verb",
+      "to say something nice about someone (compliment sb on sth).",
+      "v"
+    ],
+    "b2l7d15": [
+      "B1",
+      "verb",
+      "to praise someone for a success (congratulate sb on sth).",
+      "v"
+    ],
+    "b2l7d16": [
+      "B2",
+      "verb",
+      "to say that something is not true (deny + V-ing).",
+      "v"
+    ],
+    "b2l8a01": [
+      "B2",
+      "expr",
+      "to get married (informal).",
+      "phr"
+    ],
+    "b2l8a02": [
+      "C1",
+      "expr",
+      "never known or done before.",
+      "phr"
+    ],
+    "b2l8a03": [
+      "B1",
+      "verb",
+      "to make someone admire you.",
+      "v"
+    ],
+    "b2l8a04": [
+      "B2",
+      "feel",
+      "embarrassing or uncomfortable.",
+      "adj"
+    ],
+    "b2l8a05": [
+      "B1",
+      "pv",
+      "to arrive or appear, often unexpectedly.",
+      "pv"
+    ],
+    "b2l8a06": [
+      "B1",
+      "desc",
+      "very surprising or very good.",
+      "adj"
+    ],
+    "b2l8a07": [
+      "A2",
+      "desc",
+      "attractive.",
+      "adj"
+    ],
+    "b2l8a08": [
+      "B1",
+      "work",
+      "a person you work with.",
+      "n"
+    ],
+    "b2l8a09": [
+      "B1",
+      "verb",
+      "to understand something wrongly.",
+      "v"
+    ],
+    "b2l8a10": [
+      "B2",
+      "feel",
+      "not thinking about the results of your actions.",
+      "adj"
+    ],
+    "b2l8a11": [
+      "B1",
+      "feel",
+      "not telling the truth.",
+      "adj"
+    ],
+    "b2l8a12": [
+      "B2",
+      "feel",
+      "not confident about yourself.",
+      "adj"
+    ],
+    "b2l8a13": [
+      "B2",
+      "desc",
+      "not correct or exact.",
+      "adj"
+    ],
+    "b2l8a14": [
+      "C1",
+      "desc",
+      "not following old customs.",
+      "adj"
+    ],
+    "b2l8b01": [
+      "B1",
+      "work",
+      "something good you have done with effort.",
+      "n"
+    ],
+    "b2l8b02": [
+      "B1",
+      "verb",
+      "an effort to do something difficult.",
+      "n·v"
+    ],
+    "b2l8b03": [
+      "B2",
+      "feel",
+      "giving all your attention to one thing.",
+      "adj"
+    ],
+    "b2l8b04": [
+      "C1",
+      "verb",
+      "to follow a rule, plan or belief (adhere to).",
+      "v"
+    ],
+    "b2l8b05": [
+      "B2",
+      "feel",
+      "continuing to try; continuing for a long time.",
+      "adj"
+    ],
+    "b2l8b06": [
+      "B2",
+      "write",
+      "a short well-known saying that gives advice.",
+      "n"
+    ],
+    "b2l8b07": [
+      "B1",
+      "feel",
+      "having decided to do something and not letting anything stop you.",
+      "adj"
+    ],
+    "b2l8b08": [
+      "C1",
+      "write",
+      "the exact details of something.",
+      "n"
+    ],
+    "b2l8b09": [
+      "C1",
+      "work",
+      "something successful that you have done.",
+      "n"
+    ],
+    "b2l8b10": [
+      "C1",
+      "feel",
+      "the quality of being honest and meaning what you say.",
+      "n"
+    ],
+    "b2l8b11": [
+      "B1",
+      "write",
+      "an important word that gives the main idea.",
+      "n"
+    ],
+    "b2l8b12": [
+      "C1",
+      "write",
+      "to make a word or phrase shorter.",
+      "v"
+    ],
+    "b2l8c01": [
+      "B2",
+      "health",
+      "food that has been changed from its original state.",
+      "n"
+    ],
+    "b2l8c02": [
+      "B2",
+      "health",
+      "a substance in food that helps the body stay healthy.",
+      "n"
+    ],
+    "b2l8c03": [
+      "C1",
+      "soc",
+      "moral beliefs about right and wrong.",
+      "n"
+    ],
+    "b2l8c04": [
+      "B2",
+      "health",
+      "a product like oat milk or soy cheese.",
+      "n"
+    ],
+    "b2l8c05": [
+      "C1",
+      "soc",
+      "long-term environmental health and balance.",
+      "n"
+    ],
+    "b2l8c06": [
+      "B2",
+      "health",
+      "made entirely from vegetables, fruits and grains.",
+      "adj"
+    ],
+    "b2l8c07": [
+      "B2",
+      "soc",
+      "how animals are treated and cared for.",
+      "n"
+    ],
+    "b2l8c08": [
+      "C1",
+      "health",
+      "a food used instead of meat.",
+      "n"
+    ],
+    "b2l8c09": [
+      "C1",
+      "soc",
+      "cutting down large areas of forest.",
+      "n"
+    ],
+    "b2l8c10": [
+      "B2",
+      "feel",
+      "aware of something.",
+      "adj"
+    ],
+    "b2l8c11": [
+      "B2",
+      "desc",
+      "easy to get, reach or use.",
+      "adj"
+    ],
+    "b2l8c12": [
+      "B1",
+      "desc",
+      "extremely interesting.",
+      "adj"
+    ],
+    "b2l8c13": [
+      "B1",
+      "feel",
+      "making you feel shy or ashamed.",
+      "adj"
+    ],
+    "b2l8d01": [
+      "B2",
+      "verb",
+      "to cause a memory, feeling or event to start.",
+      "v·n"
+    ],
+    "b2l8d02": [
+      "B2",
+      "desc",
+      "very clear and detailed (memories, colours).",
+      "adj"
+    ],
+    "b2l8d03": [
+      "C1",
+      "feel",
+      "extremely happy.",
+      "adj"
+    ],
+    "b2l8d04": [
+      "B2",
+      "desc",
+      "extremely impressive or surprising.",
+      "adj"
+    ],
+    "b2l8d05": [
+      "C1",
+      "feel",
+      "very strong; too much to deal with.",
+      "adj"
+    ],
+    "b2l8d06": [
+      "C1",
+      "desc",
+      "extremely hot.",
+      "adj"
+    ],
+    "b2l8d07": [
+      "C1",
+      "desc",
+      "so hot that you can hardly breathe.",
+      "adj"
+    ],
+    "b2l8d08": [
+      "C1",
+      "desc",
+      "very pleasant and attractive.",
+      "adj"
+    ],
+    "b2l8d09": [
+      "B2",
+      "desc",
+      "extremely large.",
+      "adj"
+    ],
+    "b2l8d10": [
+      "B2",
+      "desc",
+      "very bad or unpleasant.",
+      "adj"
+    ],
+    "b2l8d11": [
+      "B2",
+      "feel",
+      "very excited and pleased.",
+      "adj"
+    ],
+    "b2l8d12": [
+      "C1",
+      "desc",
+      "very attractive or unusual, easy to notice.",
+      "adj"
+    ],
+    "b2l8d13": [
+      "B1",
+      "verb",
+      "to tell someone facts officially (inform sb that / of).",
+      "v"
+    ],
+    "b2l8d14": [
+      "B2",
+      "verb",
+      "to tell someone that something is true so they don't worry.",
+      "v"
+    ],
     "V1w001": [
       "TK",
       "V1",

@@ -1,0 +1,2661 @@
+{
+  "topics": {
+    "PP/PPC": "Present perfect / PP continuous",
+    "PP": "Present perfect",
+    "COND0": "Zero conditional",
+    "COND1": "First conditional",
+    "COND2": "Second conditional",
+    "COND3": "Third conditional",
+    "FUTP": "Future perfect",
+    "FUTC": "Future continuous",
+    "MODP": "Past modals (have + V3)",
+    "STAT": "Stative / dynamic verbs",
+    "PC": "Past continuous",
+    "PPERF": "Past perfect",
+    "ADJCL": "Adjective clauses",
+    "REL": "Relative pronouns",
+    "WISH": "Wish / if only",
+    "PASSF": "Future passive",
+    "PASS": "Passive voice",
+    "GERINF": "Gerund / infinitive",
+    "LINK": "Linkers / conjunctions",
+    "PASSACT": "Passive → active",
+    "ACTPASS": "Active → passive",
+    "VOC": "Vocabulary",
+    "READ": "Reading"
+  },
+  "exams": [
+    {
+      "id": "sample",
+      "title": "Örnek Final · Version B",
+      "sub": "Kursun dağıttığı deneme sınavı — birebir",
+      "sections": [
+        {
+          "k": "G",
+          "title": "Section 1: Grammar",
+          "pts": 25,
+          "parts": [
+            {
+              "title": "Part A: Circle the correct answer.",
+              "type": "mcq",
+              "items": [
+                {
+                  "id": "sample_01",
+                  "topic": "PP/PPC",
+                  "q": "Sarah ___ for that international firm for three years, and she still ___ a single day of work.",
+                  "o": [
+                    "has been working / hasn't missed",
+                    "worked / didn't miss",
+                    "has worked / didn't miss",
+                    "was working / hasn't missed"
+                  ],
+                  "a": 0,
+                  "ex": "3 yıldır süren iş → present perfect continuous; 'still' + o güne kadar → present perfect (hasn't missed)."
+                },
+                {
+                  "id": "sample_02",
+                  "topic": "COND2",
+                  "q": "If I ___ more free time, I ___ a second foreign language.",
+                  "o": [
+                    "have / would learn",
+                    "had / would learn",
+                    "had had / would learn",
+                    "have / will learn"
+                  ],
+                  "a": 1,
+                  "ex": "Şimdiki hayalî durum → 2. tip: If + V2, would + V1."
+                },
+                {
+                  "id": "sample_03",
+                  "topic": "COND1",
+                  "q": "We ___ the outdoor concert tomorrow if the weather ___ clear.",
+                  "o": [
+                    "would attend / is",
+                    "attend / will be",
+                    "will attend / is",
+                    "will attend / will be"
+                  ],
+                  "a": 2,
+                  "ex": "Gerçek gelecek ihtimali → 1. tip: will + V1, if + present simple (if'ten sonra will yok)."
+                },
+                {
+                  "id": "sample_04",
+                  "topic": "FUTP",
+                  "q": "By next September, my parents ___ in their current apartment for twenty years.",
+                  "o": [
+                    "will live",
+                    "are living",
+                    "will be living",
+                    "will have lived"
+                  ],
+                  "a": 3,
+                  "ex": "By + gelecek zaman + 'for twenty years' → future perfect: will have + V3."
+                },
+                {
+                  "id": "sample_05",
+                  "topic": "MODP",
+                  "q": "You ___ me know you were coming to town; I would have picked you up from the station.",
+                  "o": [
+                    "should let",
+                    "should have let",
+                    "must have let",
+                    "could let"
+                  ],
+                  "a": 1,
+                  "ex": "Geçmişte yapılmayan doğru şey (sitem) → should have + V3."
+                },
+                {
+                  "id": "sample_06",
+                  "topic": "STAT",
+                  "q": "This soup ___ delicious, though I think it needs a little more salt.",
+                  "o": [
+                    "is tasting",
+                    "tastes",
+                    "tasted",
+                    "has tasted"
+                  ],
+                  "a": 1,
+                  "ex": "taste = 'tadı …' (durum fiili) → continuous olmaz: tastes."
+                },
+                {
+                  "id": "sample_07",
+                  "topic": "PC",
+                  "q": "While the chef ___ the main course, the waiters ___ the tables for the guests.",
+                  "o": [
+                    "prepared / set",
+                    "was preparing / set",
+                    "prepared / were setting",
+                    "was preparing / were setting"
+                  ],
+                  "a": 3,
+                  "ex": "While + aynı anda süren iki eylem → ikisi de past continuous."
+                },
+                {
+                  "id": "sample_08",
+                  "topic": "PPERF",
+                  "q": "By the time the firefighters ___ at the scene, the neighbors ___ the small fire.",
+                  "o": [
+                    "arrived / had already put out",
+                    "had arrived / already put out",
+                    "arrived / already put out",
+                    "had arrived / had already put out"
+                  ],
+                  "a": 0,
+                  "ex": "By the time + past simple; daha önce biten eylem → past perfect."
+                },
+                {
+                  "id": "sample_09",
+                  "topic": "PP",
+                  "q": "My brother ___ in Tokyo since he graduated from university in 2022.",
+                  "o": [
+                    "lived",
+                    "has lived",
+                    "had lived",
+                    "was living"
+                  ],
+                  "a": 1,
+                  "ex": "since + geçmiş başlangıç, hâlâ sürüyor → present perfect."
+                },
+                {
+                  "id": "sample_10",
+                  "topic": "MODP",
+                  "q": "Mark ___ the email yet; he has been in a meeting without his phone all morning.",
+                  "o": [
+                    "must have read",
+                    "shouldn't have read",
+                    "can't have read",
+                    "couldn't read"
+                  ],
+                  "a": 2,
+                  "ex": "Geçmişe dair güçlü olumsuz çıkarım → can't have + V3 (okumuş olamaz)."
+                },
+                {
+                  "id": "sample_11",
+                  "topic": "ADJCL",
+                  "q": "Which part of the sentence is the adjective clause? \"The scientist whose discovery changed modern medicine won a prestigious award.\"",
+                  "o": [
+                    "\"The scientist\"",
+                    "\"whose discovery changed modern medicine\"",
+                    "\"won a prestigious award\"",
+                    "\"The scientist whose discovery\""
+                  ],
+                  "a": 1,
+                  "ex": "Sıfat cümleciği ilgi zamiriyle (whose) başlar ve ismi niteler."
+                },
+                {
+                  "id": "sample_12",
+                  "topic": "COND3",
+                  "q": "If you ___ the instructions carefully, you wouldn't have made that mistake.",
+                  "o": [
+                    "read",
+                    "would read",
+                    "had read",
+                    "have read"
+                  ],
+                  "a": 2,
+                  "ex": "Geçmişe dair hayalî koşul → 3. tip: If + had V3, would have V3."
+                },
+                {
+                  "id": "sample_13",
+                  "topic": "WISH",
+                  "q": "I wish I ___ to that job offer last month, because my current company is downsizing.",
+                  "o": [
+                    "accepted",
+                    "would accept",
+                    "accept",
+                    "had accepted"
+                  ],
+                  "a": 3,
+                  "ex": "Geçmiş pişmanlık (last month) → wish + had V3."
+                },
+                {
+                  "id": "sample_14",
+                  "topic": "REL",
+                  "q": "The restaurant ___ we celebrated our anniversary last year has recently closed down.",
+                  "o": [
+                    "which",
+                    "where",
+                    "when",
+                    "whose"
+                  ],
+                  "a": 1,
+                  "ex": "Yer + arkasında tam cümle (we celebrated…) → where."
+                },
+                {
+                  "id": "sample_15",
+                  "topic": "PASSF",
+                  "q": "All applications ___ by the human resources department before Friday.",
+                  "o": [
+                    "will review",
+                    "are reviewing",
+                    "will be reviewed",
+                    "have reviewed"
+                  ],
+                  "a": 2,
+                  "ex": "Başvurular gözden geçirilecek (edilgen, gelecek) → will be + V3."
+                },
+                {
+                  "id": "sample_16",
+                  "topic": "PASSF",
+                  "q": "The final winner of the competition ___ on live television tonight.",
+                  "o": [
+                    "will be announced",
+                    "announced",
+                    "will announce",
+                    "was announced"
+                  ],
+                  "a": 0,
+                  "ex": "tonight + kazanan açıklanacak (edilgen) → will be announced."
+                },
+                {
+                  "id": "sample_17",
+                  "topic": "GERINF",
+                  "q": "She finally agreed ___ us with the presentation after we explained the situation.",
+                  "o": [
+                    "helping",
+                    "to help",
+                    "help",
+                    "to helping"
+                  ],
+                  "a": 1,
+                  "ex": "agree + to V1."
+                },
+                {
+                  "id": "sample_18",
+                  "topic": "GERINF",
+                  "q": "Have you considered ___ your own business instead of working for a large corporation?",
+                  "o": [
+                    "to start",
+                    "starting",
+                    "start",
+                    "to starting"
+                  ],
+                  "a": 1,
+                  "ex": "consider + V-ing."
+                },
+                {
+                  "id": "sample_19",
+                  "topic": "GERINF",
+                  "q": "They couldn't afford ___ a new car, so they decided to buy a used one.",
+                  "o": [
+                    "buying",
+                    "buy",
+                    "to buy",
+                    "to buying"
+                  ],
+                  "a": 2,
+                  "ex": "afford + to V1."
+                },
+                {
+                  "id": "sample_20",
+                  "topic": "LINK",
+                  "q": "___ he had very little experience in management, he handled the crisis calmly and effectively.",
+                  "o": [
+                    "Whereas",
+                    "Even though",
+                    "Despite",
+                    "In spite of"
+                  ],
+                  "a": 1,
+                  "ex": "Arkasında tam cümle (özne + fiil) → even though. Despite / in spite of + isim / V-ing."
+                }
+              ]
+            },
+            {
+              "title": "Part B: Change the passive sentences into active sentences.",
+              "type": "typed",
+              "items": [
+                {
+                  "id": "sample_21",
+                  "topic": "PASSACT",
+                  "q": "The new bridge will be opened by the mayor next month.",
+                  "ans": [
+                    "The mayor will open the new bridge next month."
+                  ],
+                  "ex": "by + yapan → özne; will be opened → will open."
+                },
+                {
+                  "id": "sample_22",
+                  "topic": "PASSACT",
+                  "q": "The Mona Lisa was painted by Leonardo da Vinci.",
+                  "ans": [
+                    "Leonardo da Vinci painted The Mona Lisa.",
+                    "Leonardo da Vinci painted the Mona Lisa."
+                  ],
+                  "ex": "was painted → painted (past simple)."
+                },
+                {
+                  "id": "sample_23",
+                  "topic": "PASSACT",
+                  "q": "The scholarship winners were announced by the university committee.",
+                  "ans": [
+                    "The university committee announced the scholarship winners."
+                  ],
+                  "ex": "were announced → announced."
+                },
+                {
+                  "id": "sample_24",
+                  "topic": "PASSACT",
+                  "q": "The stolen painting was recovered by the police yesterday.",
+                  "ans": [
+                    "The police recovered the stolen painting yesterday.",
+                    "Yesterday the police recovered the stolen painting."
+                  ],
+                  "ex": "was recovered → recovered."
+                },
+                {
+                  "id": "sample_25",
+                  "topic": "PASSACT",
+                  "q": "The software update will be released by the engineers tomorrow morning.",
+                  "ans": [
+                    "The engineers will release the software update tomorrow morning."
+                  ],
+                  "ex": "will be released → will release."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "V",
+          "title": "Section 2: Vocabulary",
+          "pts": 10,
+          "parts": [
+            {
+              "title": "Circle the correct answer.",
+              "type": "mcq",
+              "items": [
+                {
+                  "id": "sample_26",
+                  "topic": "VOC",
+                  "q": "Since our flight was delayed by three hours, we decided ___ by playing card games at the gate.",
+                  "o": [
+                    "to be out of reach",
+                    "to kill time",
+                    "to be someone's cup of tea",
+                    "to fall behind"
+                  ],
+                  "a": 1,
+                  "ex": "kill time = vakit öldürmek (1A)."
+                },
+                {
+                  "id": "sample_27",
+                  "topic": "VOC",
+                  "q": "The guests gathered around the marble ___ in the center of the courtyard to take photos.",
+                  "o": [
+                    "fountain",
+                    "bride",
+                    "dowry",
+                    "slippers"
+                  ],
+                  "a": 0,
+                  "ex": "fountain = çeşme (2C, 6A)."
+                },
+                {
+                  "id": "sample_28",
+                  "topic": "VOC",
+                  "q": "The police interviewed the only ___ who saw the driver leave the scene of the accident.",
+                  "o": [
+                    "defendant",
+                    "suspect",
+                    "witness",
+                    "victim"
+                  ],
+                  "a": 2,
+                  "ex": "witness = tanık (3C)."
+                },
+                {
+                  "id": "sample_29",
+                  "topic": "VOC",
+                  "q": "Many cities are investing in ___ energy sources, such as wind and solar power, to reduce pollution.",
+                  "o": [
+                    "outdated",
+                    "temporary",
+                    "sustainable",
+                    "ineffective"
+                  ],
+                  "a": 2,
+                  "ex": "sustainable = sürdürülebilir (4C)."
+                },
+                {
+                  "id": "sample_30",
+                  "topic": "VOC",
+                  "q": "The board of directors ___ the proposal because the budget was far too high.",
+                  "o": [
+                    "encouraged",
+                    "rejected",
+                    "expelled",
+                    "adhered"
+                  ],
+                  "a": 1,
+                  "ex": "reject = reddetmek (8D)."
+                },
+                {
+                  "id": "sample_31",
+                  "topic": "VOC",
+                  "q": "Members of the loyalty club receive ___ access to new collections before they are sold to the public.",
+                  "o": [
+                    "ordinary",
+                    "common",
+                    "standard",
+                    "exclusive"
+                  ],
+                  "a": 3,
+                  "ex": "exclusive = özel, ayrıcalıklı (6A)."
+                },
+                {
+                  "id": "sample_32",
+                  "topic": "VOC",
+                  "q": "Regular exercise and a balanced diet are essential if you want to ___ good health as you age.",
+                  "o": [
+                    "maintain",
+                    "compile",
+                    "cast out",
+                    "get rid of"
+                  ],
+                  "a": 0,
+                  "ex": "maintain = korumak, sürdürmek."
+                },
+                {
+                  "id": "sample_33",
+                  "topic": "VOC",
+                  "q": "If you want to save money, you should ___ unnecessary expenses like daily takeaway coffee.",
+                  "o": [
+                    "insist on",
+                    "get rid of",
+                    "maintain",
+                    "upsurge"
+                  ],
+                  "a": 1,
+                  "ex": "get rid of = kurtulmak."
+                },
+                {
+                  "id": "sample_34",
+                  "topic": "VOC",
+                  "q": "Despite making three ___ to climb the mountain, bad weather forced the team to turn back each time.",
+                  "o": [
+                    "specifics",
+                    "attempts",
+                    "proverbs",
+                    "achievements"
+                  ],
+                  "a": 1,
+                  "ex": "attempt = girişim, deneme (8B)."
+                },
+                {
+                  "id": "sample_35",
+                  "topic": "VOC",
+                  "q": "My grandmother always reminds me of the ___ \"Actions speak louder than words\" whenever someone makes empty promises.",
+                  "o": [
+                    "persistence",
+                    "upsurge",
+                    "proverb",
+                    "defendant"
+                  ],
+                  "a": 2,
+                  "ex": "proverb = atasözü (8B)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "R",
+          "title": "Section 3: Reading",
+          "pts": 20,
+          "parts": [
+            {
+              "title": "Part A: Read the text and answer the questions in full sentences.",
+              "type": "open",
+              "passage": {
+                "title": "The Story of IKEA",
+                "text": [
+                  "IKEA is one of the world's most famous furniture retailers, known for its modern designs, affordable prices, and flat-pack packaging. The company was founded in 1943 in Sweden by Ingvar Kamprad when he was just 17 years old. Originally, IKEA did not sell furniture; instead, Kamprad sold small everyday items such as pens, wallets, picture frames, and watches. Furniture was added to the product list in 1948, and it quickly became the main focus of the business.",
+                  "The name \"IKEA\" is an acronym formed from the initials of the founder's name (Ingvar Kamprad), the name of the farm where he grew up (Elmtaryd), and his hometown (Agunnaryd). In 1956, IKEA revolutionized the furniture industry by introducing flat-pack furniture. This idea was born when an employee removed the legs from a table so it would fit inside a car. Flat-packing dramatically reduced shipping costs and prevented damage during transport, allowing customers to assemble the items themselves at home.",
+                  "Today, IKEA operates hundreds of stores across the globe and continues to innovate. In recent years, the company has committed to sustainability by using renewable materials, reducing plastic packaging, and investing in solar and wind energy. By combining practical design with eco-friendly practices, IKEA remains a global leader in home furnishings."
+                ]
+              },
+              "items": [
+                {
+                  "id": "sample_36",
+                  "topic": "READ",
+                  "q": "What products did IKEA originally sell when it was founded?",
+                  "model": "IKEA originally sold small everyday items such as pens, wallets, picture frames, and watches.",
+                  "kw": [
+                    "pens",
+                    "wallets",
+                    "frames",
+                    "watches"
+                  ]
+                },
+                {
+                  "id": "sample_37",
+                  "topic": "READ",
+                  "q": "What do the letters in the name \"IKEA\" stand for?",
+                  "model": "They stand for Ingvar Kamprad (the founder), Elmtaryd (the farm where he grew up), and Agunnaryd (his hometown).",
+                  "kw": [
+                    "ingvar",
+                    "kamprad",
+                    "elmtaryd",
+                    "agunnaryd"
+                  ]
+                },
+                {
+                  "id": "sample_38",
+                  "topic": "READ",
+                  "q": "When did IKEA introduce flat-pack furniture?",
+                  "model": "IKEA introduced flat-pack furniture in 1956.",
+                  "kw": [
+                    "1956"
+                  ]
+                },
+                {
+                  "id": "sample_39",
+                  "topic": "READ",
+                  "q": "How did the idea of flat-pack furniture begin?",
+                  "model": "It began when an employee removed the legs from a table so that it would fit inside a car.",
+                  "kw": [
+                    "legs",
+                    "table",
+                    "car"
+                  ]
+                },
+                {
+                  "id": "sample_40",
+                  "topic": "READ",
+                  "q": "What is IKEA doing today to become more sustainable?",
+                  "model": "Today, IKEA is using renewable materials, reducing plastic packaging, and investing in solar and wind energy.",
+                  "kw": [
+                    "renewable",
+                    "plastic",
+                    "solar",
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Part B: Read the text and choose the correct answer.",
+              "type": "mcq",
+              "passage": {
+                "title": "The Rise and Recovery of the Global Aviation Industry",
+                "text": [
+                  "For decades, commercial air travel has connected cultures, boosted international trade, and made distant destinations accessible within hours. By the late 2010s, flying had become more affordable than ever, with budget airlines allowing millions of people to travel abroad for work or leisure. However, this rapid growth faced an unprecedented crisis in 2020 when a global health emergency brought international travel to a sudden halt.",
+                  "During this period, borders closed, flights were grounded, and airports around the world stood empty. Airlines suffered massive financial losses, and thousands of aviation workers — including pilots, cabin crew, and ground staff — were temporarily laid off. Many experts feared it would take a decade for passenger numbers to return to normal, and several smaller airlines went bankrupt.",
+                  "Despite these severe challenges, the aviation industry demonstrated remarkable resilience. As travel restrictions eased, airlines adapted by introducing stricter health protocols, upgrading air filtration systems, and investing in more fuel-efficient aircraft. Governments also provided financial aid to keep vital transport networks alive. Within a few years, passenger demand rebounded strongly, driven by people eager to reunite with family and explore the world again. Today, the industry is not only back on its feet but is also leading efforts to develop sustainable aviation fuels for a greener future."
+                ]
+              },
+              "items": [
+                {
+                  "id": "sample_41",
+                  "topic": "READ",
+                  "q": "What made international travel accessible to millions of people in the late 2010s?",
+                  "o": [
+                    "The invention of faster airplanes",
+                    "The availability of budget airlines",
+                    "Free government travel programs",
+                    "A decrease in airport security checks"
+                  ],
+                  "a": 1,
+                  "ex": ""
+                },
+                {
+                  "id": "sample_42",
+                  "topic": "READ",
+                  "q": "What happened to the aviation industry in 2020?",
+                  "o": [
+                    "Ticket prices doubled overnight",
+                    "International travel suddenly stopped due to a global health crisis",
+                    "Airlines hired thousands of new pilots",
+                    "Airports expanded their terminals"
+                  ],
+                  "a": 1,
+                  "ex": ""
+                },
+                {
+                  "id": "sample_43",
+                  "topic": "READ",
+                  "q": "How did airlines adapt when travel restrictions began to ease?",
+                  "o": [
+                    "They stopped flying to distant destinations",
+                    "They eliminated all budget flights",
+                    "They improved air filtration and invested in fuel-efficient planes",
+                    "They raised ticket prices permanently"
+                  ],
+                  "a": 2,
+                  "ex": ""
+                },
+                {
+                  "id": "sample_44",
+                  "topic": "READ",
+                  "q": "What helped keep vital transport networks alive during the crisis?",
+                  "o": [
+                    "Financial support from governments",
+                    "Donations from passengers",
+                    "Merging all airlines into one company",
+                    "Selling old aircraft to private collectors"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                },
+                {
+                  "id": "sample_45",
+                  "topic": "READ",
+                  "q": "Which proverb best fits the main message of this text?",
+                  "o": [
+                    "\"Every cloud has a silver lining.\"",
+                    "\"Don't judge a book by its cover.\"",
+                    "\"Practice makes perfect.\"",
+                    "\"Look before you leap.\""
+                  ],
+                  "a": 0,
+                  "ex": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "S",
+          "title": "Section 4: Speaking",
+          "pts": 15,
+          "topics": [
+            {
+              "title": "Lifelong Learning & Education",
+              "qs": [
+                "Why do you think continuous learning is important for adults after they finish school or university?",
+                "What skills do you think are most valuable to learn in today's job market? Why?",
+                "In your opinion, how does online learning compare to traditional face-to-face classroom education?",
+                "Have you ever tried to learn a difficult skill on your own? What challenges did you face?",
+                "Do you think artificial intelligence will replace human teachers in the future, or just assist them? Explain your view.",
+                "What advice would you give to someone who feels they are \"too old\" to start learning something new?"
+              ]
+            },
+            {
+              "title": "Work-Life Balance",
+              "qs": [
+                "What does a healthy \"work-life balance\" mean to you personally?",
+                "Why do you think many people struggle to separate their work from their personal lives today?",
+                "How can stress from overworking affect a person's physical and mental health?",
+                "In your opinion, what responsibilities do employers have to protect their employees' free time?",
+                "Do you think a four-day workweek is a realistic and effective idea for most companies? Why or why not?",
+                "What habits or activities help you relax and disconnect after a busy week?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v1",
+      "title": "Varyant 1",
+      "sub": "Örnek sınavın şablonu · kitap konuları",
+      "sections": [
+        {
+          "k": "G",
+          "title": "Section 1: Grammar",
+          "pts": 25,
+          "parts": [
+            {
+              "title": "Part A: Circle the correct answer.",
+              "type": "mcq",
+              "items": [
+                {
+                  "id": "v1_01",
+                  "topic": "PP/PPC",
+                  "q": "Tom ___ English for six months, and he ___ two certificates so far.",
+                  "o": [
+                    "has been studying / has already got",
+                    "studied / got",
+                    "has studied / was getting",
+                    "was studying / has got"
+                  ],
+                  "a": 0,
+                  "ex": "Süregelen eylem (for six months) → PPC; şimdiye kadarki sonuç (so far) → present perfect."
+                },
+                {
+                  "id": "v1_02",
+                  "topic": "COND2",
+                  "q": "If she ___ in London, she ___ to the theatre every week.",
+                  "o": [
+                    "lived / would go",
+                    "lives / would go",
+                    "lived / will go",
+                    "had lived / will go"
+                  ],
+                  "a": 0,
+                  "ex": "Şimdiki hayalî durum → If + V2, would + V1."
+                },
+                {
+                  "id": "v1_03",
+                  "topic": "COND1",
+                  "q": "If you ___ the 7:15 train, you ___ at the office before nine.",
+                  "o": [
+                    "catch / would arrive",
+                    "caught / will arrive",
+                    "catch / will arrive",
+                    "will catch / arrive"
+                  ],
+                  "a": 2,
+                  "ex": "1. tip: If + present simple, will + V1."
+                },
+                {
+                  "id": "v1_04",
+                  "topic": "FUTC",
+                  "q": "Don't call me at 8 tonight; I ___ dinner with my clients then.",
+                  "o": [
+                    "will be having",
+                    "will have had",
+                    "will have",
+                    "have"
+                  ],
+                  "a": 0,
+                  "ex": "Gelecekte belli bir anda sürüyor olacak → future continuous."
+                },
+                {
+                  "id": "v1_05",
+                  "topic": "MODP",
+                  "q": "The road is wet. It ___ during the night.",
+                  "o": [
+                    "can't have rained",
+                    "must rain",
+                    "must have rained",
+                    "should have rained"
+                  ],
+                  "a": 2,
+                  "ex": "Geçmişe dair güçlü çıkarım (eminim) → must have + V3."
+                },
+                {
+                  "id": "v1_06",
+                  "topic": "STAT",
+                  "q": "I ___ what you mean, but I don't agree with you.",
+                  "o": [
+                    "was understanding",
+                    "understand",
+                    "am understanding",
+                    "have been understanding"
+                  ],
+                  "a": 1,
+                  "ex": "understand durum fiilidir → continuous olmaz."
+                },
+                {
+                  "id": "v1_07",
+                  "topic": "PC",
+                  "q": "I ___ a shower when the phone ___.",
+                  "o": [
+                    "was having / rang",
+                    "had had / rang",
+                    "was having / was ringing",
+                    "had / was ringing"
+                  ],
+                  "a": 0,
+                  "ex": "Süren eylem (past continuous) + araya giren kısa eylem (past simple)."
+                },
+                {
+                  "id": "v1_08",
+                  "topic": "PPERF",
+                  "q": "When we got to the cinema, the film ___ already ___.",
+                  "o": [
+                    "had / started",
+                    "did / start",
+                    "was / starting",
+                    "has / started"
+                  ],
+                  "a": 0,
+                  "ex": "Geçmişteki bir andan önce bitmiş → past perfect."
+                },
+                {
+                  "id": "v1_09",
+                  "topic": "PP",
+                  "q": "I ___ this book three times, and I still love it.",
+                  "o": [
+                    "was reading",
+                    "had read",
+                    "have read",
+                    "read"
+                  ],
+                  "a": 2,
+                  "ex": "Şimdiye kadarki deneyim + sayı → present perfect."
+                },
+                {
+                  "id": "v1_10",
+                  "topic": "MODP",
+                  "q": "She ___ the news; she would have called me immediately.",
+                  "o": [
+                    "might hear",
+                    "can't have heard",
+                    "must have heard",
+                    "should have heard"
+                  ],
+                  "a": 1,
+                  "ex": "Olumsuz kesin çıkarım → can't have + V3."
+                },
+                {
+                  "id": "v1_11",
+                  "topic": "ADJCL",
+                  "q": "Which word starts the adjective clause? \"The engineer who designed this bridge won an award.\"",
+                  "o": [
+                    "The",
+                    "designed",
+                    "won",
+                    "who"
+                  ],
+                  "a": 3,
+                  "ex": "Sıfat cümleciği ilgi zamiri (who) ile başlar."
+                },
+                {
+                  "id": "v1_12",
+                  "topic": "COND3",
+                  "q": "If I ___ about the traffic, I ___ earlier.",
+                  "o": [
+                    "knew / would leave",
+                    "had known / would leave",
+                    "have known / will leave",
+                    "had known / would have left"
+                  ],
+                  "a": 3,
+                  "ex": "Geçmişe dair hayalî → If + had V3, would have + V3."
+                },
+                {
+                  "id": "v1_13",
+                  "topic": "WISH",
+                  "q": "I wish I ___ more time to study now; the exam is on Sunday!",
+                  "o": [
+                    "would have",
+                    "have",
+                    "had",
+                    "had had"
+                  ],
+                  "a": 2,
+                  "ex": "Şimdiki duruma dair dilek → wish + V2."
+                },
+                {
+                  "id": "v1_14",
+                  "topic": "REL",
+                  "q": "That's the woman ___ son plays for the national team.",
+                  "o": [
+                    "whose",
+                    "where",
+                    "who",
+                    "which"
+                  ],
+                  "a": 0,
+                  "ex": "Sahiplik → whose."
+                },
+                {
+                  "id": "v1_15",
+                  "topic": "PASSF",
+                  "q": "The results ___ on the school website next Monday.",
+                  "o": [
+                    "will publish",
+                    "are publishing",
+                    "have published",
+                    "will be published"
+                  ],
+                  "a": 3,
+                  "ex": "Gelecek edilgen → will be + V3."
+                },
+                {
+                  "id": "v1_16",
+                  "topic": "PASS",
+                  "q": "This bridge ___ in 1890.",
+                  "o": [
+                    "has built",
+                    "is building",
+                    "built",
+                    "was built"
+                  ],
+                  "a": 3,
+                  "ex": "Geçmiş edilgen → was + V3."
+                },
+                {
+                  "id": "v1_17",
+                  "topic": "GERINF",
+                  "q": "I really enjoy ___ in the mountains at the weekend.",
+                  "o": [
+                    "to walk",
+                    "walking",
+                    "walk",
+                    "to walking"
+                  ],
+                  "a": 1,
+                  "ex": "enjoy + V-ing."
+                },
+                {
+                  "id": "v1_18",
+                  "topic": "GERINF",
+                  "q": "We decided ___ the meeting until next week.",
+                  "o": [
+                    "to postpone",
+                    "to postponing",
+                    "postponing",
+                    "postpone"
+                  ],
+                  "a": 0,
+                  "ex": "decide + to V1."
+                },
+                {
+                  "id": "v1_19",
+                  "topic": "GERINF",
+                  "q": "I'll never forget ___ the Eiffel Tower for the first time.",
+                  "o": [
+                    "to seeing",
+                    "see",
+                    "seeing",
+                    "to see"
+                  ],
+                  "a": 2,
+                  "ex": "forget + V-ing = geçmişteki anıyı unutmak."
+                },
+                {
+                  "id": "v1_20",
+                  "topic": "LINK",
+                  "q": "___ the heavy rain, the match was not cancelled.",
+                  "o": [
+                    "Despite",
+                    "Although",
+                    "Whereas",
+                    "Even though"
+                  ],
+                  "a": 0,
+                  "ex": "Arkada isim (the heavy rain) → despite."
+                }
+              ]
+            },
+            {
+              "title": "Part B: Change the passive sentences into active sentences.",
+              "type": "typed",
+              "items": [
+                {
+                  "id": "v1_21",
+                  "topic": "PASSACT",
+                  "q": "The museum is visited by thousands of tourists every year.",
+                  "ans": [
+                    "Thousands of tourists visit the museum every year.",
+                    "Every year thousands of tourists visit the museum."
+                  ],
+                  "ex": "is visited → visit (present simple, çoğul özne)."
+                },
+                {
+                  "id": "v1_22",
+                  "topic": "PASSACT",
+                  "q": "The report was written by our project manager.",
+                  "ans": [
+                    "Our project manager wrote the report."
+                  ],
+                  "ex": "was written → wrote."
+                },
+                {
+                  "id": "v1_23",
+                  "topic": "PASSACT",
+                  "q": "The documents will be signed by the director tomorrow.",
+                  "ans": [
+                    "The director will sign the documents tomorrow.",
+                    "Tomorrow the director will sign the documents."
+                  ],
+                  "ex": "will be signed → will sign."
+                },
+                {
+                  "id": "v1_24",
+                  "topic": "PASSACT",
+                  "q": "The thief was caught by two police officers.",
+                  "ans": [
+                    "Two police officers caught the thief."
+                  ],
+                  "ex": "was caught → caught."
+                },
+                {
+                  "id": "v1_25",
+                  "topic": "PASSACT",
+                  "q": "The new hospital has been opened by the minister.",
+                  "ans": [
+                    "The minister has opened the new hospital."
+                  ],
+                  "ex": "has been opened → has opened."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "V",
+          "title": "Section 2: Vocabulary",
+          "pts": 10,
+          "parts": [
+            {
+              "title": "Circle the correct answer.",
+              "type": "mcq",
+              "items": [
+                {
+                  "id": "v1_26",
+                  "topic": "VOC",
+                  "q": "She was so ___ to succeed that she studied every night for a year.",
+                  "o": [
+                    "unskilled",
+                    "sunburnt",
+                    "rotten",
+                    "determined"
+                  ],
+                  "a": 3,
+                  "ex": "determined = kararlı (8B)."
+                },
+                {
+                  "id": "v1_27",
+                  "topic": "VOC",
+                  "q": "A vegan diet excludes all animal products, so people must plan meals carefully to get enough ___.",
+                  "o": [
+                    "nutrients",
+                    "ethics",
+                    "proverbs",
+                    "attempts"
+                  ],
+                  "a": 0,
+                  "ex": "nutrients = besin öğeleri (8C)."
+                },
+                {
+                  "id": "v1_28",
+                  "topic": "VOC",
+                  "q": "The smell of fresh bread always ___ memories of my grandmother's kitchen.",
+                  "o": [
+                    "brings up",
+                    "turns down",
+                    "gets rid of",
+                    "triggers"
+                  ],
+                  "a": 3,
+                  "ex": "trigger = tetiklemek (8D)."
+                },
+                {
+                  "id": "v1_29",
+                  "topic": "VOC",
+                  "q": "It was a ___ hot day; the temperature reached 42 degrees.",
+                  "o": [
+                    "rotten",
+                    "joyful",
+                    "striking",
+                    "scorching"
+                  ],
+                  "a": 3,
+                  "ex": "scorching = kavurucu sıcak (8D)."
+                },
+                {
+                  "id": "v1_30",
+                  "topic": "VOC",
+                  "q": "Wi-Fi technology was the ___ of today's wireless networks.",
+                  "o": [
+                    "forerunner",
+                    "witness",
+                    "victim",
+                    "tenant"
+                  ],
+                  "a": 0,
+                  "ex": "forerunner = öncü (7D)."
+                },
+                {
+                  "id": "v1_31",
+                  "topic": "VOC",
+                  "q": "Please don't ___ your ex again; once is enough!",
+                  "o": [
+                    "turn up",
+                    "bring up",
+                    "give up",
+                    "look after"
+                  ],
+                  "a": 1,
+                  "ex": "bring up = (konuyu) açmak (7C)."
+                },
+                {
+                  "id": "v1_32",
+                  "topic": "VOC",
+                  "q": "If you want to pass, you must ___ to the rules of the exam.",
+                  "o": [
+                    "beg",
+                    "deny",
+                    "attempt",
+                    "adhere"
+                  ],
+                  "a": 3,
+                  "ex": "adhere to = uymak, bağlı kalmak (8B)."
+                },
+                {
+                  "id": "v1_33",
+                  "topic": "VOC",
+                  "q": "Many people are ___ about meeting someone face to face, so they prefer chatting online first.",
+                  "o": [
+                    "illogical",
+                    "insecure",
+                    "irresponsible",
+                    "incredible"
+                  ],
+                  "a": 1,
+                  "ex": "insecure = kendinden emin olmayan (8A)."
+                },
+                {
+                  "id": "v1_34",
+                  "topic": "VOC",
+                  "q": "The doctor ___ me to drink more water and sleep at least seven hours.",
+                  "o": [
+                    "said",
+                    "explained",
+                    "denied",
+                    "advised"
+                  ],
+                  "a": 3,
+                  "ex": "advise sb to do = tavsiye etmek (8D)."
+                },
+                {
+                  "id": "v1_35",
+                  "topic": "VOC",
+                  "q": "Supermarkets now offer a wide range of dairy ___ such as oat milk and soy cheese.",
+                  "o": [
+                    "restrictions",
+                    "alternatives",
+                    "achievements",
+                    "specifics"
+                  ],
+                  "a": 1,
+                  "ex": "dairy alternatives = süt ürünü alternatifleri (8C)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "R",
+          "title": "Section 3: Reading",
+          "pts": 20,
+          "parts": [
+            {
+              "title": "Part A: Read the text and answer the questions in full sentences.",
+              "type": "open",
+              "passage": {
+                "title": "Hedy Lamarr: Hollywood Star and Inventor",
+                "text": [
+                  "Hedy Lamarr was born in Vienna, Austria, in 1914. She became a famous Hollywood actress in the 1930s and 1940s, but most people at the time did not know that she was also a talented inventor. In her free time, she designed new things at home, and she was especially interested in how machines and signals worked.",
+                  "During the Second World War, Lamarr worked with the composer George Antheil on a secret communication system. Their idea, called \"frequency hopping\", allowed a radio signal to jump quickly between different frequencies so that enemies could not block it. They received a patent for the invention in 1942, and they offered it to the US Navy to guide torpedoes.",
+                  "At first, the navy did not use the idea, and Lamarr received no money for it. Decades later, however, frequency-hopping technology became the forerunner of modern wireless systems such as Wi-Fi, Bluetooth and GPS. In 2014, long after her death, she was added to the National Inventors Hall of Fame. Today she is remembered not only as a film star but also as a pioneer of the technology that millions of people use every day."
+                ]
+              },
+              "items": [
+                {
+                  "id": "v1_36",
+                  "topic": "READ",
+                  "q": "Where and when was Hedy Lamarr born?",
+                  "model": "She was born in Vienna, Austria, in 1914.",
+                  "kw": [
+                    "vienna",
+                    "1914"
+                  ]
+                },
+                {
+                  "id": "v1_37",
+                  "topic": "READ",
+                  "q": "Who did she work with on her invention?",
+                  "model": "She worked with the composer George Antheil.",
+                  "kw": [
+                    "george",
+                    "antheil"
+                  ]
+                },
+                {
+                  "id": "v1_38",
+                  "topic": "READ",
+                  "q": "What did \"frequency hopping\" allow a radio signal to do?",
+                  "model": "It allowed a radio signal to jump between different frequencies so that enemies could not block it.",
+                  "kw": [
+                    "jump",
+                    "frequenc",
+                    "block"
+                  ]
+                },
+                {
+                  "id": "v1_39",
+                  "topic": "READ",
+                  "q": "Which modern technologies came from her idea?",
+                  "model": "Wi-Fi, Bluetooth and GPS came from her idea.",
+                  "kw": [
+                    "wi-fi",
+                    "bluetooth",
+                    "gps"
+                  ]
+                },
+                {
+                  "id": "v1_40",
+                  "topic": "READ",
+                  "q": "What happened in 2014?",
+                  "model": "In 2014 she was added to the National Inventors Hall of Fame.",
+                  "kw": [
+                    "hall of fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Part B: Read the text and choose the correct answer.",
+              "type": "mcq",
+              "passage": {
+                "title": "Plant-Based Eating: A Growing Trend",
+                "text": [
+                  "Over the last ten years, the number of people who follow a plant-based diet has grown quickly in many countries. Supermarkets that once had a single shelf of vegetarian products now offer whole sections of meat substitutes and dairy alternatives. Restaurants have also changed their menus, and many now include at least one vegan option.",
+                  "People choose this lifestyle for different reasons. Some are worried about animal welfare, while others want to improve their health. Environmental concerns are also important: experts have linked large-scale meat production to deforestation and high levels of greenhouse gases. As a result, plant-based diets are often described as more sustainable.",
+                  "However, changing your diet is not always easy. Nutritionists warn that people who stop eating meat must plan their meals carefully to get enough protein, iron and vitamin B12. Processed vegan foods are not automatically healthy either, as many contain a lot of salt and sugar. The best approach, experts say, is to eat a wide variety of fresh vegetables, fruits, grains and beans."
+                ]
+              },
+              "items": [
+                {
+                  "id": "v1_41",
+                  "topic": "READ",
+                  "q": "What has happened in supermarkets in recent years?",
+                  "o": [
+                    "They now have whole sections of meat substitutes and dairy alternatives",
+                    "They have closed their vegetable sections",
+                    "They have stopped selling meat",
+                    "They only sell vegetarian products"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                },
+                {
+                  "id": "v1_42",
+                  "topic": "READ",
+                  "q": "Which reason for choosing a plant-based diet is NOT mentioned?",
+                  "o": [
+                    "Saving money",
+                    "Animal welfare",
+                    "The environment",
+                    "Health"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                },
+                {
+                  "id": "v1_43",
+                  "topic": "READ",
+                  "q": "What have experts linked to deforestation?",
+                  "o": [
+                    "Vegan restaurants",
+                    "Large-scale meat production",
+                    "Growing vegetables",
+                    "Dairy alternatives"
+                  ],
+                  "a": 1,
+                  "ex": ""
+                },
+                {
+                  "id": "v1_44",
+                  "topic": "READ",
+                  "q": "What do nutritionists warn about?",
+                  "o": [
+                    "Plant-based diets are dangerous",
+                    "Vegans eat too much protein",
+                    "People must plan meals carefully to get enough nutrients",
+                    "Iron is not important"
+                  ],
+                  "a": 2,
+                  "ex": ""
+                },
+                {
+                  "id": "v1_45",
+                  "topic": "READ",
+                  "q": "According to the text, processed vegan foods ___",
+                  "o": [
+                    "can contain a lot of salt and sugar",
+                    "are always healthy",
+                    "are cheaper than meat",
+                    "have no protein"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "S",
+          "title": "Section 4: Speaking",
+          "pts": 15,
+          "topics": [
+            {
+              "title": "Success & Achievements",
+              "qs": [
+                "How do you personally define success?",
+                "What has been your greatest achievement so far, and how did you reach it?",
+                "Do you think luck plays an important role in success? Why or why not?",
+                "Which famous person's accomplishment do you admire most? Explain why.",
+                "What are you determined to achieve in the next five years?",
+                "How do failure and mistakes help people become successful?"
+              ]
+            },
+            {
+              "title": "Technology & Relationships",
+              "qs": [
+                "Can the internet help people find their perfect partner? Why or why not?",
+                "What are the advantages and disadvantages of online dating?",
+                "How has social media changed the way people communicate?",
+                "Do you think people are more honest online or face to face?",
+                "How much time do you spend on your phone every day? Is it too much?",
+                "What advice would you give to someone who wants to meet new people online?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "title": "Varyant 2",
+      "sub": "Aktiften pasife · konu listesi ağırlıklı",
+      "sections": [
+        {
+          "k": "G",
+          "title": "Section 1: Grammar",
+          "pts": 25,
+          "parts": [
+            {
+              "title": "Part A: Circle the correct answer.",
+              "type": "mcq",
+              "items": [
+                {
+                  "id": "v2_01",
+                  "topic": "PP/PPC",
+                  "q": "I'm exhausted! I ___ the garden all afternoon, but I ___ yet.",
+                  "o": [
+                    "was cleaning / haven't finished",
+                    "have been cleaning / haven't finished",
+                    "cleaned / didn't finish",
+                    "have cleaned / didn't finish"
+                  ],
+                  "a": 1,
+                  "ex": "Süren ve yorgunluk bırakan eylem → PPC; 'yet' → present perfect olumsuz."
+                },
+                {
+                  "id": "v2_02",
+                  "topic": "COND2",
+                  "q": "What ___ you do if you ___ the lottery?",
+                  "o": [
+                    "would / won",
+                    "do / win",
+                    "would / had won",
+                    "will / win"
+                  ],
+                  "a": 0,
+                  "ex": "Hayalî durum → would + V1, if + V2."
+                },
+                {
+                  "id": "v2_03",
+                  "topic": "COND0",
+                  "q": "If you heat ice, it ___.",
+                  "o": [
+                    "will melt",
+                    "melts",
+                    "melted",
+                    "would melt"
+                  ],
+                  "a": 1,
+                  "ex": "Genel doğru (zero conditional) → if + present, present."
+                },
+                {
+                  "id": "v2_04",
+                  "topic": "FUTP",
+                  "q": "By the end of this year, I ___ all the units in the book.",
+                  "o": [
+                    "finish",
+                    "will be finishing",
+                    "will have finished",
+                    "will finish"
+                  ],
+                  "a": 2,
+                  "ex": "By the end of + gelecek → future perfect."
+                },
+                {
+                  "id": "v2_05",
+                  "topic": "MODP",
+                  "q": "I failed the test. I ___ harder.",
+                  "o": [
+                    "should study",
+                    "must have studied",
+                    "can't have studied",
+                    "should have studied"
+                  ],
+                  "a": 3,
+                  "ex": "Geçmişe dair pişmanlık/eleştiri → should have + V3."
+                },
+                {
+                  "id": "v2_06",
+                  "topic": "STAT",
+                  "q": "This bag ___ to my sister, not to me.",
+                  "o": [
+                    "is belonging",
+                    "belongs",
+                    "has been belonging",
+                    "was belonging"
+                  ],
+                  "a": 1,
+                  "ex": "belong durum fiilidir."
+                },
+                {
+                  "id": "v2_07",
+                  "topic": "PC",
+                  "q": "What ___ you ___ at 10 o'clock last night? I called you twice.",
+                  "o": [
+                    "did / do",
+                    "have / done",
+                    "had / done",
+                    "were / doing"
+                  ],
+                  "a": 3,
+                  "ex": "Geçmişte belli bir anda süren eylem → past continuous."
+                },
+                {
+                  "id": "v2_08",
+                  "topic": "PPERF",
+                  "q": "She was nervous because she ___ on a plane before.",
+                  "o": [
+                    "was never flying",
+                    "has never flown",
+                    "had never flown",
+                    "never flew"
+                  ],
+                  "a": 2,
+                  "ex": "Geçmişteki andan önceki deneyim → past perfect."
+                },
+                {
+                  "id": "v2_09",
+                  "topic": "PP",
+                  "q": "We ___ each other since we were children.",
+                  "o": [
+                    "have known",
+                    "knew",
+                    "had known",
+                    "know"
+                  ],
+                  "a": 0,
+                  "ex": "since + hâlâ geçerli durum (know = durum fiili) → present perfect simple."
+                },
+                {
+                  "id": "v2_10",
+                  "topic": "MODP",
+                  "q": "I can't find my keys. I ___ them at the office.",
+                  "o": [
+                    "must leave",
+                    "can't leave",
+                    "might have left",
+                    "should have left"
+                  ],
+                  "a": 2,
+                  "ex": "Geçmişe dair olasılık → might / may / could have + V3."
+                },
+                {
+                  "id": "v2_11",
+                  "topic": "ADJCL",
+                  "q": "Choose the sentence with a NON-defining adjective clause.",
+                  "o": [
+                    "My father, who is 60, still runs every day.",
+                    "The man who lives next door is a doctor.",
+                    "The book that I bought is boring.",
+                    "People who exercise live longer."
+                  ],
+                  "a": 0,
+                  "ex": "Virgülle ayrılan ek bilgi → non-defining."
+                },
+                {
+                  "id": "v2_12",
+                  "topic": "COND3",
+                  "q": "We ___ the match if our best player hadn't been injured.",
+                  "o": [
+                    "won",
+                    "will win",
+                    "would have won",
+                    "would win"
+                  ],
+                  "a": 2,
+                  "ex": "3. tip: would have + V3."
+                },
+                {
+                  "id": "v2_13",
+                  "topic": "WISH",
+                  "q": "I wish my neighbours ___ so much noise every night.",
+                  "o": [
+                    "wouldn't make",
+                    "haven't made",
+                    "won't make",
+                    "don't make"
+                  ],
+                  "a": 0,
+                  "ex": "Başkasının davranışından şikâyet → wish + would/wouldn't + V1."
+                },
+                {
+                  "id": "v2_14",
+                  "topic": "REL",
+                  "q": "I'll never forget the day ___ I met my wife.",
+                  "o": [
+                    "whose",
+                    "which",
+                    "where",
+                    "when"
+                  ],
+                  "a": 3,
+                  "ex": "Zaman + tam cümle → when."
+                },
+                {
+                  "id": "v2_15",
+                  "topic": "PASSF",
+                  "q": "A new shopping centre ___ next to the station next year.",
+                  "o": [
+                    "will build",
+                    "will be built",
+                    "is building",
+                    "has built"
+                  ],
+                  "a": 1,
+                  "ex": "Gelecek edilgen."
+                },
+                {
+                  "id": "v2_16",
+                  "topic": "PASS",
+                  "q": "English ___ in many countries around the world.",
+                  "o": [
+                    "is speaking",
+                    "speaks",
+                    "has spoken",
+                    "is spoken"
+                  ],
+                  "a": 3,
+                  "ex": "Genel edilgen → is + V3."
+                },
+                {
+                  "id": "v2_17",
+                  "topic": "GERINF",
+                  "q": "Would you mind ___ the window? It's cold.",
+                  "o": [
+                    "to close",
+                    "close",
+                    "closing",
+                    "to closing"
+                  ],
+                  "a": 2,
+                  "ex": "mind + V-ing."
+                },
+                {
+                  "id": "v2_18",
+                  "topic": "GERINF",
+                  "q": "He promised ___ me with my homework.",
+                  "o": [
+                    "to helping",
+                    "to help",
+                    "help",
+                    "helping"
+                  ],
+                  "a": 1,
+                  "ex": "promise + to V1."
+                },
+                {
+                  "id": "v2_19",
+                  "topic": "GERINF",
+                  "q": "On the way home, we stopped ___ some bread.",
+                  "o": [
+                    "bought",
+                    "to buy",
+                    "buy",
+                    "buying"
+                  ],
+                  "a": 1,
+                  "ex": "stop + to V1 = (bir şey yapmak) için durmak."
+                },
+                {
+                  "id": "v2_20",
+                  "topic": "LINK",
+                  "q": "He is very rich. ___, he is not happy.",
+                  "o": [
+                    "Although",
+                    "Because",
+                    "However",
+                    "Therefore"
+                  ],
+                  "a": 2,
+                  "ex": "İki ayrı cümle + zıtlık → However,"
+                }
+              ]
+            },
+            {
+              "title": "Part B: Change the active sentences into passive sentences.",
+              "type": "typed",
+              "items": [
+                {
+                  "id": "v2_21",
+                  "topic": "ACTPASS",
+                  "q": "The company will launch a new product next month.",
+                  "ans": [
+                    "A new product will be launched next month.",
+                    "A new product will be launched by the company next month."
+                  ],
+                  "ex": "will launch → will be launched."
+                },
+                {
+                  "id": "v2_22",
+                  "topic": "ACTPASS",
+                  "q": "Someone stole my bike yesterday.",
+                  "ans": [
+                    "My bike was stolen yesterday."
+                  ],
+                  "ex": "stole → was stolen (someone yazılmaz)."
+                },
+                {
+                  "id": "v2_23",
+                  "topic": "ACTPASS",
+                  "q": "They are repairing the road this week.",
+                  "ans": [
+                    "The road is being repaired this week."
+                  ],
+                  "ex": "are repairing → is being repaired."
+                },
+                {
+                  "id": "v2_24",
+                  "topic": "ACTPASS",
+                  "q": "Engineers have checked all the valves.",
+                  "ans": [
+                    "All the valves have been checked.",
+                    "All the valves have been checked by engineers.",
+                    "All the valves have been checked by the engineers."
+                  ],
+                  "ex": "have checked → have been checked."
+                },
+                {
+                  "id": "v2_25",
+                  "topic": "ACTPASS",
+                  "q": "People must wear helmets on the site.",
+                  "ans": [
+                    "Helmets must be worn on the site."
+                  ],
+                  "ex": "must wear → must be worn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "V",
+          "title": "Section 2: Vocabulary",
+          "pts": 10,
+          "parts": [
+            {
+              "title": "Circle the correct answer.",
+              "type": "mcq",
+              "items": [
+                {
+                  "id": "v2_26",
+                  "topic": "VOC",
+                  "q": "Bill Gates is known for his business ___ and his inventions.",
+                  "o": [
+                    "achievements",
+                    "nutrients",
+                    "restrictions",
+                    "slippers"
+                  ],
+                  "a": 0,
+                  "ex": "achievement = başarı (8B)."
+                },
+                {
+                  "id": "v2_27",
+                  "topic": "VOC",
+                  "q": "He was ___ when he got the promotion; he couldn't stop smiling.",
+                  "o": [
+                    "dreadful",
+                    "ecstatic",
+                    "rotten",
+                    "stifling"
+                  ],
+                  "a": 1,
+                  "ex": "ecstatic = kendinden geçmiş, çok mutlu (8D)."
+                },
+                {
+                  "id": "v2_28",
+                  "topic": "VOC",
+                  "q": "The story was so ___ that I had to read it twice.",
+                  "o": [
+                    "fascinated",
+                    "confusing",
+                    "confused",
+                    "embarrassed"
+                  ],
+                  "a": 1,
+                  "ex": "-ing: etkiyi veren şey (8C)."
+                },
+                {
+                  "id": "v2_29",
+                  "topic": "VOC",
+                  "q": "Women in some countries still face many ___ that stop them from doing certain jobs.",
+                  "o": [
+                    "attempts",
+                    "restrictions",
+                    "alternatives",
+                    "witnesses"
+                  ],
+                  "a": 1,
+                  "ex": "restriction = kısıtlama (7D)."
+                },
+                {
+                  "id": "v2_30",
+                  "topic": "VOC",
+                  "q": "Many people ___ meat because they care about animal welfare.",
+                  "o": [
+                    "adhere",
+                    "inform",
+                    "deny",
+                    "avoid"
+                  ],
+                  "a": 3,
+                  "ex": "avoid = kaçınmak."
+                },
+                {
+                  "id": "v2_31",
+                  "topic": "VOC",
+                  "q": "\"There is no way I'm going!\" He ___ to go on holiday with us.",
+                  "o": [
+                    "refused",
+                    "offered",
+                    "admitted",
+                    "begged"
+                  ],
+                  "a": 0,
+                  "ex": "refuse to do = reddetmek (7D/8D)."
+                },
+                {
+                  "id": "v2_32",
+                  "topic": "VOC",
+                  "q": "The view from the cliff was absolutely ___.",
+                  "o": [
+                    "rotten",
+                    "stunning",
+                    "awful",
+                    "unpleasant"
+                  ],
+                  "a": 1,
+                  "ex": "stunning = nefes kesici (8D)."
+                },
+                {
+                  "id": "v2_33",
+                  "topic": "VOC",
+                  "q": "She ___ that she had broken the vase and said sorry.",
+                  "o": [
+                    "warned",
+                    "admitted",
+                    "denied",
+                    "ordered"
+                  ],
+                  "a": 1,
+                  "ex": "admit = itiraf etmek (7D)."
+                },
+                {
+                  "id": "v2_34",
+                  "topic": "VOC",
+                  "q": "The first computers were quite ___ compared to today's machines.",
+                  "o": [
+                    "joyful",
+                    "rudimentary",
+                    "gorgeous",
+                    "persistent"
+                  ],
+                  "a": 1,
+                  "ex": "rudimentary = ilkel, temel düzeyde (7D)."
+                },
+                {
+                  "id": "v2_35",
+                  "topic": "VOC",
+                  "q": "It's ___ for adults to think they are too old to learn.",
+                  "o": [
+                    "insecure",
+                    "untraditional",
+                    "illogical",
+                    "inaccurate"
+                  ],
+                  "a": 2,
+                  "ex": "illogical = mantıksız (7C, 8A)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "R",
+          "title": "Section 3: Reading",
+          "pts": 20,
+          "parts": [
+            {
+              "title": "Part A: Read the text and answer the questions in full sentences.",
+              "type": "open",
+              "passage": {
+                "title": "The Woman Behind Monopoly",
+                "text": [
+                  "Monopoly is one of the most popular board games in history, but few players know where it really came from. In 1903, an American woman named Elizabeth Magie created a game called The Landlord's Game. She received a patent for it in 1904. Magie was not trying to make money; she wanted to teach people about land ownership and economic justice, and to show how renting property could make landlords rich and tenants poor.",
+                  "Over the next thirty years, people made their own home-made versions of the game and changed some of the rules. In the 1930s, a man named Charles Darrow saw one of these versions. He renamed it Monopoly and sold it to the company Parker Brothers in 1935. The game became a huge success, and Darrow became rich, but Magie received only a small payment and very little credit.",
+                  "Magie was also known for her work as a women's rights activist. In 1906, she placed a newspaper advertisement in which she offered herself for sale as a \"young woman American slave\" to protest the unfair position of women in society. Today, many historians agree that she deserves to be recognised as the true inventor of one of the world's most famous games."
+                ]
+              },
+              "items": [
+                {
+                  "id": "v2_36",
+                  "topic": "READ",
+                  "q": "What was the name of the original game that Elizabeth Magie created?",
+                  "model": "The original game was called The Landlord's Game.",
+                  "kw": [
+                    "landlord"
+                  ]
+                },
+                {
+                  "id": "v2_37",
+                  "topic": "READ",
+                  "q": "What was the main purpose of her game?",
+                  "model": "Its purpose was to teach people about land ownership and economic justice.",
+                  "kw": [
+                    "land",
+                    "economic",
+                    "justice"
+                  ]
+                },
+                {
+                  "id": "v2_38",
+                  "topic": "READ",
+                  "q": "What did Charles Darrow do with the game?",
+                  "model": "He renamed it Monopoly and sold it to Parker Brothers in 1935.",
+                  "kw": [
+                    "renamed",
+                    "monopoly",
+                    "parker",
+                    "sold"
+                  ]
+                },
+                {
+                  "id": "v2_39",
+                  "topic": "READ",
+                  "q": "How much credit did Magie receive?",
+                  "model": "She received only a small payment and very little credit.",
+                  "kw": [
+                    "small",
+                    "little"
+                  ]
+                },
+                {
+                  "id": "v2_40",
+                  "topic": "READ",
+                  "q": "What other important role did Magie have in society?",
+                  "model": "She was a women's rights activist.",
+                  "kw": [
+                    "women",
+                    "rights",
+                    "activist"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Part B: Read the text and choose the correct answer.",
+              "type": "mcq",
+              "passage": {
+                "title": "How Our Senses Unlock Memories",
+                "text": [
+                  "Have you ever smelled something and suddenly been taken back to your childhood? Scientists say that smell is the sense most strongly linked to memory. This is because the part of the brain that processes smells is directly connected to the areas that handle emotions and memory.",
+                  "Other senses can also trigger powerful memories. A song from your teenage years can make you feel the same excitement you felt back then, and the taste of a particular dish can remind you of a holiday or a family celebration. Memories that are connected to strong emotions are usually more vivid and last much longer.",
+                  "Memory experts say that we can use this connection to study more effectively. Repeating information regularly helps move it into long-term memory, and grouping facts into categories or using stories makes them easier to remember. Healthy habits are just as important as study techniques: getting enough sleep, exercising and eating well all help the brain to store information."
+                ]
+              },
+              "items": [
+                {
+                  "id": "v2_41",
+                  "topic": "READ",
+                  "q": "Which sense is most strongly linked to memory?",
+                  "o": [
+                    "Smell",
+                    "Sight",
+                    "Hearing",
+                    "Touch"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                },
+                {
+                  "id": "v2_42",
+                  "topic": "READ",
+                  "q": "Why are memories connected to strong emotions special?",
+                  "o": [
+                    "They are usually more vivid and last longer",
+                    "They are always unpleasant",
+                    "They only come from songs",
+                    "They are forgotten quickly"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                },
+                {
+                  "id": "v2_43",
+                  "topic": "READ",
+                  "q": "What helps move information into long-term memory?",
+                  "o": [
+                    "Listening to music",
+                    "Studying with a partner",
+                    "Repeating it regularly",
+                    "Reading it once carefully"
+                  ],
+                  "a": 2,
+                  "ex": ""
+                },
+                {
+                  "id": "v2_44",
+                  "topic": "READ",
+                  "q": "According to the text, healthy habits are ___",
+                  "o": [
+                    "just as important as study techniques",
+                    "less important than study techniques",
+                    "only important for children",
+                    "not connected to memory"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                },
+                {
+                  "id": "v2_45",
+                  "topic": "READ",
+                  "q": "Which word in the text means 'clear and detailed'?",
+                  "o": [
+                    "vivid",
+                    "powerful",
+                    "regularly",
+                    "particular"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "S",
+          "title": "Section 4: Speaking",
+          "pts": 15,
+          "topics": [
+            {
+              "title": "Memories & the Senses",
+              "qs": [
+                "What is one of your strongest childhood memories?",
+                "Which sense brings back memories for you most easily: smell, sound, taste or sight?",
+                "Describe a song or a smell that takes you back to a special moment.",
+                "How do you usually remember important information for work or exams?",
+                "Do you think it is better to keep photos or to write a diary to remember your life? Why?",
+                "How has technology changed the way we remember things?"
+              ]
+            },
+            {
+              "title": "Lifestyles & Health",
+              "qs": [
+                "Could you follow a vegetarian or vegan diet? Why or why not?",
+                "What do you think is the hardest part of changing your lifestyle?",
+                "Do you think plant-based diets are just a trend or the future?",
+                "How do you try to keep a healthy work-life balance?",
+                "What habits help you reduce stress?",
+                "Should governments do more to encourage people to live healthily? How?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "title": "Varyant 3",
+      "sub": "Karışık dönüşüm · en zor seviye",
+      "sections": [
+        {
+          "k": "G",
+          "title": "Section 1: Grammar",
+          "pts": 25,
+          "parts": [
+            {
+              "title": "Part A: Circle the correct answer.",
+              "type": "mcq",
+              "items": [
+                {
+                  "id": "v3_01",
+                  "topic": "PP/PPC",
+                  "q": "How long ___ for this company? — Since 2019, and I ___ three promotions.",
+                  "o": [
+                    "are you working / have had",
+                    "did you work / had",
+                    "have you worked / had had",
+                    "have you been working / have had"
+                  ],
+                  "a": 3,
+                  "ex": "How long + hâlâ süren → PPC; o güne kadarki sayı → present perfect."
+                },
+                {
+                  "id": "v3_02",
+                  "topic": "COND2",
+                  "q": "I ___ him if I ___ his phone number, but I don't.",
+                  "o": [
+                    "would call / knew",
+                    "would call / had known",
+                    "will call / know",
+                    "called / would know"
+                  ],
+                  "a": 0,
+                  "ex": "Şimdiki gerçekdışı → would + V1, if + V2."
+                },
+                {
+                  "id": "v3_03",
+                  "topic": "COND1",
+                  "q": "Unless you ___ now, you ___ the bus.",
+                  "o": [
+                    "will leave / miss",
+                    "leave / would miss",
+                    "leave / will miss",
+                    "left / would miss"
+                  ],
+                  "a": 2,
+                  "ex": "unless = if … not; 1. tip yapısı."
+                },
+                {
+                  "id": "v3_04",
+                  "topic": "FUTC",
+                  "q": "This time next week, we ___ on a beach in Antalya.",
+                  "o": [
+                    "are lying",
+                    "will lie",
+                    "will be lying",
+                    "will have lain"
+                  ],
+                  "a": 2,
+                  "ex": "This time next week → future continuous."
+                },
+                {
+                  "id": "v3_05",
+                  "topic": "MODP",
+                  "q": "You ___ told me about the meeting! I didn't know anything.",
+                  "o": [
+                    "might",
+                    "should have",
+                    "must have",
+                    "can't have"
+                  ],
+                  "a": 1,
+                  "ex": "Sitem → should have + V3."
+                },
+                {
+                  "id": "v3_06",
+                  "topic": "STAT",
+                  "q": "I ___ about buying a new car, but I haven't decided yet.",
+                  "o": [
+                    "am thinking",
+                    "think",
+                    "thought",
+                    "have thought"
+                  ],
+                  "a": 0,
+                  "ex": "think about (düşünüp taşınmak) dinamik anlamda continuous olabilir."
+                },
+                {
+                  "id": "v3_07",
+                  "topic": "PC",
+                  "q": "The sun ___ and the birds ___ when we left the house.",
+                  "o": [
+                    "was shining / were singing",
+                    "has shone / have sung",
+                    "shines / sing",
+                    "shone / sang"
+                  ],
+                  "a": 0,
+                  "ex": "Arka plan betimlemesi → past continuous."
+                },
+                {
+                  "id": "v3_08",
+                  "topic": "PPERF",
+                  "q": "After she ___ her homework, she went out with her friends.",
+                  "o": [
+                    "has finished",
+                    "was finishing",
+                    "finishes",
+                    "had finished"
+                  ],
+                  "a": 3,
+                  "ex": "İlk biten eylem → past perfect."
+                },
+                {
+                  "id": "v3_09",
+                  "topic": "PP",
+                  "q": "This is the best film I ___.",
+                  "o": [
+                    "had ever seen",
+                    "ever saw",
+                    "have ever seen",
+                    "was seeing"
+                  ],
+                  "a": 2,
+                  "ex": "Superlative + ever → present perfect."
+                },
+                {
+                  "id": "v3_10",
+                  "topic": "MODP",
+                  "q": "He ___ the exam — he's been studying for months!",
+                  "o": [
+                    "must fail",
+                    "should have failed",
+                    "couldn't fail",
+                    "can't have failed"
+                  ],
+                  "a": 3,
+                  "ex": "Mantıksal olumsuz çıkarım → can't have + V3."
+                },
+                {
+                  "id": "v3_11",
+                  "topic": "ADJCL",
+                  "q": "Which sentence is WRONG?",
+                  "o": [
+                    "My car, that is ten years old, still works well.",
+                    "The car that I bought is red.",
+                    "The car which I bought is red.",
+                    "My car, which is ten years old, still works well."
+                  ],
+                  "a": 0,
+                  "ex": "Non-defining (virgüllü) cümlede 'that' kullanılmaz."
+                },
+                {
+                  "id": "v3_12",
+                  "topic": "COND3",
+                  "q": "If he hadn't missed the train, he ___ late for the interview.",
+                  "o": [
+                    "won't be",
+                    "wouldn't be",
+                    "hadn't been",
+                    "wouldn't have been"
+                  ],
+                  "a": 3,
+                  "ex": "3. tip sonuç → wouldn't have + V3."
+                },
+                {
+                  "id": "v3_13",
+                  "topic": "WISH",
+                  "q": "If only I ___ so much cake last night! I feel sick.",
+                  "o": [
+                    "didn't eat",
+                    "wouldn't eat",
+                    "don't eat",
+                    "hadn't eaten"
+                  ],
+                  "a": 3,
+                  "ex": "Geçmiş pişmanlık → if only + had V3."
+                },
+                {
+                  "id": "v3_14",
+                  "topic": "REL",
+                  "q": "The man ___ car was stolen called the police.",
+                  "o": [
+                    "that",
+                    "who",
+                    "whose",
+                    "which"
+                  ],
+                  "a": 2,
+                  "ex": "Sahiplik → whose."
+                },
+                {
+                  "id": "v3_15",
+                  "topic": "PASSF",
+                  "q": "The winners ___ by email after the competition.",
+                  "o": [
+                    "will be informed",
+                    "are informing",
+                    "have informed",
+                    "will inform"
+                  ],
+                  "a": 0,
+                  "ex": "Gelecek edilgen."
+                },
+                {
+                  "id": "v3_16",
+                  "topic": "PASS",
+                  "q": "The documents ___ right now, so please wait.",
+                  "o": [
+                    "are printing",
+                    "print",
+                    "are being printed",
+                    "have printed"
+                  ],
+                  "a": 2,
+                  "ex": "Şu an süren edilgen → are being + V3."
+                },
+                {
+                  "id": "v3_17",
+                  "topic": "GERINF",
+                  "q": "Remember ___ the door when you leave.",
+                  "o": [
+                    "to lock",
+                    "locking",
+                    "locked",
+                    "lock"
+                  ],
+                  "a": 0,
+                  "ex": "remember + to V1 = yapılacak işi unutmamak."
+                },
+                {
+                  "id": "v3_18",
+                  "topic": "GERINF",
+                  "q": "I can't stand ___ in long queues.",
+                  "o": [
+                    "waited",
+                    "wait",
+                    "waiting",
+                    "to wait"
+                  ],
+                  "a": 2,
+                  "ex": "can't stand + V-ing."
+                },
+                {
+                  "id": "v3_19",
+                  "topic": "GERINF",
+                  "q": "She managed ___ the problem without any help.",
+                  "o": [
+                    "solve",
+                    "solving",
+                    "to solve",
+                    "to solving"
+                  ],
+                  "a": 2,
+                  "ex": "manage + to V1."
+                },
+                {
+                  "id": "v3_20",
+                  "topic": "LINK",
+                  "q": "___ it was raining, we went for a walk.",
+                  "o": [
+                    "Although",
+                    "Because of",
+                    "In spite of",
+                    "Despite"
+                  ],
+                  "a": 0,
+                  "ex": "Arkada tam cümle → although."
+                }
+              ]
+            },
+            {
+              "title": "Part B: Rewrite the sentences: active → passive or passive → active.",
+              "type": "typed",
+              "items": [
+                {
+                  "id": "v3_21",
+                  "topic": "PASSACT",
+                  "q": "The letter was sent by my assistant yesterday.",
+                  "ans": [
+                    "My assistant sent the letter yesterday.",
+                    "Yesterday my assistant sent the letter."
+                  ],
+                  "ex": "Pasiften aktife."
+                },
+                {
+                  "id": "v3_22",
+                  "topic": "ACTPASS",
+                  "q": "They will announce the results tomorrow.",
+                  "ans": [
+                    "The results will be announced tomorrow."
+                  ],
+                  "ex": "Aktiften pasife: will be + V3."
+                },
+                {
+                  "id": "v3_23",
+                  "topic": "PASSACT",
+                  "q": "The cake has been eaten by the children.",
+                  "ans": [
+                    "The children have eaten the cake."
+                  ],
+                  "ex": "has been eaten → have eaten (çoğul özne)."
+                },
+                {
+                  "id": "v3_24",
+                  "topic": "ACTPASS",
+                  "q": "The police are questioning the suspect.",
+                  "ans": [
+                    "The suspect is being questioned by the police.",
+                    "The suspect is being questioned."
+                  ],
+                  "ex": "are questioning → is being questioned."
+                },
+                {
+                  "id": "v3_25",
+                  "topic": "ACTPASS",
+                  "q": "Somebody had cleaned the room before we arrived.",
+                  "ans": [
+                    "The room had been cleaned before we arrived."
+                  ],
+                  "ex": "had cleaned → had been cleaned."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "V",
+          "title": "Section 2: Vocabulary",
+          "pts": 10,
+          "parts": [
+            {
+              "title": "Circle the correct answer.",
+              "type": "mcq",
+              "items": [
+                {
+                  "id": "v3_26",
+                  "topic": "VOC",
+                  "q": "Successful people are ___; they don't give up after the first failure.",
+                  "o": [
+                    "rotten",
+                    "unskilled",
+                    "persistent",
+                    "drowsy"
+                  ],
+                  "a": 2,
+                  "ex": "persistent = azimli, ısrarcı (8B)."
+                },
+                {
+                  "id": "v3_27",
+                  "topic": "VOC",
+                  "q": "She ___ me on my excellent presentation.",
+                  "o": [
+                    "demanded",
+                    "denied",
+                    "begged",
+                    "congratulated"
+                  ],
+                  "a": 3,
+                  "ex": "congratulate sb on sth = tebrik etmek (7D)."
+                },
+                {
+                  "id": "v3_28",
+                  "topic": "VOC",
+                  "q": "\"Shall we eat out tonight?\" She ___ eating out.",
+                  "o": [
+                    "told",
+                    "refused",
+                    "warned",
+                    "suggested"
+                  ],
+                  "a": 3,
+                  "ex": "suggest + V-ing (7D, 8D)."
+                },
+                {
+                  "id": "v3_29",
+                  "topic": "VOC",
+                  "q": "Please don't ___ anyone about this; it's confidential.",
+                  "o": [
+                    "speak",
+                    "say",
+                    "talk",
+                    "tell"
+                  ],
+                  "a": 3,
+                  "ex": "tell + kişi; say + şey (8D)."
+                },
+                {
+                  "id": "v3_30",
+                  "topic": "VOC",
+                  "q": "The weather was ___ — so hot that we couldn't breathe.",
+                  "o": [
+                    "joyful",
+                    "stifling",
+                    "enchanting",
+                    "cheerful"
+                  ],
+                  "a": 1,
+                  "ex": "stifling = boğucu sıcak (8D)."
+                },
+                {
+                  "id": "v3_31",
+                  "topic": "VOC",
+                  "q": "I was really ___ when I forgot her name in front of everyone.",
+                  "o": [
+                    "fascinating",
+                    "inspiring",
+                    "embarrassed",
+                    "embarrassing"
+                  ],
+                  "a": 2,
+                  "ex": "-ed: hissedilen duygu (8C)."
+                },
+                {
+                  "id": "v3_32",
+                  "topic": "VOC",
+                  "q": "Many young people who move to big cities feel ___ from their families.",
+                  "o": [
+                    "estranged",
+                    "beloved",
+                    "coastal",
+                    "trendy"
+                  ],
+                  "a": 0,
+                  "ex": "estranged = uzaklaşmış (2B)."
+                },
+                {
+                  "id": "v3_33",
+                  "topic": "VOC",
+                  "q": "Before you take notes, decide which ___ words are important.",
+                  "o": [
+                    "lifesaving",
+                    "gorgeous",
+                    "rotten",
+                    "key"
+                  ],
+                  "a": 3,
+                  "ex": "key words = anahtar kelimeler (8B)."
+                },
+                {
+                  "id": "v3_34",
+                  "topic": "VOC",
+                  "q": "Let's ___ the details later; we don't have time now.",
+                  "o": [
+                    "fall behind",
+                    "die down",
+                    "tuck in",
+                    "work out"
+                  ],
+                  "a": 3,
+                  "ex": "work out = çözmek, halletmek."
+                },
+                {
+                  "id": "v3_35",
+                  "topic": "VOC",
+                  "q": "The couple met online and ___ the knot two years later.",
+                  "o": [
+                    "made",
+                    "did",
+                    "tied",
+                    "took"
+                  ],
+                  "a": 2,
+                  "ex": "tie the knot = evlenmek (8A)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "R",
+          "title": "Section 3: Reading",
+          "pts": 20,
+          "parts": [
+            {
+              "title": "Part A: Read the text and answer the questions in full sentences.",
+              "type": "open",
+              "passage": {
+                "title": "From a Dorm Room to a Global Company",
+                "text": [
+                  "Bill Gates was born in Seattle in 1955. As a teenager, he became fascinated by computers and spent many hours writing programs at school. His parents hoped that he would become a lawyer, and he started studying at Harvard University in 1973. However, he was more interested in software than in his classes.",
+                  "In 1975, Gates left Harvard and started a company called Microsoft with his childhood friend Paul Allen. Their goal was to put a computer on every desk and in every home, which seemed almost impossible at the time. The company's big breakthrough came in the 1980s, when it created the operating system for IBM's personal computers. Later, Windows made Microsoft one of the most successful companies in the world.",
+                  "Gates stayed focused and determined, and by the 1990s he had become the richest person in the world. In 2000, he and his wife at the time started the Bill & Melinda Gates Foundation, which works to improve health and reduce poverty around the world. Today, many people see him as an example of how persistence and hard work can turn a simple idea into a global success."
+                ]
+              },
+              "items": [
+                {
+                  "id": "v3_36",
+                  "topic": "READ",
+                  "q": "What did Bill Gates' parents want him to become?",
+                  "model": "They wanted him to become a lawyer.",
+                  "kw": [
+                    "lawyer"
+                  ]
+                },
+                {
+                  "id": "v3_37",
+                  "topic": "READ",
+                  "q": "Who did he start Microsoft with, and when?",
+                  "model": "He started Microsoft with Paul Allen in 1975.",
+                  "kw": [
+                    "paul",
+                    "allen",
+                    "1975"
+                  ]
+                },
+                {
+                  "id": "v3_38",
+                  "topic": "READ",
+                  "q": "What was Microsoft's goal?",
+                  "model": "Its goal was to put a computer on every desk and in every home.",
+                  "kw": [
+                    "computer",
+                    "desk",
+                    "home"
+                  ]
+                },
+                {
+                  "id": "v3_39",
+                  "topic": "READ",
+                  "q": "What was the company's big breakthrough in the 1980s?",
+                  "model": "It created the operating system for IBM's personal computers.",
+                  "kw": [
+                    "operating system",
+                    "ibm"
+                  ]
+                },
+                {
+                  "id": "v3_40",
+                  "topic": "READ",
+                  "q": "What does the Gates Foundation work to do?",
+                  "model": "It works to improve health and reduce poverty around the world.",
+                  "kw": [
+                    "health",
+                    "poverty"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Part B: Read the text and choose the correct answer.",
+              "type": "mcq",
+              "passage": {
+                "title": "Online Dating: From Strange Idea to Everyday Life",
+                "text": [
+                  "When Match.com was launched in 1995, online dating was almost unheard of. Many people thought it was strange, even dangerous, to look for a partner on the internet. The first users often kept it a secret, and their friends were anxious for them when they decided to meet someone they had only chatted with online.",
+                  "Thirty years later, the situation is completely different. Millions of people around the world visit dating sites and apps every month, and thousands of couples marry each year as a result of online dating. Users say the internet gives them more control: they have time to think about what to say, and they can get to know a person's personality before they meet face to face.",
+                  "However, online dating also has its problems. Some users give inaccurate information about themselves or use old photos, and others are dishonest about their intentions. Experts advise people to meet in public places, to tell a friend where they are going, and never to send money to someone they have not met in person."
+                ]
+              },
+              "items": [
+                {
+                  "id": "v3_41",
+                  "topic": "READ",
+                  "q": "How did many people see online dating in 1995?",
+                  "o": [
+                    "As the only way to meet people",
+                    "As strange or even dangerous",
+                    "As normal and popular",
+                    "As too expensive"
+                  ],
+                  "a": 1,
+                  "ex": ""
+                },
+                {
+                  "id": "v3_42",
+                  "topic": "READ",
+                  "q": "According to users, what is one advantage of online dating?",
+                  "o": [
+                    "They never have to meet face to face",
+                    "It is completely free",
+                    "They have more control and time to think",
+                    "It always leads to marriage"
+                  ],
+                  "a": 2,
+                  "ex": ""
+                },
+                {
+                  "id": "v3_43",
+                  "topic": "READ",
+                  "q": "What problem of online dating is mentioned?",
+                  "o": [
+                    "Some users give inaccurate information",
+                    "The apps are too slow",
+                    "It is illegal in many countries",
+                    "There are too few users"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                },
+                {
+                  "id": "v3_44",
+                  "topic": "READ",
+                  "q": "Which piece of advice do experts give?",
+                  "o": [
+                    "Send money to show trust",
+                    "Meet on the first day",
+                    "Never use photos",
+                    "Meet in public places"
+                  ],
+                  "a": 3,
+                  "ex": ""
+                },
+                {
+                  "id": "v3_45",
+                  "topic": "READ",
+                  "q": "The word 'unheard of' in paragraph 1 means ___",
+                  "o": [
+                    "very unusual / almost unknown",
+                    "very expensive",
+                    "very popular",
+                    "very loud"
+                  ],
+                  "a": 0,
+                  "ex": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "k": "S",
+          "title": "Section 4: Speaking",
+          "pts": 15,
+          "topics": [
+            {
+              "title": "Inventions & Women in Society",
+              "qs": [
+                "What do you think is the most important invention of the last 100 years? Why?",
+                "Do you know any inventions that were created by women?",
+                "Why do you think many female inventors did not receive credit in the past?",
+                "What restrictions still stop women from doing certain jobs in some countries?",
+                "How can schools encourage more girls to study engineering and science?",
+                "If you could invent something, what would it be?"
+              ]
+            },
+            {
+              "title": "Work, Learning & the Future",
+              "qs": [
+                "Do you think AI will change your job in the next ten years? How?",
+                "What skills will be most important for engineers in the future?",
+                "Would you prefer to work from home or in an office? Why?",
+                "What is the best way to learn a new language as an adult?",
+                "What are you determined to learn this year?",
+                "What does success at work mean to you?"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

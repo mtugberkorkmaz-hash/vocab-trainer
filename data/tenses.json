@@ -1649,6 +1649,206 @@
         ]
       ],
       "tip": "Zamir kuralı en çok yapılan hata: 'he cut off me' ✗ → 'he cut me off' ✓. Ayrılamayanı bölme: 'passed last month away' ✗."
+    },
+    {
+      "k": "IFWH",
+      "title": "If & whether",
+      "sub": "evet/hayır sorusunu cümle içine almak",
+      "def": "Evet/hayır sorusunu dolaylı anlatırken if veya whether kullanılır. Bazı yerlerde yalnızca whether doğrudur.",
+      "forms": [
+        [
+          "if / whether (ikisi de)",
+          "I don't know if / whether he left. · Tell me if / whether you are married."
+        ],
+        [
+          "+ to V1 → whether",
+          "I can't decide whether to buy it."
+        ],
+        [
+          "edattan sonra → whether",
+          "It depends on whether I get home early. · We talked about whether to move."
+        ],
+        [
+          "cümle başında özne → whether",
+          "Whether we go or not makes no difference."
+        ],
+        [
+          "hemen 'or not' → whether",
+          "whether or not she comes · (if … or not → or not sonda)"
+        ],
+        [
+          "Koşul if ≠ whether",
+          "If you study, you will pass. (whether olmaz)"
+        ]
+      ],
+      "ex": [
+        [
+          "I called Angela to find out whether or not she was going to the party.",
+          "Partiye gidip gitmeyeceğini öğrenmek için Angela'yı aradım."
+        ],
+        [
+          "He asked me if I had ever been to Europe.",
+          "Hiç Avrupa'ya gidip gitmediğimi sordu."
+        ],
+        [
+          "My sister can't decide whether to buy a bicycle.",
+          "Kız kardeşim bisiklet alıp almamaya karar veremiyor."
+        ],
+        [
+          "There was a big argument about whether she should resign.",
+          "İstifa edip etmemesi gerektiği konusunda büyük bir tartışma oldu."
+        ],
+        [
+          "Whether she will talk to me or ignore me is not a big deal.",
+          "Benimle konuşup konuşmayacağı ya da beni görmezden gelip gelmeyeceği önemli değil."
+        ]
+      ],
+      "tip": "Koşul cümlesinde whether kullanılmaz: 'This exercise can be tricky IF you haven't read your lesson.' / 'IF you could decide, would you…?'"
+    },
+    {
+      "k": "REPORT",
+      "title": "Reported speech",
+      "sub": "aktarılan söz · reporting verbs",
+      "def": "Birinin sözünü kendi cümlemizle aktarırken zaman genelde bir adım geçmişe kayar; zamirler, zaman ve yer ifadeleri değişir.",
+      "forms": [
+        [
+          "am / is / are → was / were",
+          "\"I am tired.\" → She said she was tired."
+        ],
+        [
+          "present simple → past simple",
+          "\"I have a headache.\" → Mother said she had a headache."
+        ],
+        [
+          "past simple / present perfect → past perfect",
+          "\"I saw the accident.\" → Sandy explained that she had seen the accident."
+        ],
+        [
+          "will → would · can → could",
+          "\"We'll go out.\" → He said they would go out."
+        ],
+        [
+          "Soru → asked if / wh- + özne + fiil",
+          "\"Where is the party?\" → She asked where the party was."
+        ],
+        [
+          "Reporting verbs",
+          "admit / deny / suggest + V-ing · offer / refuse / demand + to V1 · beg / encourage / advise / warn + sb + to V1 · congratulate / compliment sb on"
+        ]
+      ],
+      "ex": [
+        [
+          "Mr Brown said that he had been watching TV the night before.",
+          "Bay Brown önceki gece televizyon izlediğini söyledi."
+        ],
+        [
+          "Bob said that they had had a wonderful time at Peter's party.",
+          "Bob, Peter'in partisinde harika vakit geçirdiklerini söyledi."
+        ],
+        [
+          "She congratulated him on getting great exam results.",
+          "Harika sınav sonuçları için onu tebrik etti."
+        ],
+        [
+          "He demanded to speak to the manager at once.",
+          "Hemen müdürle konuşmayı talep etti."
+        ],
+        [
+          "She offered to give him a hand with the bags.",
+          "Çantalarda ona yardım etmeyi teklif etti."
+        ]
+      ],
+      "tip": "tell her zaman kişi ister: 'He told that…' ✗ → 'He told me that…' ✓ / 'He said (to me) that…' ✓."
+    },
+    {
+      "k": "RELND",
+      "title": "Defining & non-defining",
+      "sub": "virgüllü mü virgülsüz mü?",
+      "def": "Defining relative clause ismin hangisi olduğunu belirtir (gerekli bilgi, virgül yok). Non-defining ek bilgi verir; virgüllerle ayrılır ve 'that' kullanılmaz.",
+      "forms": [
+        [
+          "Defining (virgülsüz)",
+          "The man who lives next door is a doctor."
+        ],
+        [
+          "Non-defining (virgüllü)",
+          "My father, who is 60, still runs every day."
+        ],
+        [
+          "Non-defining'de that ✗",
+          "My car, which (✗that) is ten years old, …"
+        ],
+        [
+          "', which' = bütün cümle",
+          "Joe stayed silent, which was quite surprising."
+        ],
+        [
+          "Anlam farkı",
+          "My brother who lives in Sydney (birden çok kardeş) / My brother, who lives in Sydney, (tek kardeş)"
+        ]
+      ],
+      "ex": [
+        [
+          "I want to live in a place where I can grow my own food.",
+          "Kendi yiyeceğimi yetiştirebileceğim bir yerde yaşamak istiyorum."
+        ],
+        [
+          "Jack, who we had dinner with last weekend, is travelling around the world now.",
+          "Geçen hafta sonu birlikte akşam yemeği yediğimiz Jack şimdi dünyayı geziyor."
+        ],
+        [
+          "William's house, whose backyard is splendid, is ideal for garden parties.",
+          "Arka bahçesi muhteşem olan William'ın evi bahçe partileri için ideal."
+        ],
+        [
+          "Barbara bought postcards that she will send out on Christmas Eve.",
+          "Barbara, Noel arifesinde göndereceği kartpostallar aldı."
+        ],
+        [
+          "St Mary's Church, which we visited yesterday, is very old.",
+          "Dün ziyaret ettiğimiz St Mary Kilisesi çok eski."
+        ]
+      ],
+      "tip": "Özel isimden sonra (St Mary's Church, Mr Robinson) hep virgüllü (non-defining) yapı gelir."
+    },
+    {
+      "k": "EDING",
+      "title": "-ed vs -ing adjectives",
+      "sub": "hissedilen ↔ etki yaratan",
+      "def": "-ed sıfatlar kişinin ne hissettiğini, -ing sıfatlar bir şeyin ya da kişinin nasıl bir etki yarattığını anlatır.",
+      "forms": [
+        [
+          "-ed (his)",
+          "bored, confused, interested, shocked, embarrassed, inspired, fascinated, surprised"
+        ],
+        [
+          "-ing (etki)",
+          "boring, confusing, interesting, shocking, embarrassing, inspiring, fascinating, surprising"
+        ]
+      ],
+      "ex": [
+        [
+          "He was surprised by the result of his test.",
+          "Test sonucuna şaşırdı."
+        ],
+        [
+          "The test results were surprising to him.",
+          "Test sonuçları onu şaşırttı."
+        ],
+        [
+          "We were shocked when we found out he had been in prison.",
+          "Hapse girmiş olduğunu öğrenince şok olduk."
+        ],
+        [
+          "Have you seen the film about Martin Luther King? He was so inspiring.",
+          "Martin Luther King filmini gördün mü? Çok ilham vericiydi."
+        ],
+        [
+          "I'm bored because the lesson is boring.",
+          "Ders sıkıcı olduğu için sıkılıyorum."
+        ]
+      ],
+      "tip": "'I am boring' = ben sıkıcı biriyim (!). Hissi anlatmak için 'I am bored'."
     }
   ],
   "work": [

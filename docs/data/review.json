@@ -407,6 +407,70 @@
       "correct": "The detectives searched the house from top to bottom, but they found no sign of the stolen goods.",
       "rule": "Keep the tense consistent: found (past) → searched (past).",
       "rule_tr": "Cümlenin devamı geçmiş zamanda (found), bu yüzden fiil de geçmiş olmalı: searched."
+    },
+    {
+      "id": "E52",
+      "page": "7C Revision (if/whether) #1, #3",
+      "wrong": "This exercise can be tricky whether you haven't read your lesson. / Whether you could decide, would you rather…?",
+      "correct": "This exercise can be tricky if you haven't read your lesson. / If you could decide, would you rather…?",
+      "rule": "Conditions use if, never whether.",
+      "rule_tr": "Koşul bildiren cümlede (…se, …sa) yalnızca if kullanılır; whether koşul anlamı taşımaz."
+    },
+    {
+      "id": "E53",
+      "page": "7C Revision (if/whether) #4, #6",
+      "wrong": "If you want it or not, you will have to do it. / …then go for \"if\".",
+      "correct": "Whether you want it or not, you will have to do it. / …then go for \"whether\".",
+      "rule": "Whether … or not (= regardless) — if cannot start this clause.",
+      "rule_tr": "'İstesen de istemesen de' anlamındaki 'whether … or not' cümleciğinde if kullanılmaz. İki seçenek varsa 'whether' seç."
+    },
+    {
+      "id": "E54",
+      "page": "8A Revision (letter) #4, #8",
+      "wrong": "We flew into Vancouver on Monday 24th, when was also my birthday. / The following day, when was cloudy…",
+      "correct": "…on Monday 24th, which was also my birthday. / The following day, which was cloudy…",
+      "rule": "when needs a subject + verb after it; here the pronoun is the subject → which.",
+      "rule_tr": "when'den sonra özne + fiil gelir (when we arrived). Burada boşluk 'was'ın öznesi → which."
+    },
+    {
+      "id": "E55",
+      "page": "8A Revision (correct the mistakes) #2",
+      "wrong": "I'd like to meet in a place where is near my home. (doğru diye işaretlendi)",
+      "correct": "I'd like to meet in a place which / that is near my home.",
+      "rule": "where + subject + verb; no subject after the pronoun → which/that.",
+      "rule_tr": "where'den sonra özne gelmeli (where I live). 'is near' öznesiz → which/that."
+    },
+    {
+      "id": "E56",
+      "page": "8A Revision (correct the mistakes) #4, #6",
+      "wrong": "I'm looking for a sincere friendship, that for me is… / hobbies, that I do… / a sporty type which likes being active (doğru diye işaretlendi)",
+      "correct": "…friendship, which for me is… / hobbies, which I do… / a sporty type who likes being active",
+      "rule": "No 'that' after a comma (non-defining); people → who.",
+      "rule_tr": "Virgülden sonra (non-defining) 'that' kullanılmaz → which. İnsan için which değil who."
+    },
+    {
+      "id": "E57",
+      "page": "8A Grammar (prompts) #3",
+      "wrong": "Bill is a lovely man who like to spend time.",
+      "correct": "Bill is a lovely man who I like to spend time with.",
+      "rule": "The prompt is 'I like to spend time with' — keep the subject 'I' and the preposition 'with'.",
+      "rule_tr": "İpucu 'I like to spend time with': özne I ve sondaki with korunur. 'who like' hem özne hem fiil uyumu hatası."
+    },
+    {
+      "id": "E58",
+      "page": "8A Vocabulary (prefixes)",
+      "wrong": "unsatisfied · (3) unexciting about meeting face to face",
+      "correct": "dissatisfied · (3) insecure about meeting face to face",
+      "rule": "Use each prefix once: dis- + satisfied; the text needs 'insecure' (not confident).",
+      "rule_tr": "Listede dis- kullanılmamıştı → dissatisfied. Metinde 'yüz yüze görüşmekten çekinen' → insecure."
+    },
+    {
+      "id": "E59",
+      "page": "8B Vocabulary (Bill Gates)",
+      "wrong": "adheard · specifict · attent",
+      "correct": "adhered · specifics · attempt",
+      "rule": "Spelling: adhere → adhered; specifics; attempt.",
+      "rule_tr": "Yazım: adhere → adhered (h ile), specifics (sonu -ics), attempt (girişim)."
     }
   ],
   "quiz": [
@@ -993,6 +1057,92 @@
       "answers": [
         "spoke",
         "could speak"
+      ]
+    },
+    {
+      "id": "Q69",
+      "topic": "Reported speech",
+      "question": "Sandy explained, \"I saw the accident at the corner of High Street.\" → Sandy explained that she ___ the accident at the corner of High Street.",
+      "answers": [
+        "had seen"
+      ]
+    },
+    {
+      "id": "Q70",
+      "topic": "Reported speech",
+      "question": "Will and Tim said, \"We were very happy about the present.\" → They said that they ___ very happy about the present.",
+      "answers": [
+        "had been"
+      ]
+    },
+    {
+      "id": "Q71",
+      "topic": "Reported speech",
+      "question": "\"I know you can do it. Take the exam again.\" → He ___ him to take the exam again. (reporting verb)",
+      "answers": [
+        "encouraged"
+      ]
+    },
+    {
+      "id": "Q72",
+      "topic": "Reported speech",
+      "question": "\"I want to speak to the manager! NOW!\" → He ___ to speak to the manager at once. (reporting verb)",
+      "answers": [
+        "demanded"
+      ]
+    },
+    {
+      "id": "Q73",
+      "topic": "If / whether",
+      "question": "I can't decide ___ to go on a diet or not.",
+      "answers": [
+        "whether"
+      ]
+    },
+    {
+      "id": "Q74",
+      "topic": "If / whether",
+      "question": "Caroline might come. It depends on ___ she can borrow her dad's car or not.",
+      "answers": [
+        "whether"
+      ]
+    },
+    {
+      "id": "Q75",
+      "topic": "Defining / non-defining",
+      "question": "Rewrite: Havana is the capital of Cuba. Havana has a lively nightlife. (Havana, …)",
+      "answers": [
+        "Havana, which is the capital of Cuba, has a lively nightlife.",
+        "Havana, which has a lively nightlife, is the capital of Cuba.",
+        "which is the capital of cuba"
+      ]
+    },
+    {
+      "id": "Q76",
+      "topic": "Defining / non-defining",
+      "question": "Rewrite: You recommended a book for me. I read it. (I read …)",
+      "answers": [
+        "I read the book that you recommended for me.",
+        "I read the book which you recommended for me.",
+        "I read the book you recommended for me.",
+        "I read the book that you recommended.",
+        "I read the book you recommended."
+      ]
+    },
+    {
+      "id": "Q77",
+      "topic": "-ed / -ing adjectives",
+      "question": "We didn't know our father very well; we were ___ (shock) when we found out he had been in prison.",
+      "answers": [
+        "shocked"
+      ]
+    },
+    {
+      "id": "Q78",
+      "topic": "-ed / -ing adjectives",
+      "question": "Watching a young child grow up is ___ (fascinate).",
+      "answers": [
+        "fascinating"
       ]
     }
   ]
